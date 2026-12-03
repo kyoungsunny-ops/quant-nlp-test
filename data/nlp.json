@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-03 10:41",
+  "generated_at": "2026-12-03 23:20",
   "analysis_date": "2026-12-03",
   "method": "키워드 규칙 기반 (공시 가중 1.5배, 점수 = 가중치 합 x 25, 범위 -100~100)",
   "sources": [
@@ -10,195 +10,57 @@
   "dart_enabled": true
  },
  "stocks": {
-  "089890": {
+  "181710": {
    "score": 0,
    "issues": [],
    "news": [
     {
-     "k": "뉴스",
-     "t": "[여의도 투자본부 2부] SK텔레콤 vs 에이피알 vs 코세스 vs 티앤이코리아, 공략법은?",
-     "d": "머니투데이",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaeDNJTjFOdnRzdGlCbWNqRkx1ckpGRU53VjgzWTF2d09tUjVkcUpQeHlDTkNqczJndnhLZ0tTOEUyUnV5Q3NDRnZRSGRiVHd4dDFiZWhkWVRtM0EwUVQtaEE4WVdFZUZVYXRUMmZR0gFuQVVfeXFMUFp4M0lOMU52dHN0aUJtY2pGTHVySkZFTndWODNZMXZ3T21SNWRxSlB4eUNOQ2pzMmd2eEtnS1M4RTJSdXlDc0NGdlFIZGJUd3h0MWJlaGRZVG0zQTBRVC1oQThZV0VlRlVhdFQyZlE?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "특징주, 코세스-고체산화물 연료전지(SOFC) 테마 상승세에 6.52% ↑",
-     "d": "매일경제 마켓",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IVDFtaFhiNl9XV2hQNDRweEotdFRqZ3dsY0t2V0RxTWlDWXJpNmJLY09WMmVra2F0TGFJUFhFZ0lmRWozQnE2M1FqNzBxSkcwZmc?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "AI 반도체 투자 열기 확산…한미반도체·코세스·이수페타시스 '눈에 띄네'",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyNWFUWVM1SWlvTGtqM180eGNha09xTTVzeFZ6SDRydGVzeTZ0ZDd2clg2eXlCODVSaEJaY3VlYjgybzE5dHloSEZGQTNBSE5GUWVCcVdVWVJfUFZZbnlSVlFmUnZOZG5nRktxUlpzcDV1Vl90VHR30gF3QVVfeXFMUDI1YVRZUzVJaW9Ma2ozXzR4Y2FrT3FNNXN4VnpINHJ0ZXN5NnRkN3ZyWDZ5eUI4NVJoQlpjdWViODJvMTl0eWhIRkZBM0FITkZRZUJxV1VZUl9QVllueVJWUWZSdk5kbmdGS3FSWnNwNXVWX3RUdHc?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "코세스, SOFC와 장비사업 확장에 따른 주가 급등",
-     "d": "머니터링",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Pc2NrU1E2WXB0TGQ1X3V2ZElKTnhwSnhaNVJfWC1HVjhkNmRmYmY0MzdvZFlibGJVdXBIU1BiWllJcXlKWU9nYzFVVkw3UQ?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    }
-   ]
-  },
-  "030520": {
-   "score": 100,
-   "issues": [
-    "자사주",
-    "영업정지",
-    "배당"
-   ],
-   "news": [
-    {
      "k": "공시",
-     "t": "주식소각결정",
+     "t": "기업설명회(IR)개최(안내공시)",
      "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900295",
-     "l": "pos",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800671",
+     "l": "neu",
      "dt": "12-01"
     },
     {
      "k": "공시",
-     "t": "현금ㆍ현물배당결정",
+     "t": "[기재정정]타인에대한채무보증결정",
      "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900304",
-     "l": "pos",
-     "dt": "12-01"
-    },
-    {
-     "k": "공시",
-     "t": "영업정지(종속회사의주요경영사항)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901106",
-     "l": "neg",
-     "dt": "11-27"
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800697",
+     "l": "neu",
+     "dt": "11-23"
     },
     {
      "k": "뉴스",
-     "t": "한컴, 자사주 소각·배당으로 343억 원 주주환원",
-     "d": "서울경제",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Z3pjSEw4Zm9SbVFuejc2Y01KZTRHN3lpQkxtbUEzQ0RuREJLT3gzTVJUTVlPTGRUbGo4cXd1NXZKcHg4S1BUSG5qRFhzczlIdVHSAVNBVV95cUxQeU13OGFreE9EOUxJdFJNTmxxWGZmUDFRZU9manJET3VMLVM1WXB4ek9PZHRtNFJKRnFBMnY2OE1RemxoT2k5cWYxNVV5SmVtQWtwMA?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "한컴, 자사주 매입·소각과 배당 확대 결의…주주환원 강화",
-     "d": "로이슈",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45M0xsaFNqeHRMbF9mRmJyZ0gzdkZTdEVSWXJzd0ZNbm1jcGNJb2NoZlp0YlJuUVJJSmJjRFlubzNwMTdpTW10ZXYwNmgzanZZTDZyaUpWSkhkYXlNbnRYbEtMWHdYU2NJUnJCR1o3RVE1d1dwU0Y0dmln?oc=5",
-     "l": "pos",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "한컴, 3년 만에 자사주 소각…주당 배당금 600원으로 상향",
-     "d": "데일리팝",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XWVhaOUVkeXJ6N29VRXdOQ010TUttbVdiaHNmUkVpV0ZscFhSQm5weHRRUTlpQkd5bjJoM3ktckN6R2NfT3hZODZBVjhRNjNsc0tiTFVfekdUZGpOc2EwRWVwOS16ZVQ2?oc=5",
-     "l": "pos",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "한컴, 역대 최대 343억 주주환원…자사주 소각·배당 확대 : 네이버 블로그",
-     "d": "Naver Blog",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHJ3NHczSURYS3Z5NDEyUUYtbVdQNllEMnlVNElKckVQNF9NVjAtbThSZVlYZDR0TGh4VTNYY1NlRGJwSWlQVEEyYTJwb2QzR055QUR3LUVfZ2lPaVp4NGcyWTIwNFNVbU93TnNtTlBVQXpqdHdreXdxblZWTGlNc0hqWTBCZkxrdXhrNi1kaw?oc=5",
-     "l": "pos",
-     "dt": "12-01"
-    }
-   ]
-  },
-  "295310": {
-   "score": 75,
-   "issues": [
-    "수주"
-   ],
-   "news": [
-    {
-     "k": "공시",
-     "t": "단일판매ㆍ공급계약체결",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900293",
-     "l": "pos",
-     "dt": "11-26"
-    },
-    {
-     "k": "뉴스",
-     "t": "머스크의 스페이스X가 그리는 '우주 AI데이터센터'의 청사진은",
-     "d": "데이터투자",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56TFBjeW5YX1BWR2xTbVRXN0lXLS0tVEJyWVZSd29aU0FuWDRiZjNjeEZxbHRYU2N6b3R1OGhZTzdzWXFBWFRfT1Q1eS1KZXhqUDg3ZGd5OW9LMXNwRFJGVGk5UVI4M3BKUnlRMUItaG9BLWs?oc=5",
+     "t": "[더밸류 브리핑] 오늘의 디지털금융 소식...티머니·NHN KCP",
+     "d": "더밸류뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yZHEzal85NEFQb0syMjR5UzJyVnhQRlJtZW55eFVzRVRIYlhKbUN6bGFoeW5iLXZ4YlduX2dKXy03Yk5rZWZiVlJfd2tGcXZQUGdXNA?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "특징주, 에이치브이엠-스페이스X(SpaceX) 테마 상승세에 5.8% ↑",
-     "d": "매일경제 마켓",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zeUxCWDd1SXFvU20tZ3pYa1Vlb1o4alF5eTVkeThRTEhGZVhQeVY3WGd5MXd0dmpfY2FnejhtcGZ1aGI0S0tBUE05VEtOQU1zc3c?oc=5",
+     "t": "NHN KCP, 'KCP POS+'에 AI 메뉴 입력·다국어 번역 탑재…소상공인 매장 데이터 입력 자동화",
+     "d": "한국데이터경제신문",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEX2tWSm9iVnZIeE1jb3RUZVBnUXp4Z3NoSF95aEF4c0tteU01WGtxQWRhaDV1dktlZkJza25sQ3RwV2VyNFpGcm9mel9KZlg2dVd4aWtLRUl3cWc5VHE0WXQ2M21BVlJ2b1cteFdyZDLSAXRBVV95cUxQb2kwUE4tWUlsUl9tMHBZOEpUYXRvdDRueGNjYkM5RlYzZXRGUndKRldhbEpxZXpCWHBwcDdJa0xEYWNwcW5jaEd4QjQ5dEN1YzhzNGdGY2xDX2plbjUtN0hSci1LNTRPNTlSWFMyRFFqR3JJLQ?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "[종목상담 주식민원처리반] 엔비디아, 핵융합 계산 단축 SW 공개 이슈 '비츠로테크'",
-     "d": "머니투데이",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2dklBQzQ1OTZYajlFNXdPczBKUnAzR1M2ZkhRbXNTX2FzcjJ6SlBJbGJSald5TTBVTmdtSUN4TW1uV1ltVWNMWkFRdnRQb1Y4MWNkWWh5R3lKS0ZydFBJV1JKWEg0Ykc2NEsxXzV30gFuQVVfeXFMUDZ2SUFDNDU5NlhqOUU1d09zMEpScDNHUzZmSFFtc1NfYXNyMnpKUElsYlJqV3lNMFVOZ21JQ3hNbW5XWW1VY0xaQVF2dFBvVjgxY2RZaHlHeUpLRnJ0UElXUkpYSDRiRzY0SzFfNXc?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "KB자산운용, 에이치브이엠 지분 5.05%→6.46% 확대",
-     "d": "데이터투자",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtM0RGR0tKRHdjREhnQmFDbHFFQ0pFclhQWTZ4a3pBOEN2dS1SZk9rQWpJa0NKdVphMkE2UWR0TlU4WTlhbTRYTmxpQ2Y2MHJDaW9ITm90Q3ZDNkhhNDhlSjBuNERDYms2OXJlS19hY2UwUkk?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    }
-   ]
-  },
-  "050890": {
-   "score": 50,
-   "issues": [
-    "수주"
-   ],
-   "news": [
-    {
-     "k": "뉴스",
-     "t": "우리넷·쏠리드·케이엠더블유 주가 신바람…통신망 투자 회복 기대",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xcmFKRi0xTHMxMk10bVFhYVA4MGRWZEF6amVXS29yRWxuc1htVDI5cUduXzI3RTRBSEdqa21VZmxUcnZHRmpablJyZTdDLUVUZHlDajlGRW5XSlFidy1DT3dCdTNyVVNtVnVtRWRMSTFsNUc1NDhV0gF3QVVfeXFMTzFyYUpGLTFMczEyTXRtUWFhUDgwZFZkQXpqZVdLb3JFbG5zWG1UMjlxR25fMjdFNEFIR2prbVVmbFRydkdGalpuUnJlN0MtRVRkeUNqOUZFbldKUWJ3LUNPd0J1M3JVU21WdW1FZExJMWw1RzU0OFU?oc=5",
+     "t": "“파인·장성 AI·NHN 등 데이터센터 줄줄이… 장성을 첨단산업 도시로”",
+     "d": "서울신문",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XZUxUWDZ6aEZwNUNYRmNHNzNKTmFHODFaSXVJdE1TRkJWMXhfeUZpczZnMjVlWkJocWptUnJnT1Z5Tjd1cUhQbXg1Q21rSUR3MnBV?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "한국투자증권 \"쏠리드, 북미·일본 통신망 확대 수혜.. 목표가 유지\"",
-     "d": "글로벌이코노믹",
-     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWtUbHdta2RYV0dodkdacFJKbHVvWW11c1RjUzd0Z2hEYlpOWUEwNjY3cmFKNy1weVdpM0U1Vm9pZjU5NnF3ZHMydU1yMHc2OEFGU05uTkhlYUd0RDNVX0NIOC1HcTUzdGRja0EwMnU1WmY0MU9aTVRRNlpGZy1yczR0T0lpXzlC?oc=5",
+     "t": "삼성증권, NHN KCP 내년 영업이익 742억원 전망",
+     "d": "비건뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nZmk4RXVDc254RF9CZmxoNjVRbVFqQTBTUGtPb1ZYOWFiRFVBdmZ6S0lwd3RYaWJqcG9NWkxfbEt0Yk1JblAxSVJSR1NlSTYybjQtdVVJQ1FMRC1VbUNucTZNOVhkUQ?oc=5",
      "l": "neu",
      "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "코스닥 '하락'...알테오젠·에코프로·주성엔지니어링·루닛 '뚝'",
-     "d": "초이스경제",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EaDJuX09sbXg1TDhoVVdRSk54VEZsS3p2NHkwUkc2eGQwTFhpWEI4aFZRWTJuRmp1ZF9idnBRTF9ZTHJhMHdpUEh5SlJpYzFQLVUtNzY1THowa2xsUUpFOGhSZlNGVUNTeGFyTHVsV3Q2WHPSAXNBVV95cUxORGgybl9PbG14NUw4aFVXUUpOeFRGbEt6djR5MFJHNnhkMExYaVhCOGhWUVkybkZqdWRfYnZwUUxfWUxyYTB3aVBIeUpSaWMxUC1VLTc2NUx6MGtsbFFKRThoUmZTRlVDU3hhckx1bFd0Nlhz?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "\"부품부터 완제품까지\"...스페이스X 수주 기대에 통신장비주 '들썩'",
-     "d": "한국경제",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBndU9TcnRhRWlZYTF5dGVVVzVEOWhIMmRNX3BhMVJ0V3ItOVBTUW5zblh3V08ycS0zcjU0bWhSdDdwb2NheXZmOHRETFVmRmtQMVNvNmd1M2NKZw?oc=5",
-     "l": "pos",
-     "dt": "11-30"
     }
    ]
   },
@@ -240,6 +102,70 @@
     }
    ]
   },
+  "356860": {
+   "score": 50,
+   "issues": [
+    "수주"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "자기주식처분결과보고서",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001475",
+     "l": "neu",
+     "dt": "11-30"
+    },
+    {
+     "k": "공시",
+     "t": "의결권대리행사권유참고서류",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001404",
+     "l": "neu",
+     "dt": "11-27"
+    },
+    {
+     "k": "공시",
+     "t": "주주총회소집공고",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001265",
+     "l": "neu",
+     "dt": "11-27"
+    },
+    {
+     "k": "뉴스",
+     "t": "티엘비 4만7400원…3분기 영업이익 약 166억원",
+     "d": "잡포스트",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2ZUJMQ2VHd19DelpqcEhKSkQ1bWN0Z2E1Z1dkV2NSMjk5dkItT09kbHlNME9JbjRoMnJwZGd4bGE1Zmg5WUpmMTFJcnl1ZVA4elBrUlVGRW9sMlZPZ0dvZkhnSE5KcVczaGtLRmt30gFyQVVfeXFMTTdlTzRQNEJ4OUhjUTFnSkJCaFNiZUdkZWFWdW9kQ1pnUUZtM01RSjdscHV4QU1nbnpiXzB4bVExVFlXQ0xkVXh3amxUTGc3RDZvdHZUSV8wNnl4a0FOS2kwUGZObVZlMXVvNUk3XzMwV0Z3?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "메모리 풀링 시장 열린다…엑시콘·티엘비·퀄리타스반도체 주목하라",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HeWlsVFRXaUtxTThxNGx1czJIOFNySFk5RUZfd3llSmNCbERmMkxOSjA5T00xWnVvbXhDNG1RcUJWS2g2MWIzdGtpN1FZRFd2VTN0WHRteTkzWWhEZk1Cd3NvaTRJQVg0ZmJUTURmWGZuWDTSAXdBVV95cUxQWXZnNUswNExMQ09GbWR3QlBMMVktN0l5cHphMjdja25VOVVkdUNjUnBaVDl5MDhRLVZHMk13Y0kxUDVXd3hWWnpyX2I4ZVY2YTZJSEx5TDVNRmIwSjJEVFVOaTBqUE83TVpERUdYcUZqUDZpZWNUVQ?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "AI 서버 전력 효율 높이는 소캠… 대덕전자·티엘비에 무슨 이슈 있나",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kWWllRXA5RzlmRGZUcmdGbjUxR09PcFBDMUxtLW5CY3NqS08zcFJ3dXFSRl92T3RjWnRMck1kS1RPMlJ2VTFJTkowdFFMRFd3UFoweTgwRFRQT1k2Tk11bjR4b3pSb1lCZ1Y0andWeFZfdVVqWkZn0gF3QVVfeXFMT2RZaWVFcDlHOWZEZlRyZ0ZuNTFHT09wUEMxTG0tbkJjc2pLTzNwUnd1cVJGX3ZPdGNadExyTWRLVE8yUnZVMUlOSjB0UUxEV3dQWjB5ODBEVFBPWTZOTXVuNHhvelJvWUJnVjRqd1Z4Vl91VWpaRmc?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "AI 메모리 기판이 판도 바꾸는 PCB 시장… 심텍·티엘비 수주 탄력",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HdElWWFpKUTZKNWxOWnVHTEIwQUx0bldscEFBRzBpQmpBemtQRlpBRnlNMDRiVmc3cldFM19CclEtLUFCdklDN0ZENFF4SHptQi05VXVGSTVNZEYxY0JaaHR3cUJ2SnF3blZZUFBPZHpwRUZHb0FV0gF3QVVfeXFMTkd0SVZYWkpRNko1bE5adUdMQjBBTHRuV2xwQUFHMGlCakF6a1BGWkFGeU0wNGJWZzdyV0UzX0JyUS0tQUJ2SUM3RkQ0UXhIem1CLTlVdUZJNU1kRjFjQlpodHdxQnZKcXduVllQUE9kenBFRkdvQVU?oc=5",
+     "l": "pos",
+     "dt": "12-02"
+    }
+   ]
+  },
   "032500": {
    "score": -50,
    "issues": [
@@ -265,17 +191,17 @@
     },
     {
      "k": "뉴스",
-     "t": "AI 데이터센터가 키우는 5G 수요…아이크래프트·대덕전자 성장 부각",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zMDRIRGNaMVU1dU52WFZCd0VxcFFicFhTa0x2bGZCTm9fT2FiUmF5RmRoWnIzaG1oQ3dDZGNDWjZLSVVfRlMwU040QWpZM0hjd0tmVTlUSlpmbEt3SlE5RE1Idl9XS1FEZDdVUE5vYmFENGNvTk1F0gF3QVVfeXFMTTMwNEhEY1oxVTV1TnZYVkJ3RXFwUWJwWFNrTHZsZkJOb19PYWJSYXlGZGhacjNobWhDd0NkY0NaNktJVV9GUzBTTjRBalkzSGN3S2ZVOVRKWmZsS3dKUTlETUh2X1dLUURkN1VQTm9iYUQ0Y29OTUU?oc=5",
+     "t": "코스닥 '강보합'...원익홀딩스·HLB·성호전자·안랩은 '뚝'",
+     "d": "초이스경제",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zVWNvMUJqc1MwaGhoTlNVSUtJQlR5dV9fSFNEOC1ZX0s0Tnc0VVZtcVg3T1c4ZnVVcV9oZDJHd0JGb0JhTmJXSl9GX1BMUkNyOTNwSWxoWnpVdVJRdDN5SFdUMmdzVFQ3WExvWDl5Y210ckXSAXNBVV95cUxNc1VjbzFCanNTMGhoaE5TVUlLSUJUeXVfX0hTRDgtWV9LNE53NFVWbXFYN09XOGZ1VXFfaGQyR3dCRm9CYU5iV0pfRl9QTFJDcjkzcElsaFp6VXVSUXQzeUhXVDJnc1RUN1hMb1g5eWNtdHJF?oc=5",
      "l": "neu",
-     "dt": "12-01"
+     "dt": "12-02"
     },
     {
      "k": "뉴스",
-     "t": "[여의도 투자본부 2부] 엘리스 vs 케이엠더블유 vs 루닛 vs 대주전자재료, 공략법은?",
-     "d": "머니투데이",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4aDNRTFBTWTBRdFh5bFo3MDJnd3RjMlROMG42a2lOWmVJeWFhejR5UFRURExIdzQxMWtrYVVuV0xkMGRqTjFGWlBydXQwRVZ4T3N2S2E4emJmT09XUkFYTk5menRkaWRF0gFuQVVfeXFMT1BaRjRPcHdWZUNORjlGZVpEb2t2WXItcVJ2Nk1nN2VJb2Jwa0xJcFNaNEhBaDhVSFFqUFdnNUF1YzA3eTJxNFk3SjNtU3JJeXBsSFA5dF9YYmxNWGdwZm9CUEdGRTV2b3BRaUMwMkE?oc=5",
+     "t": "코스닥 '하락'...알테오젠·에코프로·주성엔지니어링·루닛 '뚝'",
+     "d": "초이스경제",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EaDJuX09sbXg1TDhoVVdRSk54VEZsS3p2NHkwUkc2eGQwTFhpWEI4aFZRWTJuRmp1ZF9idnBRTF9ZTHJhMHdpUEh5SlJpYzFQLVUtNzY1THowa2xsUUpFOGhSZlNGVUNTeGFyTHVsV3Q2WHPSAXNBVV95cUxORGgybl9PbG14NUw4aFVXUUpOeFRGbEt6djR5MFJHNnhkMExYaVhCOGhWUVkybkZqdWRfYnZwUUxfWUxyYTB3aVBIeUpSaWMxUC1VLTc2NUx6MGtsbFFKRThoUmZTRlVDU3hhckx1bFd0Nlhz?oc=5",
      "l": "neu",
      "dt": "12-01"
     }
@@ -349,35 +275,131 @@
     },
     {
      "k": "뉴스",
-     "t": "동국제약, ‘DK 센텔리안’으로 사명 변경…새 CI·비전 선포",
-     "d": "중앙일보",
-     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yVGVSSUZZRTFiMl9RTVhULVdnM2lENHJmWHZXbHdac0RlNGdkWjhCRklYcG0wV1VQSWFfODRwU1pzQjg5NDgyRGhKSC1xMzY5YmxVVzdR?oc=5",
+     "t": "동국제약, ‘DK센텔리안’으로 새출발…글로벌 헬스케어 기업 도약",
+     "d": "에너지경제신문",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WUN3Q2V0U0dvNlgybThOMERpODQ4Y1JicEdhTmlnb3h1NE53aVhUZW1ZX2VRa3JFWlVWT1ZuQmc1QVgxX255WThPWjNCbVlpcEd1bmxSdklkX2s?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "글로벌 헬스케어 기업 도약 의지 'DK 센텔리안'",
-     "d": "ER 이코노믹리뷰",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Yczg4NmRISE53Rk1TWk5tNDNfRUI0bzdJUTNlR1JVTkV3WG96ckhpNWQydTBYd0taakZuOVNOcjd0SjQ2OUNXZHVrekJMTXNpN2ZhOTFDVXFOSEh1cF9EMUJwcFRpV2ZfQUpCRQ?oc=5",
+     "t": "장수 의약품의 변신...제약사, 화장품·식음료 사업 키운다",
+     "d": "뉴스투데이",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91ZVl5MGlmclRZdHJ3T2twOHY5enV3WDhfU0htY3Y0cS1BbTZFMXVCQWNkdS1iTENfWmVkdjlyc1VXZHFhVUdqNEw3ellVbGtVSnZGN01oZUZIa25xbGc?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "동국제약, 새 이름 ‘DK 센텔리안’ 선포",
-     "d": "포춘코리아",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jMXZKcUwwMWg4UGgzcTlYWHZwVnhwT0Zqbnh3UV91dVdyOGExdVBFTktlUkF0NlM2angtMm5FUnR3ZlJESFluZkxIRXhZZVB5a19vV3lRY3FRZDk3QU1hTEs4TEdfbGZMNkdtaktlc1Z1RG95ZHfSAXZBVV95cUxPYzF2SnFMMDFoOFBoM3E5WFh2cFZ4cE9Gam54d1FfdXVXcjhhMXVQRU5LZVJBdDZTNmp4LTJuRVJ0d2ZSREhZbmZMSEV4WWVQeWtfb1d5UWNxUWQ5N0FNYUxLOExHX2xmTDZHbWpLZXNWdURveWR3?oc=5",
+     "t": "44년 만에 '제약' 뗀 동국제약의 반전 … 전문약도 연평균 13% 성장",
+     "d": "뉴데일리 경제",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYkg3bkhjYmw5S3Rjc04yS1ZBWEltRTJmZ0dkb29IY1dHbHVtX3R4bFdIdDJKTlZmRUF5S0hZYmJJU0hOcDlpRnVCSDhTZDFnT3owR2k2OVZqYWRPWTZObERLMERDLVBFSXdpWW1pTzlTS3BNOXFaRHZrRnJxbXY4RNIBgAFBVV95cUxQYkg3bkhjYmw5S3Rjc04yS1ZBWEltRTJmZ0dkb29IY1dHbHVtX3R4bFdIdDJKTlZmRUF5S0hZYmJJU0hOcDlpRnVCSDhTZDFnT3owR2k2OVZqYWRPWTZObERLMERDLVBFSXdpWW1pTzlTS3BNOXFaRHZrRnJxbXY4RA?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "동국제약→DK센텔리안, 사명 변경의 의미 [뉴스Q]",
-     "d": "스포츠Q",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UV0JsY0E2d3hOZVpIWWZrcjRDWTFneXdmTERyajFfTHBpYmZ0aHBYak5Nc0k0OUFFbFU1SXF6V0RwZDRMNjR0R21mMk5WekRaOG1YREdxeEZsb2VKMDl0aWZOU29ROFNiNkE?oc=5",
+     "t": "동국제약, ‘DK 센텔리안’으로 사명 변경… 글로벌 헬스케어 사업 확대",
+     "d": "동아일보",
+     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IT2JWWEpzR3FpTkJJTHJLTFJDbTdnVDFiSXhndzZLaUQ3Rmd2anRlbmtxVG1wSHJid01VQXFuV1d4UE1Jdk56SUttT0c1NjQtMzVFUHZnVEJhcjNoMWxteG1qby1KMEVuN1plakZJX0hGZjNpcFHSAWZBVV95cUxQdTNEelFMd1ZqODFUdnlqUFZnbzJEZFlDbE91YTQ4UU9VamtidmFzYkxLOFdobXoyem1CY2lMOGdTMHNlU3ZsSHh5dkRNSFFiTVEzTnAyejNMVzZxOS04NlZpLVJialE?oc=5",
      "l": "neu",
      "dt": "12-03"
+    }
+   ]
+  },
+  "295310": {
+   "score": 75,
+   "issues": [
+    "수주"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "단일판매ㆍ공급계약체결",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900293",
+     "l": "pos",
+     "dt": "11-26"
+    },
+    {
+     "k": "뉴스",
+     "t": "머스크의 스페이스X가 그리는 '우주 AI데이터센터'의 청사진은",
+     "d": "데이터투자",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56TFBjeW5YX1BWR2xTbVRXN0lXLS0tVEJyWVZSd29aU0FuWDRiZjNjeEZxbHRYU2N6b3R1OGhZTzdzWXFBWFRfT1Q1eS1KZXhqUDg3ZGd5OW9LMXNwRFJGVGk5UVI4M3BKUnlRMUItaG9BLWs?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "특징주, 에이치브이엠-스페이스X(SpaceX) 테마 상승세에 5.8% ↑",
+     "d": "매일경제 마켓",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zeUxCWDd1SXFvU20tZ3pYa1Vlb1o4alF5eTVkeThRTEhGZVhQeVY3WGd5MXd0dmpfY2FnejhtcGZ1aGI0S0tBUE05VEtOQU1zc3c?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "에이치브이엠, KB자산운용 지분율 6.46%로…보유주식 826,869주",
+     "d": "파이낸스투데이",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VS1pYOFNiU3RPQVV5NEdaRXplY0pVNGE0S05pS01zN0NnQURLb0RRUjJiQkxfU0JfdjhQZTlLX3E4Q05mRFp4UkF2ZFNLYnBhckk0QWctRlp2bnNhdnFMNm84NEtSWHprMV9YSg?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "일론 머스크 로켓에 韓 기술 심는다…코스닥 소부장 성장주는",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LYTJISEl0WGh3cjRFajhHRXhGb2s4LUJoSDlwNlNfWkxCa0NCWkpPX0ZJWF96RUU0b19aSzE3ZGFaMDNXZmlLNDlWdWxpaG11R1dYb290bm5wZzhB?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    }
+   ]
+  },
+  "022100": {
+   "score": 100,
+   "issues": [
+    "자사주"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000198",
+     "l": "neu",
+     "dt": "11-24"
+    },
+    {
+     "k": "뉴스",
+     "t": "포스코홀딩스, 2500억원 규모 자사주 매입·소각…주주환원 강화",
+     "d": "에너지경제신문",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WSnV5d1dVRHFsVHl2ZVJfT2FXbnhjR19LNUZ4SHFEZjZvelpsUmprdTh2VTJxN2FYWnlRNzdTUFJhd1EyT3FCZUtvMjRrRldMTi10b09yZVZFV28?oc=5",
+     "l": "pos",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "포스코홀딩스 2500억 자사주 소각…매각대금 10% 환원",
+     "d": "자본시장뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96ZkZDMWNmTWh6UjlBY09xZmc3LXYwOEM5RkNmSTRwWkhsdmhJNGJwUDNlZGVtdmx1VmthMWN6cnprLU5MQmIwRFF5SHdISmhiZWhKNFJVTGw3SGMzbm95c2RHejU5UW8?oc=5",
+     "l": "pos",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "자회사 지분 매각대금 주주에게…포스코홀딩스, 2,500억 원 자사주 소각 추진",
+     "d": "철강금속신문",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVpyMEg4WFd5NWhQNlFOUW5OMWpVODY5RW1XU054YXZDa3JQbWNxX0h2SVRnRXJINkhnWndUUHhORktqZnlxOThIUXB5QzE3bE9rellCb2dEZWJBTEp4eEViU0x1dFFBNHhVRDZXcnJxdTBEMU0xUXVkNXBwbGljYmE5SlU3RW1VNFI2YXFRcE1Odw?oc=5",
+     "l": "pos",
+     "dt": "12-01"
+    },
+    {
+     "k": "뉴스",
+     "t": "장인화 회장 주주환원 약속 이행…포스코홀딩스, 2500억 자사주 소각",
+     "d": "이투데이",
+     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kdVdMZm5PNjA3ZmU2d2NNVmVtVV9hd29UcnRvTlV3bm9aUGJCY3N0TWFSNjgxa0xXQmdNRlJpdTA2N0Nway1lbTBseVI1WVZUa3d0Rg?oc=5",
+     "l": "pos",
+     "dt": "12-01"
     }
    ]
   },
@@ -414,11 +436,11 @@
     },
     {
      "k": "뉴스",
-     "t": "LS머트리얼즈 신제품 출하와 GS건설 목표주가 상향",
-     "d": "머니터링",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3RmZZeTBTMzBDWW91T250eGFVVUhqUkc5Yk1INzNvaGxJemNoLUZTOWtMZXBoajZmYmtNMDNIQmx4OEVldzJINHYzcjQ3QQ?oc=5",
+     "t": "허윤홍 GS건설 대표, 11년 만에 도시정비 수주 신기록 갈아 치운다",
+     "d": "인사이트코리아",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pS01VRjVJb0s4dUhVSUdRbjlQQVZiWnpaRHpoNGZmUE1DNVZtRDlRVFd5d0NNTXU2YTJTbVhvcng5RmhIa3ZRQ0tidDF4SnZucWJOemxBbXp3eXRxWTI4RGhLeHI4bmdqeklJYmZKek03ZjTSAXdBVV95cUxQTDFMcHFxMmpiT2EweU5Da21tNTBmS3lWUFJ6ZG5FeUV6c3Fac0JGTldGY0lsWjVUSGJGUkFZUDZjRWVGdjU2OFFnbzQtcnZkalBhMmNXakRYdy0yMGpBTW01dUE5YmVFME9DT1ZmOEI2aWhrTXZNSQ?oc=5",
      "l": "pos",
-     "dt": "12-02"
+     "dt": "12-03"
     },
     {
      "k": "뉴스",
@@ -446,89 +468,15 @@
     }
    ]
   },
-  "356860": {
-   "score": 50,
-   "issues": [
-    "수주"
-   ],
+  "050890": {
+   "score": 0,
+   "issues": [],
    "news": [
     {
-     "k": "공시",
-     "t": "자기주식처분결과보고서",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001475",
-     "l": "neu",
-     "dt": "11-30"
-    },
-    {
-     "k": "공시",
-     "t": "의결권대리행사권유참고서류",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001404",
-     "l": "neu",
-     "dt": "11-27"
-    },
-    {
-     "k": "공시",
-     "t": "주주총회소집공고",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001265",
-     "l": "neu",
-     "dt": "11-27"
-    },
-    {
      "k": "뉴스",
-     "t": "메모리 풀링 시장 열린다…엑시콘·티엘비·퀄리타스반도체 주목하라",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HeWlsVFRXaUtxTThxNGx1czJIOFNySFk5RUZfd3llSmNCbERmMkxOSjA5T00xWnVvbXhDNG1RcUJWS2g2MWIzdGtpN1FZRFd2VTN0WHRteTkzWWhEZk1Cd3NvaTRJQVg0ZmJUTURmWGZuWDTSAXdBVV95cUxQWXZnNUswNExMQ09GbWR3QlBMMVktN0l5cHphMjdja25VOVVkdUNjUnBaVDl5MDhRLVZHMk13Y0kxUDVXd3hWWnpyX2I4ZVY2YTZJSEx5TDVNRmIwSjJEVFVOaTBqUE83TVpERUdYcUZqUDZpZWNUVQ?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "AI 서버 전력 효율 높이는 소캠… 대덕전자·티엘비에 무슨 이슈 있나",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kWWllRXA5RzlmRGZUcmdGbjUxR09PcFBDMUxtLW5CY3NqS08zcFJ3dXFSRl92T3RjWnRMck1kS1RPMlJ2VTFJTkowdFFMRFd3UFoweTgwRFRQT1k2Tk11bjR4b3pSb1lCZ1Y0andWeFZfdVVqWkZn0gF3QVVfeXFMT2RZaWVFcDlHOWZEZlRyZ0ZuNTFHT09wUEMxTG0tbkJjc2pLTzNwUnd1cVJGX3ZPdGNadExyTWRLVE8yUnZVMUlOSjB0UUxEV3dQWjB5ODBEVFBPWTZOTXVuNHhvelJvWUJnVjRqd1Z4Vl91VWpaRmc?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "[장중수급포착] 티엘비, 기관 5일 연속 순매수행진... 주가 +7.51%",
-     "d": "뉴스핌",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYdXgtQnVPOEwxU3U4SE1zU29WRGs2TUZweHpucFJZZDFsMDRsbGRuWXdIU2lSN0Q1ckxQeWVzTkprU1lkU1BKWHg5ZHl6T0Q2dzB5Ukp4VnJyMzRS?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "AI 메모리 기판이 판도 바꾸는 PCB 시장… 심텍·티엘비 수주 탄력",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HdElWWFpKUTZKNWxOWnVHTEIwQUx0bldscEFBRzBpQmpBemtQRlpBRnlNMDRiVmc3cldFM19CclEtLUFCdklDN0ZENFF4SHptQi05VXVGSTVNZEYxY0JaaHR3cUJ2SnF3blZZUFBPZHpwRUZHb0FV0gF3QVVfeXFMTkd0SVZYWkpRNko1bE5adUdMQjBBTHRuV2xwQUFHMGlCakF6a1BGWkFGeU0wNGJWZzdyV0UzX0JyUS0tQUJ2SUM3RkQ0UXhIem1CLTlVdUZJNU1kRjFjQlpodHdxQnZKcXduVllQUE9kenBFRkdvQVU?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    }
-   ]
-  },
-  "069540": {
-   "score": -62,
-   "issues": [
-    "자금조달"
-   ],
-   "news": [
-    {
-     "k": "공시",
-     "t": "주요사항보고서(자기전환사채만기전취득결정)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000654",
-     "l": "neg",
-     "dt": "11-26"
-    },
-    {
-     "k": "뉴스",
-     "t": "[종목+] '로봇 대장주' 레인보우로보틱스, 삼성 협력 확대에 '기관·외인' 유입 확대",
-     "d": "뉴스핌",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Oa1Q3SWtTYkx6aHpoWEVtRUVFUHhVY2N1SHd1VWpZOWJUR2kzR3h1UGd1RVhmaUZYYko1TDZHOUFWSDY3SHhPTnZrS28yN2llQ2RIRnpjX1FSeWpO?oc=5",
+     "t": "쏠리드, 프랑스 딥테크 펀드에 300만유로 출자…유럽에서 기회 모색",
+     "d": "전자신문",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByRGNucFUxV0h5WGFrdmpsLXE3bnlvM3Mya2FsZ0VBMTNNY0hCTHY0SF83eFpKTXNYY1RjNEotMEJnODllSVNJSUt3cGpZQQ?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
@@ -542,259 +490,60 @@
     },
     {
      "k": "뉴스",
-     "t": "[속보] 광통신 관련주 일제히 상승…우리넷 10%↑ 티엠씨·LS·대한광통신 등 강세",
-     "d": "CBC뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03cDlWTTItQ1VUdWt6bWR2Q29iUEdCbktKSGRTcl9zX2VVd3FkT194V1RKM3BQNXRMQmw5MlJvRUFqLU55Q2ZiOFhLYV9iNS1CSGtHdGcwS2N0X0V1UEM5UEdPbHNGSDRo?oc=5",
+     "t": "한국투자증권 \"쏠리드, 북미·일본 통신망 확대 수혜.. 목표가 유지\"",
+     "d": "글로벌이코노믹",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUWtUbHdta2RYV0dodkdacFJKbHVvWW11c1RjUzd0Z2hEYlpOWUEwNjY3cmFKNy1weVdpM0U1Vm9pZjU5NnF3ZHMydU1yMHc2OEFGU05uTkhlYUd0RDNVX0NIOC1HcTUzdGRja0EwMnU1WmY0MU9aTVRRNlpGZy1yczR0T0lpXzlC?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "빛과전자 12.37% 상승…제14회 전환사채 조기 취득 결정",
-     "d": "잡포스트",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xdE5idUJveHZscVhfUXp3SVh1SEZHQ0NGQmR4ZjJINmZjSjNwWWpOVzI3Vi1JSm9nVFRibnFtcXVKRGtlVE5HVHpwR2V2Y1puMGd3YUYwVEh3cFdmQm81UDlRWEpCQ0VPRnVWMWZJVnk5UdIBckFVX3lxTE4xdE5idUJveHZscVhfUXp3SVh1SEZHQ0NGQmR4ZjJINmZjSjNwWWpOVzI3Vi1JSm9nVFRibnFtcXVKRGtlVE5HVHpwR2V2Y1puMGd3YUYwVEh3cFdmQm81UDlRWEpCQ0VPRnVWMWZJVnk5UQ?oc=5",
-     "l": "neg",
-     "dt": "12-01"
+     "t": "쏠리드, 북미 실내 통신망 수요 확대…日 시장 성장 기대↑",
+     "d": "프라임경제",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfTTY2elBPaldrVHMtQ24xbm5ta25oaW9GYXEweGdSR1N2S1pJdElQWlZUamJPeHl4bGMtLXpSaW95U0l4UlJVa05IcDA1SHZKc3JuMVJVQVZ5eEdPYUJBQWhadUR5bkhiVTlZUQ?oc=5",
+     "l": "neu",
+     "dt": "12-03"
     }
    ]
   },
-  "181710": {
-   "score": 0,
-   "issues": [],
-   "news": [
-    {
-     "k": "공시",
-     "t": "기업설명회(IR)개최(안내공시)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800671",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "공시",
-     "t": "[기재정정]타인에대한채무보증결정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800697",
-     "l": "neu",
-     "dt": "11-23"
-    },
-    {
-     "k": "뉴스",
-     "t": "2027년 첫 NHN 홀덤 승부에 상금 18억원 걸려",
-     "d": "게임와이",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QZHc5eURkV2VjYnFwUXVQZ21JbTdmcFo1R3pBeTlGSVE2QWNaNmJpbmVoTmpVazhQandlc0FqaVlIckRjd1RhcXdCMjdiSFZLRWpIeGFfRldneTQ0TGl4RXlUSERtUdIBakFVX3lxTFB6bXhEcmduamcyOWlaNU1NT1lOTXlIRy1FRjE5YWJremdrU1Zxd3hrdjlqSmxfN0hrcGtjN0hnOGVEb3J2R3lHSFRUcy1yNlBjamlZdlhwZGxlSnplMHJlWlhPWFVMMHRGYUE?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "“파인·장성 AI·NHN 등 데이터센터 줄줄이… 장성을 첨단산업 도시로”",
-     "d": "서울신문",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XZUxUWDZ6aEZwNUNYRmNHNzNKTmFHODFaSXVJdE1TRkJWMXhfeUZpczZnMjVlWkJocWptUnJnT1Z5Tjd1cUhQbXg1Q21rSUR3MnBV?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "삼성증권, NHN KCP 내년 영업이익 742억원 전망",
-     "d": "비건뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nZmk4RXVDc254RF9CZmxoNjVRbVFqQTBTUGtPb1ZYOWFiRFVBdmZ6S0lwd3RYaWJqcG9NWkxfbEt0Yk1JblAxSVJSR1NlSTYybjQtdVVJQ1FMRC1VbUNucTZNOVhkUQ?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "NHN KCP, ‘KCP POS+’에 AI 메뉴 등록·번역 기능 도입",
-     "d": "인더스트리뉴스",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE51OXpjbmNfdmgwbVZjSkYwN3ljc09uVllhanFuVkpwNVVWQ3REOVhNdFJnNWY4b09hUzhaemt4OUFIOWpUU3RyeUxtUUJpRVVSU0hpMGw1NjJxRmpEVVhYOGg1R0NiazB6dVUxeEtFcjMydw?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    }
-   ]
-  },
-  "064400": {
-   "score": 0,
-   "issues": [],
-   "news": [
-    {
-     "k": "공시",
-     "t": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000468",
-     "l": "neu",
-     "dt": "11-30"
-    },
-    {
-     "k": "공시",
-     "t": "기업설명회(IR)개최(안내공시)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800401",
-     "l": "neu",
-     "dt": "11-27"
-    },
-    {
-     "k": "공시",
-     "t": "동일인등출자계열회사와의상품ㆍ용역거래",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000300",
-     "l": "neu",
-     "dt": "11-20"
-    },
-    {
-     "k": "뉴스",
-     "t": "특징주, LG씨엔에스-스테이블코인 테마 상승세에 6.24% ↑",
-     "d": "매일경제 마켓",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adkRvWUhDQzAzX1hnMTFrV1RPcGQ2ZkxyQmh4N003UEJEdWxhSXRydjBUS2w5NUgzc0FyUTYzWE9Fb0xPOHlVRG1OOU9mRVFLT3c?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "LG씨엔에스 7만5550원…자카르타 30MW 데이터센터 준공",
-     "d": "잡포스트",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lZC1VVXd2NkdpbDJ1bFdKeE5KbWNjSWJKVlYtQVpNcklnbWUtTkhtd0sxOEJySy10a1g4SnVkR2xDYnZ4RmJZWTZaNXNWWEl1blJwY0VSWmN1NmhmWVFyc0c0NHRnY2xJeVJ5WE9ISm1mQdIBckFVX3lxTE5lZC1VVXd2NkdpbDJ1bFdKeE5KbWNjSWJKVlYtQVpNcklnbWUtTkhtd0sxOEJySy10a1g4SnVkR2xDYnZ4RmJZWTZaNXNWWEl1blJwY0VSWmN1NmhmWVFyc0c0NHRnY2xJeVJ5WE9ISm1mQQ?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "[오늘의 IR] LG씨엔에스ㆍ애니플러스ㆍ메디포스트 등",
-     "d": "이투데이",
-     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kMkhvVUVwQzBHeTBwbXRralNVS09ucGVRekhyZ0ZuME9PYm9rV19rdmlVb0RWM0padF9KeUdYbmpiSEM5U3ZUOFRKcXNidzRMelVwag?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "미래에셋증권, LG씨엔에스 2027년 최선호주로 제시",
-     "d": "비건뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCZTZOdlZseVMxMHNEbDZGd3Y2b2hsTVh6ZUx0NXg5RlMtaFZDRTYySDFNZW1lN0tGX2F0aVA4SUIyb3l3Q2RTbjVoR3pKaVlsc3Boc1pPeDNaUmxfc3NxVXZNTXRVQQ?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    }
-   ]
-  },
-  "102710": {
-   "score": 0,
-   "issues": [],
+  "098460": {
+   "score": 50,
+   "issues": [
+    "수주",
+    "실적 개선"
+   ],
    "news": [
     {
      "k": "뉴스",
-     "t": "미리캐피탈매니지먼트 측, 이엔에프테크놀로지 주식등 보유 비율 1.42%p 증가",
-     "d": "디지털투데이",
-     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GYVRvRTg4NzFRNEJUM2VWUkVhVEMwTnFTRmZITHpoTTlGd1hfYnlOMWlDbjNGdE9SeTdLYS1sMFpzUm52UlcwdzV4ZE9EYVZyWU81elpsd1Vvem5MOXpEcGFfZzZacG1yQjN0b1ItRmNQcmRfQzgzbHRLTQ?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "미리캐피탈매니지먼트, 이엔에프테크놀로지 지분 8.14%로 확대",
+     "t": "JP모건증권, 고영 지분 6.25%→6.21%로 축소",
      "d": "데이터투자",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DQVJQTUZMLWxuSmxUMUM4aWFIa1Bvbzg1VnE3bXk2QXZ6bldXUFNYOWR0WnY5dS12bGprX0YwN0NNYWZGbHF2VVpQa01SUWQ3UVF1VzB2anNqZ1VsQ1pvMDVCcTNjaDFnWFJ4TkhhZG5SZGc?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwazFUTmJRcDQ0TW9VTzliX3oxblpPRDhZZl9KeGUwb2pnSmxEUFRnWnpwZ19jcW95WTRiUlpMTmpUaUxTN25oS2lXYkJqMzYyeE1wamR6THNscy1pOTZfYmhYTXZVSVJ4SXJ4VF93eVJiN1k?oc=5",
      "l": "neu",
-     "dt": "12-02"
+     "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "이엔에프테크놀로지, 미리캐피탈 지분 8.14%로 확대…장내서 202,583주 매수",
+     "t": "고영, JP모건 보유비율 6.25%에서 6.21%로… 보유 주식 4,236,798주",
      "d": "파이낸스투데이",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQ2VXS2dPcDl4TEpONWhPRGdabWtnX0xuV1hMbUtjekRNcGxldTNVUG1PZjRwTjAzUkZ1UEJCUFRuTU5EcXRwbXhtSDZ2Nm5Jcml1Vm90alQycVE2aUNvTmZpdHlVRVp6MjNDRA?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FVnRlQkE5NjdMWlF3WklfN2F1YkhsTV9nUnNQZVl1SGNOd3o1bTlucUh4OUFhU2QzbkkwN01Md0t4ZDRNc0RROGJHbE8tTDFobHZrcWgwSi1QZ0xNanJBcnBrQjZOUjZDTHpVYg?oc=5",
      "l": "neu",
-     "dt": "12-02"
+     "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "[장중수급포착] 이엔에프테크놀로지, 외국인 5일 연속 순매수행진... 주가 +4.13%",
-     "d": "뉴스핌",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WNW1FNnJSNExZc3BJbnFMLU5Ma1BnQjh2MWVkc3U2UDlmME1DbS1Vd21YT0lMZGNHeFBNaFRaMEJoV0FEcVY1TTVUVFNmNGhBT2U5c18tSXVZdlA3?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    }
-   ]
-  },
-  "218410": {
-   "score": 50,
-   "issues": [
-    "수주"
-   ],
-   "news": [
-    {
-     "k": "공시",
-     "t": "기업설명회(IR)개최",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119900107",
-     "l": "neu",
-     "dt": "11-19"
-    },
-    {
-     "k": "뉴스",
-     "t": "우리넷·쏠리드·케이엠더블유 주가 신바람…통신망 투자 회복 기대",
+     "t": "AI·HBM 투자 확대에 반도체 장비주 강세…한화비전·고영·예스티 무슨 호재 있나",
      "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xcmFKRi0xTHMxMk10bVFhYVA4MGRWZEF6amVXS29yRWxuc1htVDI5cUduXzI3RTRBSEdqa21VZmxUcnZHRmpablJyZTdDLUVUZHlDajlGRW5XSlFidy1DT3dCdTNyVVNtVnVtRWRMSTFsNUc1NDhV0gF3QVVfeXFMTzFyYUpGLTFMczEyTXRtUWFhUDgwZFZkQXpqZVdLb3JFbG5zWG1UMjlxR25fMjdFNEFIR2prbVVmbFRydkdGalpuUnJlN0MtRVRkeUNqOUZFbldKUWJ3LUNPd0J1M3JVU21WdW1FZExJMWw1RzU0OFU?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVEtJZjdIWHNrZ01vNVpnT09NUVh5MVhXenVod0kzVFplTlhwV1ZJRFZoTk9HSS1WelVJVEdVcGowMGJVbm9WXzhTX1I1RVBkdFlvVFVZVXNjQ2xRNDcxN0pZU0NiRklmWkFsc1d3dGlodkHSAXdBVV95cUxOZG1UbUVVcUctM3Bqc0dzcUFKdmVJbkd0bHdmNFFWd1VFeFZQTW5VVmdzT1VEeU53dkx5T2VYUVNITkNsaWJpamljSVoyUVBnZGNWb1A4d2dEQWc5Q000alVqWTJwckJLZElDUE1kSnl3OGpjZjZHWQ?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "특징주, RFHIC-광통신(광케이블/광섬유 등) 테마 상승세에 7.32% ↑",
-     "d": "매일경제",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YV2pvV1lRRHFXaW1LbDlzbGI3eTZRcGNNNlRyQ0tyd0wzc0hZaG41UjlaZGF0bXRtZ2p4cnRRYnJ0MzB3RGFnb2VtRUk3SE5fNUE?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "바닥 다진 K-방산…저가 매력·기관 러브콜·수주 기대 `삼박자` 갖췄다",
-     "d": "매일신문",
-     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HclBHREJDN1h6YjVldnFnek9mamZDYVVNMlJ4ZXNEcGhST0hiU2lrd3l0cDRHSHhuVDctZXdFU1JISHB6OVdiYkg5d1IxWVViRUZZYjRJQUtTSE9wZ0NnSjdB?oc=5",
+     "t": "고영, ‘스타링크’ 공급망서 추가 수주… “4분기 산업용 매출 사상 최대”",
+     "d": "Chosunbiz",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXl5Q2JTamJhWW5RUkZ2S0ZGdjNTY3NUQ2Q2aWJZM1FiZHhkQW8wRVRNRUdKVUJnTl84WGVFYVR5WEZFSUk3SnlwUHpUTmNnTUJVajltYUJ5TWlVMVJvcFpONXdJRFZUS2ZpOGYwUkc5aUFPWl9VNlZMYy1wRTRTWFJB0gGWAUFVX3lxTE9udklNbzhxaU56T2VBZTc2THVtSHUwenZpeVhDaC1ha202bGdrUVBJQjE0M2huVnR2QmpzeHRHVTg4S3VfMDNNNnl1dmRWU3k2V3R4OVladUtuS2NXWEs4XzJMbF9oeGZvY1dTOVhMYjI4SlAtazJLNnprS2hQc0p6SFVnZjhKdFh5NE9RR2hLR3VEX0lGZw?oc=5",
      "l": "pos",
      "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "LGU+·SKT도 '5G SA' 상용화…통신장비주 일제히 급등",
-     "d": "경제투데이",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpdXRHTkVPVm1VZkpiVzFPZi1rTWtMdTA2ZGdqRThGNEFDMFB1MmFadDgzWEZoeHpSWklROXEwa0pLUmtKS2djbDhpUk1rSTFSMFgxZ2xicU8wQnNveGtEdWpOdmVpbjMzcUlj0gFrQVVfeXFMUGl1dEdORU9WbVVmSmJXMU9mLWtNa0x1MDZkZ2pFOEY0QUMwUHUyYVp0ODNYRmh4elJaSVE5cTBrSktSa0pLZ2NsOGlSTWtJMVIwWDFnbGJxTzBCc294a0R1ak52ZWluMzNxSWM?oc=5",
-     "l": "neu",
-     "dt": "11-30"
-    }
-   ]
-  },
-  "348340": {
-   "score": 0,
-   "issues": [],
-   "news": [
-    {
-     "k": "뉴스",
-     "t": "원전·로봇 투자 기대 커졌다… 레인보우로보틱스·두산로보틱스 '신바람'",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84dFVhTUhGN3k1NHYxWjNCUm4wYUVrQWF1RVB6QUhMQXV5SUFxV01sVFdJVktjQ2pBR0JxcXNYVzNNUlhkeExzakVjMjFjcjAtNkctblhzOHprX3lySjFOeXJwRFZYWW91OVdUREVvbzNVTTjSAXdBVV95cUxQbm5odnp1N2lRQ3p6NjhEYURRQzRuOF9UWTZFN2RyM0FGZWdJY0ZHdXlaRzd4NUFzVmxRVXZTZUF1ZkpXaHpIZVRYdUJVUjRRNDY5RDJmYkRxSWo0ZVhPbFA2clQ4eVFTVGx6N21pejBSZTlWMjNFcw?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "경북도, '지활투' 활용 파운드리·관광·에너지사업 가속",
-     "d": "뉴시스",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvU28yLUJXMzdFZkkyaXNNWjRmQl9vYTJpaHVLMkYzUzdYTmNoRU1QdHJjbUoyanFrU0Y1NlVsOG40a0YwaU1JMHR2a2ItckdXbDR1U1FTNFQ1cS1LNV91dA?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "한국, 외환보유액 4493억달러…4년7개월 만에 최대",
-     "d": "인더스트리뉴스",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tOTRWbC1pUVpPbkpmdktxeGhVOGZuRVg1NTV3OTBVQ2hOaXdnRk1vQXNMNElRRTgtbkV6QVZXbkNkWEZjWUViUXowOUk5ZTVOdkRSMEt1WkxSZXB2VnBBUDZMYzhrRGlCNWxPa3F2bWwzUQ?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "경북도, 141억 출자로 1조5453억 투자 유치…전국 최다 4건 선정",
-     "d": "대한경제",
-     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tSHJXVnlUVm52Ukw5SEttdGVjaFc2TEdOYUVxYXZUaE1raDFQZ25uMDJzNVVBTUVCMFVCTWZmazF5SUpfWUNLeGFiRUExY0NlUzNxYVQ3OUlzY0pfVURVaTF1NDNleDVzT0dQSzR2bzBwV1h5?oc=5",
-     "l": "neu",
-     "dt": "12-03"
     }
    ]
   },
@@ -814,7 +563,7 @@
      "k": "뉴스",
      "t": "HPSP·리노공업·한미반도체 '싱글벙글'…AI 반도체 밸류체인에 돈 몰린다",
      "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zVktheU1JQ2w5d0J1V29VaGJjN2dlbzdibDZCZXJhV3oxUm40Smt6ZGc0R1lOd0FKanpZWlFBNXRTTVZ6SHJDVnVQRG5ZWWt3alBvWENiWUJZSVZDRWVLNEc4ZlVTZE1QcG1nUi1VQllXM20tY0E00gF3QVVfeXFMTzNWS2F5TUlDbDl3QnVXb1VoYmM3Z2VvN2JsNkJlcmFXejFSbjRKa3pkZzRHWU53QUpqellaUUE1dFNNVnpIckNWdVBEbllZa3dqUG9YQ2JZQllJVkNFZUs0RzhmVVNkTVBwbWdSLVVCWVczbS1jQTQ?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85T0lma3NJdUo5dnk3WnZLamNQbFlSUTJCN3FDS0gzbG9KUElwMWZrYjl2dDJsaG50RU90NkVkclBib21kX05rd3N6WU1jeURGc0RsNE1JSFN5dC13UGJZZUFyTnk4anM3M2Z1UVZvRzBTQmfSAXdBVV95cUxPM1ZLYXlNSUNsOXdCdVdvVWhiYzdnZW83Ymw2QmVyYVd6MVJuNEpremRnNEdZTndBSmp6WVpRQTV0U01WekhyQ1Z1UERuWVlrd2pQb1hDYllCWUlWQ0VlSzRHOGZVU2RNUHBtZ1ItVUJZVzNtLWNBNA?oc=5",
      "l": "neu",
      "dt": "12-02"
     },
@@ -836,6 +585,412 @@
     }
    ]
   },
+  "348340": {
+   "score": -100,
+   "issues": [
+    "자금조달"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "전환사채(해외전환사채포함)발행후만기전사채취득",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900446",
+     "l": "neg",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "경북도, 지역활성화투자펀드로 1.5조 유치…내년 4대 파운드리 본격화",
+     "d": "Dosya Haber",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUjRkR3NOWXhrcUZkZW9WNzZiQkZFUVdkZm95c0YtTy1IZlVkYVRZclJOVVZDWUs3eFBwSTRfaFNWbTlUOU1ITXFlZk45LVFyTVc4N0o1N1BfWmhEekwyczA1MGp2UUZY?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "뉴로메카, 20억 규모 전환사채 취득",
+     "d": "한스경제",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yLWVCWW1aNTVYbzQ3aXR3Sk1xbi1QaGg4SWJDN2s5UFlBMXJxMC1WdUxWRkw1UW5kcy0wN0NKdS13dnZLcGl6UmZKOWQ2OTdpOWNFbG9tNDNfbmhtbHRTc0ZBX3llNlFoajFv0gFvQVVfeXFMUEtLaERjVDdjd3ZVMmlIQURFcDYxVUVIYXlwZkxoQVlQQnVEemJaR3NnblR2cTR6X0hPd25mWGdaUzk1RWZnalliZFJ3Wm1XWUg0ZVV6aWhPTVVZNi1iMTBVUTNPMGZtOGhYenZzSE5z?oc=5",
+     "l": "neg",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "뉴로메카, 2회차 전환사채 20억원 만기 전 취득",
+     "d": "디지털투데이",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3NG55TC1SSElXYzNYcUx1WHNKQmMxY0RZZVJvNkZnck9ON2RNcHZnTVNQRnNJWkJQNmJiUmFaWTdVSkhlS0xvQ1c1a1RoeFdrYzB2aE1PWkI3Wl9qTkZVNWtWZkVGZFlHT2xpZHlCXzhXeWp3ZGFUOEFLaw?oc=5",
+     "l": "neg",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "뉴로메카, 전환사채 20억원 만기 전 취득…취득금액 2,081,414,000원",
+     "d": "파이낸스투데이",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbF9ES3I2ZENiOFNCM0Rwd3hhalpTVkZQeGhtTmVibENvdWRzcDNhTjlLOW5wd1NWdjhBa2doV3Z6SmlXVVEtOG8wUnpUeTFSM0dtY25VTllvZjRNQVRIb0hKeGtUdXYzMUVzVQ?oc=5",
+     "l": "neg",
+     "dt": "12-03"
+    }
+   ]
+  },
+  "218410": {
+   "score": 50,
+   "issues": [
+    "수주"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "기업설명회(IR)개최",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119900107",
+     "l": "neu",
+     "dt": "11-19"
+    },
+    {
+     "k": "뉴스",
+     "t": "스페이스X·방산 기대감…최근 한달간 58% 오른 RFHIC",
+     "d": "한국경제",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qVm52MXpCUGFZWUhjUlEySUNPMURDYXQ3ZHJJLTlVLWhyMlRrZjlMWlF6WC1vTWRwS1Fkcnh3UElaeS1Ea1czeE9XVXBxOVJqZDJrV0diRGRVZw?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "우리넷·쏠리드·케이엠더블유 주가 신바람…통신망 투자 회복 기대",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xcmFKRi0xTHMxMk10bVFhYVA4MGRWZEF6amVXS29yRWxuc1htVDI5cUduXzI3RTRBSEdqa21VZmxUcnZHRmpablJyZTdDLUVUZHlDajlGRW5XSlFidy1DT3dCdTNyVVNtVnVtRWRMSTFsNUc1NDhV0gF3QVVfeXFMTzFyYUpGLTFMczEyTXRtUWFhUDgwZFZkQXpqZVdLb3JFbG5zWG1UMjlxR25fMjdFNEFIR2prbVVmbFRydkdGalpuUnJlN0MtRVRkeUNqOUZFbldKUWJ3LUNPd0J1M3JVU21WdW1FZExJMWw1RzU0OFU?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "특징주, RFHIC-광통신(광케이블/광섬유 등) 테마 상승세에 7.32% ↑",
+     "d": "매일경제 마켓",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12Sm1HRXNQWl9KVmJma180ZUZuSjZaTXhNalhWV2hXYmk2TWE0QTI4WjRqZk12SEJXTmhjRU56NzlHbW0ya081dThVLVpPOF9JeUE?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "바닥 다진 K-방산…저가 매력·기관 러브콜·수주 기대 `삼박자` 갖췄다",
+     "d": "매일신문",
+     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HclBHREJDN1h6YjVldnFnek9mamZDYVVNMlJ4ZXNEcGhST0hiU2lrd3l0cDRHSHhuVDctZXdFU1JISHB6OVdiYkg5d1IxWVViRUZZYjRJQUtTSE9wZ0NnSjdB?oc=5",
+     "l": "pos",
+     "dt": "12-02"
+    }
+   ]
+  },
+  "102710": {
+   "score": 0,
+   "issues": [],
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "두산·덕산하이메탈 강세…AI·HBM 투자 확대에 반도체 소재주 '싱글벙글'",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LV3hNbUZKdUJyVzhyOVRMd3FFTUluWkJvR1pNd21pNFJMWjRoVWN4VWRiTnlTVXkwLU1aS1FaczBkRFpMX3l3OEZwV0tHV2ZaSjZSYXhKQWI4dkdkZC1vQXl0RGRnTHNyS2hkUEg4SF85SWR1X1JN0gF3QVVfeXFMTktXeE1tRkp1QnJXOHI5VEx3cUVNSW5aQm9HWk13bWk0UkxaNGhVY3hVZGJOeVNVeTAtTVpLUVpzMGREWkxfeXc4RnBXS0dXZlpKNlJheEpBYjh2R2RkLW9BeXREZGdMc3JLaGRQSDhIXzlJZHVfUk0?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "미리캐피탈매니지먼트 측, 이엔에프테크놀로지 주식등 보유 비율 1.42%p 증가",
+     "d": "디지털투데이",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GYVRvRTg4NzFRNEJUM2VWUkVhVEMwTnFTRmZITHpoTTlGd1hfYnlOMWlDbjNGdE9SeTdLYS1sMFpzUm52UlcwdzV4ZE9EYVZyWU81elpsd1Vvem5MOXpEcGFfZzZacG1yQjN0b1ItRmNQcmRfQzgzbHRLTQ?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "이엔에프테크놀로지, 미리캐피탈 지분 8.14%로 확대…장내서 202,583주 매수",
+     "d": "파이낸스투데이",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQ2VXS2dPcDl4TEpONWhPRGdabWtnX0xuV1hMbUtjekRNcGxldTNVUG1PZjRwTjAzUkZ1UEJCUFRuTU5EcXRwbXhtSDZ2Nm5Jcml1Vm90alQycVE2aUNvTmZpdHlVRVp6MjNDRA?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "[장중수급포착] 이엔에프테크놀로지, 외국인 5일 연속 순매수행진... 주가 +4.13%",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WNW1FNnJSNExZc3BJbnFMLU5Ma1BnQjh2MWVkc3U2UDlmME1DbS1Vd21YT0lMZGNHeFBNaFRaMEJoV0FEcVY1TTVUVFNmNGhBT2U5c18tSXVZdlA3?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    }
+   ]
+  },
+  "204620": {
+   "score": 0,
+   "issues": [],
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "서울시, 외국인 관광객의 결제·관광 편의 높이기 위한 구축에 본격 착수",
+     "d": "환경포커스",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JZUlMN1hiTTh0VTM3QllXY1hPdU90Zmx2OWlwdkNUOHZDY1g0Zk1WeDlUQ1JPcDdrdzJ4SVR0WkZJanA5UkRTWEJlRG1pLUJnUlJuTDRkWVU5cjBfSmkzUkNFSQ?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    }
+   ]
+  },
+  "059090": {
+   "score": 0,
+   "issues": [],
+   "news": [
+    {
+     "k": "공시",
+     "t": "[기재정정]최대주주변경을수반하는주식담보제공계약체결",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900965",
+     "l": "neu",
+     "dt": "11-30"
+    },
+    {
+     "k": "뉴스",
+     "t": "미코 주가 상승 중",
+     "d": "아시아뉴스통신",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvd3dqVGp4MmQtdWpNTl9LcXZ5LWpYSURzV2dmcXYwZHQtUWxtZ2JBdDl0UnJqQTdkVUZOcXBMY3B3UldOQXZjdFFRcHlia1AzLWVVa1FvbVltczVLMi1JZUlHZmJaWDNyOUV0ejFoS0J4Y3pW?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "정가은, 수영복 입고 셀카 찰칵‥48세에도 미코 출신은 다르네",
+     "d": "뉴스엔",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xd3ZzQlJSaHVsbFp2NFByWUt5Q1Y3cE9paldzczN5TEpBWmFkdG5ZY3ppMXU0MzY1LXlwU2UwSnRSTkQwV21SaUdMUjV3OXRTc25LRTdPMjNORjBqdjYtZ2JXV29uWFFnR2d6T2tWOGRTV3JxVkFjSTRlSQ?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "[장중수급포착] 미코, 외국인/기관 동시 순매수… 주가 +9.42%",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kclNVSlpKUWU4OUo2RmxCcDhqdjJQdGFVRkVGRTFlM1pZcTVoZVhLNGRycmZBVzZfWVZ4UWhTS2tCRExzMzcxai1QWko2dGZHWjhCR2toOWptazJ4?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "미코·에프에스티 이어 두산까지…반도체 소재 부품주로 투심 이동",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDZjZGSnlHWFVXeXpXMVduakxMQmNmQTVJY3lxQnVyQWNKVTBzRkVrVlV4amZWMG0yS0ZaOUwxNC1jTktwaV9TeHVRNFNiclVzQlB0VDg1SmJZMXJpQXJkblF6NTJYYWZXXzJrVEdCQ0FETk5tNEE40gF3QVVfeXFMUENmNkZKeUdYVVd5elcxV25qTExCY2ZBNUljeXFCdXJBY0pVMHNGRWtWVXhqZlYwbTJLRlo5TDE0LWNOS3BpX1N4dVE0U2JyVXNCUHRUODVKYlkxcmlBcmRuUXo1MlhhZldfMmtUR0JDQUROTm00QTg?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    }
+   ]
+  },
+  "403870": {
+   "score": 38,
+   "issues": [
+    "자사주"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "자기주식처분결과보고서",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001678",
+     "l": "neu",
+     "dt": "11-30"
+    },
+    {
+     "k": "공시",
+     "t": "최대주주변경을수반하는주식담보제공계약체결",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127901080",
+     "l": "neu",
+     "dt": "11-27"
+    },
+    {
+     "k": "공시",
+     "t": "주요사항보고서(자기주식취득결정)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000377",
+     "l": "pos",
+     "dt": "11-24"
+    },
+    {
+     "k": "뉴스",
+     "t": "[공시] 12월 4일, 코스닥 상장사 74개 종목 자사주 매수 신청",
+     "d": "뉴스티앤티",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54R2YyVWtyYnZCQzB3Y19ubXRQVmpzMWJxTHJ5SV9OejNZb3Q5N1duekoyS2FvTkw5YkM3SlpEem9BLWp6QTJzVS1DMmR0VlR0amR2SHlxRDRma1oxaHR5ajdCMlhORTlQWFE?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "HPSP 4만5400원…자기주식 1000억원 취득 계획",
+     "d": "잡포스트",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE56WFlIODVFTDhSbEtjS21jcFJBSGVEX1c5dURsVGk1eVdtU1RKNDcyTTNpZzB5S0JUczJhTnVuazVicEloYlVTYVAySEljNXF1c3pxbTBiRkNEUl9tekhJV20wcmxKQmhWRXZZd25QRF9sZ9IBckFVX3lxTE56WFlIODVFTDhSbEtjS21jcFJBSGVEX1c5dURsVGk1eVdtU1RKNDcyTTNpZzB5S0JUczJhTnVuazVicEloYlVTYVAySEljNXF1c3pxbTBiRkNEUl9tekhJV20wcmxKQmhWRXZZd25QRF9sZw?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "[공시] 12월 3일, 코스닥 상장사 74개 종목 자사주 매수 신청",
+     "d": "뉴스티앤티",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96WklGUVNMMl9xNHN1YXJ0VmRUTHFrU2RuaUhoX2dXVWFtYWNpeEwyZks4OGMtT3g1SURoeTZWNGpqeGFVeDhNSVNsNWxWcUZLOGY3bFN0RnJNWVVpZXFYQUF2UGpja1RxRlE?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "\"HPSP, 파운드리 넘어 메모리 반도체까지 확장…목표가↑\"-KB",
+     "d": "TradingView",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNOEhrU3JSQ1dPdGdvbW9FZE9VSDl5bFhUUGl1VzE3cUlBYXhHX2hZTmtxZXpnZ0RCRFlybTE4aUpvQTdZUXlKMTlTb1BxcnlTdTdoTzR3MmNOcDVjbHA3NmN5LWFXdTEz?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    }
+   ]
+  },
+  "031330": {
+   "score": 0,
+   "issues": [],
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "[장중수급포착] 에스에이엠티, 외국인 5일 연속 순매수행진... 주가 +4.57%",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PaUJ1Zm10QWJRekhCbEsxM3BxMm51cThBNldxTE5QUm9PX01PMTZ2bmh5ZG53R1AzMjRMR1I1OEFBRmpWZGdmM2JxWFpYZ0lyQlAyTFVlaldWeHdV?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "브이아이피자산운용, 에스에이엠티 지분 5.23% 보고",
+     "d": "비건뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGWEZaOWw3WFREUm1QWGxKQ00zVWt5cWl2a1VtTENFUHRuaTl4RFpPUnNFY0pJUVcxWWZCcXYzZWFmOHN5QmtFLXl1Ymdyd0dldjk4b0MxSWRWYlZLY1NpcEYxdGRnQQ?oc=5",
+     "l": "neu",
+     "dt": "12-01"
+    }
+   ]
+  },
+  "083450": {
+   "score": 100,
+   "issues": [
+    "자사주"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "주식소각결정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900963",
+     "l": "pos",
+     "dt": "11-27"
+    },
+    {
+     "k": "공시",
+     "t": "주요사항보고서(자기주식취득신탁계약해지결정)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001114",
+     "l": "pos",
+     "dt": "11-27"
+    },
+    {
+     "k": "공시",
+     "t": "신탁계약해지결과보고서",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001740",
+     "l": "neu",
+     "dt": "11-27"
+    },
+    {
+     "k": "뉴스",
+     "t": "버려지던 하수 찌꺼기의 변신…신한대, 친환경 광촉매 사업화",
+     "d": "동아일보",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OWUtRUW9SMGVJcXdVejI4aHZRZG83dHV4cjh2LUJHUWR6TTJGOFJmYlA2TjBGWEJfV2xPS1FBVThDczVfc2FETGhmSXN1bWtCWjZEOWE0d3AtRjFuWkNqeVRSd3FEd9IBZkFVX3lxTE1OWUtRUW9SMGVJcXdVejI4aHZRZG83dHV4cjh2LUJHUWR6TTJGOFJmYlA2TjBGWEJfV2xPS1FBVThDczVfc2FETGhmSXN1bWtCWjZEOWE0d3AtRjFuWkNqeVRSd3FEdw?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "“해외 쇼핑 후 영수증 하나로 공항 통과”…모바일 세관 신고 방법",
+     "d": "뉴스와",
+     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jeTNYbExrbEtEUlpXbWl4RFR2Q0h4SnQzajctZmR3V0M1WDIxeHRRQ3BncFNwVEVlN3hseUpSZnpnQm01ajVEVTk2UnQxdzZrU0JjLWZZVkRfemhsS0FxUXFSSGZnUmNsaENId1MtQkdJeG95TzQ1UkhzcmlUNzQ?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "GPU만 잘 팔리는 게 아니다…HD현대일렉트릭·GST로 번지는 AI 투자 효과",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9COGxnOTVSWFY5Rzd4WlE5MFA5WWVsSUpocnNad0V3Z1o2SXpqbi1hS3c0ZWRQMVZNWHR4YVpOSlJpRm1pMzVBT2ZLTW5kYlRJZTE1RmRoaFJRRUp4X01DaDRBS3d6TnMyMGhaeEhTUlBYZHVUZDlz0gF3QVVfeXFMT0I4bGc5NVJYVjlHN3haUTkwUDlZZWxJSmhyc1p3RXdnWjZJempuLWFLdzRlZFAxVk1YdHhhWk5KUmlGbWkzNUFPZktNbmRiVEllMTVGZGhoUlFFSnhfTUNoNEFLd3pOczIwaFp4SFNSUFhkdVRkOXM?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "하수처리 부산물→TiO₂ 광촉매…건설·환경분야에 사업화",
+     "d": "뉴시스",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lRm8zbm40dE5HRzNQWnhUTzhjRm9JTEc4aTJZS1VKc0ZPY1U2MzZSWDNfeE04QXI4bXFMZlNXbXlIOXlVU1IzbnpJZENpTjBhcm9od1RCNTRacjdCUnpVQdIBeEFVX3lxTE1UUHpReVFYZzktV1VPZnJoQ05jN2tMT0Q3aGlGMFB3NTdvQm9LcUlidVZPMll5bzdQMjZyRFRhOWdtNVIxQTV2dFdTb09URXBKTWppcVh5T1V2SDlsTVVUUHR1S0JNLVVVWTFaWFNoMWxsWm9YMmxQOQ?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    }
+   ]
+  },
+  "032820": {
+   "score": 0,
+   "issues": [],
+   "news": [
+    {
+     "k": "공시",
+     "t": "전환청구권행사",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901164",
+     "l": "neu",
+     "dt": "11-30"
+    },
+    {
+     "k": "공시",
+     "t": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000360",
+     "l": "neu",
+     "dt": "11-19"
+    },
+    {
+     "k": "공시",
+     "t": "임시주주총회결과",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119900561",
+     "l": "neu",
+     "dt": "11-19"
+    },
+    {
+     "k": "뉴스",
+     "t": "우리 기술로 '오로라' 포착…독자 우주 관측 역량 확보",
+     "d": "티제이비",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsWF9jRm01WUtGOE9GMmozNDk3SGMzRmktdHBpc2FYa2NfYlJYY01kUjRpY2ZLbTAxUjB3TURSTERxQ05JWV85Q1ktQlh1V1Jhb1VTUDdMS1ZqY09MektWZVhXUmJMZUJlc3RTSA?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "우리기술 주가, 12월 3일 애프터마켓 9,770원 8.92% 상승",
+     "d": "중앙이코노미뉴스",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPRTVDNE1VeS0wdTg5b2tBZU1ZRmY2UHBjeXQxSnJ3MTFfaGhvV0NtRkdicHdWWVV2YjVxaEhuWXJ1QVpfOWdpWWVFa0EtSm4zdmVqWW9UTE5FbVZaSTFyOHRiR3JPR19XY1R4UDdGYUxtQQ?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "우리 기술로 우주서 오로라 관측···로키츠 발사 1주년",
+     "d": "헬로디디",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jYW1JV21YUFZhRVZGWkVHd2RJbnBGaDlSRHVzc0pDdEVtcHhrTlJhRWVScFR1Sl9IWDgxNXFDZ2ZOeXRndmxYZ296V2dJc1FSc1RicmxhVXZzQzRGQ3k1VGN5dWc2dzhNNFE?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "우리 기술로 우주서 오로라 관측…로키츠 발사 1주년",
+     "d": "굿모닝충청",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE96ZVU0d1NFTTNBRnRKaHdmd3VKYWptaHdkMlBISVlhaHB1Y3lGYmE4clBUTENocmJmVWFJWkNmazVxU1NTb3NXeXdabTh6eU1hdGlGU1Y3a3ppYkE2Z1hTeW5QX3hhcVFpSUM4Q0VSaHJZUQ?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    }
+   ]
+  },
   "003670": {
    "score": 100,
    "issues": [
@@ -852,25 +1007,25 @@
     },
     {
      "k": "뉴스",
-     "t": "포스코퓨처엠 주가 상승 중",
-     "d": "아시아뉴스통신",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UYXlKWjFqd2VWbTZkcDJfV2cwZk1xVGdvZkVvZjF2SGc3MUpjU0Vvd2pCOEZYTGlFN05fZHNFbXJ1akJGaEhnSkhZTmVRZlV6QTJ2cTlVaVJ0MTZs?oc=5",
+     "t": "포스코퓨처엠 김무철 실장, 보유주식 3,563주로…직전보다 62주 늘어",
+     "d": "파이낸스투데이",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qRmlBM2J3ei0ydEpER3NheXhGeHhPNzRTSm01Qm1kMFRCM0pSbHE0WEVkZjEtZTBYN2dEcm1nYmNKdWU2TktidlhjaF9ZNEN6TUFZRXFsTWZoZGlHQVZnT0pid3lrRGNlNmNrWg?oc=5",
      "l": "neu",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "포스코퓨처엠, 6·25 참전용사에 맞춤정장 선물…기업의 보훈 실천",
-     "d": "아주경제",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuYl8zamZVT1VNRjNpR1BQZTZCdG5aeGhiLWxIa0wyVDF4ZXNZdElOUUY4cnpZZkUyR0I0dTRkU2k5aTZSTFJjM1gydW9NT0tLcUl5Q0h3OTE4d9IBWEFVX3lxTE1UeGk0OFNrck9IQmdXMTRtdU90NzBHOWxOWGhrYjdTRWc3dV95bW5lTXNqajZ3N295eENJbjJUYlN0c0x4TDRtTEM0NlhkYURWbE1UaVA5VVo?oc=5",
-     "l": "neu",
+     "t": "[기업탐방] 포스코퓨처엠, “탈중국 공급망을 구축하기 위해 저희의 LFP 양극재와 인조흑연 음극재를 확보할 필요성이 높아지면서 기존 공급계약의 미이행 물량에 대한 정산을 진행”",
+     "d": "네이버 프리미엄콘텐츠",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGekV5UmFTaFRiQWJlNlA0MUdNYWVCSGVvc2c2T2F1YkVFYktUWEV6YlZ3VW1CY2ZYNHlrVVIzZDl1NElCT3FMZWVkYldxekRNdUZLeF85bTA4el9wbUtSQjNXRTE1ODJ5bFdJM0lqVTBZdXVYc0c5NQ?oc=5",
+     "l": "pos",
      "dt": "12-03"
     },
     {
      "k": "뉴스",
      "t": "포스코퓨처엠 18만7100원…SK온과 LFP 양극재 공급계약",
      "d": "잡포스트",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8waVFPX2t6aWloRURPMzhwZnBvZHJYSExXdVl5dTV1RlpSUkphMFFpeEhJOHlWTm5OVUJKbmFkN0huYjhPU1pXb1dfV0ZzWXhvVTFuaVUtc2Q3dXJJZldILXhMVzFZaTU2VXRKdENR0gFyQVVfeXFMTVFoR3FSLUw5NVhGMWVfMjhfNlR5Um5Tc1BucUI4cFZYSU83NVNRVkhiYkg4N0kwMDk3Y2hNeHpwcE9UYk9hcjJ5V01UQnM5MlNHYlhiaFQ4UnV4TDZGNFhOWWdsX0dHRUtWVkQtYUhEY3p3?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RaEdxUi1MOTVYRjFlXzI4XzZUeVJuU3NQbnFCOHBWWElPNzVTUVZIYmJIODdJMDA5N2NoTXh6cHBPVGJPYXIyeVdNVEJzOTJTR2JYYmhUOFJ1eEw2RjRYTllnbF9HR0VLVlZELWFIRGN6d9IBckFVX3lxTE1RaEdxUi1MOTVYRjFlXzI4XzZUeVJuU3NQbnFCOHBWWElPNzVTUVZIYmJIODdJMDA5N2NoTXh6cHBPVGJPYXIyeVdNVEJzOTJTR2JYYmhUOFJ1eEw2RjRYTllnbF9HR0VLVlZELWFIRGN6dw?oc=5",
      "l": "pos",
      "dt": "12-02"
     },
@@ -878,573 +1033,7 @@
      "k": "뉴스",
      "t": "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 로봇 수주 셈법",
      "d": "뉴스로드",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UN0dVS2lNcWNobXRfWElsRWtTWlNMQ203ZWl1MHo1c0I3VEt0eUI5Q2NGYTBkaXRISTFDbGpuMmFFTTF6S3N3VEo0OF92YktKVEpyWGZNZk81UWR0TFMzSXFlMHBLcU1zODVXR9IBb0FVX3lxTFBhWnduRXlnWWRjampUbzRVU0JGVmt5ak1sVThpSG5CMUZualMtMEFmdU9QWHhRaS1MQTU1VjNqVV9GalhiV2N5LURZemloaDhpRF9DRDhMTHpmT3pybjdfTU1aLUhvb2otbG9fbk9Gcw?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    }
-   ]
-  },
-  "006805": {
-   "score": 0,
-   "issues": [],
-   "news": [
-    {
-     "k": "뉴스",
-     "t": "증시 나흘째 반등...시장보다 더 뛴 섹터 어디?",
-     "d": "파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13a3RPZnNvZ3RGWHZSdTNsYTU1M1ZCTlowUEpJT0xZcDY3aUdYUGQ2OUhhU0lNZU95TGdrZ0tiNU9wMjU4VmltU0MwTnR0YTJwcmx4THlleU9FQQ?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "박현주 장남, 미래에셋증권 성장투자팀장 선임…이직 1년만",
-     "d": "파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHcVV3OTdjcjdabXd3Yi13cGUxTThNVVVSY0NHeHhuWDIyZlBfZjE2a2xCaTRjeHgxTVB6T19SR0hldU8zcXF3N2NtakVHeXlrSVJuWEp0UkhSQQ?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "증안펀드 들어오면 거래량 늘어날까…기대감 타고 달리는 증권주 - 머니투데이",
-     "d": "머니투데이",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xWFB0ajd0VHdVOFJhME1HaTNoMkNadjJxWkhGd2FpdFhzUjc2VlNMLXRnWlNYckw1Sm1EMmVjUHV4ZGpVOThYb1BLcndBWlJSakhPenh2b0dheXhvclhib2p1aXZEYmJxa3BaOTVR0gFuQVVfeXFMTzFYUHRqN3RUd1U4UmEwTUdpM2gyQ1p2MnFaSEZ3YWl0WHNSNzZWU0wtdGdaU1hyTDVKbUQyZWNQdXhkalU5OFhvUEtyd0FaUlJqSE96eHZvR2F5eG9yWGJvanVpdkRiYnFrcFo5NVE?oc=5",
-     "l": "neu",
-     "dt": "11-30"
-    },
-    {
-     "k": "뉴스",
-     "t": "[핫스톡] 증안펀드 가동 기대에 증권주 급등…키움證 12%↑",
-     "d": "뉴시안",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GejREU0s0N09MSUw1TnJ6Qm9adVZES2tCWURRMDBtMFB4SWYtd3k0VjM2ckl5dHk5RktBTk0yUllabjNlOV9IZDdVamhxTGNUTmZ6b1NCYWFqNU5kZldNcWphQndQNWNNUzM2WA?oc=5",
-     "l": "neu",
-     "dt": "11-30"
-    }
-   ]
-  },
-  "022100": {
-   "score": 100,
-   "issues": [
-    "자사주"
-   ],
-   "news": [
-    {
-     "k": "공시",
-     "t": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000198",
-     "l": "neu",
-     "dt": "11-24"
-    },
-    {
-     "k": "뉴스",
-     "t": "포스코홀딩스 2500억 자사주 소각…매각대금 10% 환원",
-     "d": "자본시장뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96ZkZDMWNmTWh6UjlBY09xZmc3LXYwOEM5RkNmSTRwWkhsdmhJNGJwUDNlZGVtdmx1VmthMWN6cnprLU5MQmIwRFF5SHdISmhiZWhKNFJVTGw3SGMzbm95c2RHejU5UW8?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "포스코홀딩스, 2500억 규모 자사주 매입 후 소각…주주환원 '약속' 이행",
-     "d": "IT타임스",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSNXk0RjBoM0JpVlBvUlA5ODBTRWhxVmMtSlltV1k2a3FKczNfSzdrbmFzbWp3MV84Mk9UN0NNR2xtZzAxOXF4V0V5N3pQTjJma3RRV3l5cmt6RmFkOGd2M2dlb1o5NFZj?oc=5",
-     "l": "pos",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "자회사 지분 매각대금 주주에게…포스코홀딩스, 2,500억 원 자사주 소각 추진",
-     "d": "철강금속신문",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVpyMEg4WFd5NWhQNlFOUW5OMWpVODY5RW1XU054YXZDa3JQbWNxX0h2SVRnRXJINkhnWndUUHhORktqZnlxOThIUXB5QzE3bE9rellCb2dEZWJBTEp4eEViU0x1dFFBNHhVRDZXcnJxdTBEMU0xUXVkNXBwbGljYmE5SlU3RW1VNFI2YXFRcE1Odw?oc=5",
-     "l": "pos",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "장인화 회장 주주환원 약속 이행…포스코홀딩스, 2500억 자사주 소각",
-     "d": "이투데이",
-     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kdVdMZm5PNjA3ZmU2d2NNVmVtVV9hd29UcnRvTlV3bm9aUGJCY3N0TWFSNjgxa0xXQmdNRlJpdTA2N0Nway1lbTBseVI1WVZUa3d0Rg?oc=5",
-     "l": "pos",
-     "dt": "12-01"
-    }
-   ]
-  },
-  "454910": {
-   "score": 75,
-   "issues": [
-    "실적 개선",
-    "수주",
-    "실적 부진"
-   ],
-   "news": [
-    {
-     "k": "공시",
-     "t": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000854",
-     "l": "neu",
-     "dt": "11-30"
-    },
-    {
-     "k": "뉴스",
-     "t": "원전·로봇 투자 기대 커졌다… 레인보우로보틱스·두산로보틱스 '신바람'",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84dFVhTUhGN3k1NHYxWjNCUm4wYUVrQWF1RVB6QUhMQXV5SUFxV01sVFdJVktjQ2pBR0JxcXNYVzNNUlhkeExzakVjMjFjcjAtNkctblhzOHprX3lySjFOeXJwRFZYWW91OVdUREVvbzNVTTjSAXdBVV95cUxQbm5odnp1N2lRQ3p6NjhEYURRQzRuOF9UWTZFN2RyM0FGZWdJY0ZHdXlaRzd4NUFzVmxRVXZTZUF1ZkpXaHpIZVRYdUJVUjRRNDY5RDJmYkRxSWo0ZVhPbFA2clQ4eVFTVGx6N21pejBSZTlWMjNFcw?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "“전고점 멀고 실적 적자인데”…로봇주, CES 앞두고 다시 뜬다",
-     "d": "인사이트코리아",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02NUItV0NKZ1NFMTB0NFlrRnk5bnplc3dPWFlNWDFoMVFfWVlfZU5lVWprU3QzcExLMk11Tmtlbm5xYl9UaHF5LWZMQnF4eDllUmN0bERwSkdiYmo5T1pXTkJpdTlWZ1dMZThTNS1nMl9IUGxZVU9B0gF3QVVfeXFMTTY1Qi1XQ0pnU0UxMHQ0WWtGeTluemVzd09YWU1YMWgxUV9ZWV9lTmVVamtTdDNwTEsyTXVOa2VubnFiX1RocXktZkxCcXh4OWVSY3RsRHBKR2JiajlPWldOQml1OVZnV0xlOFM1LWcyX0hQbFlVT0E?oc=5",
-     "l": "neg",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "정밀기계 실적 개선 부각…대성하이텍 영업이익 증가에 폭등랠리",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81cVNJb1BtQ2oySnBMbV9aZzVkT1RmN3RXVzNWSW1JZEFsd0NjMU0xZGh1dEg4LS1Ld1ZveGhVdzFpQlhqOGVZa3M1WElLVGMzQkRpVlpqQ0lRTlVodmJjdFlxdzNHRnVJY1JxTm83dzdqMFhwazZ30gF3QVVfeXFMTzVxU0lvUG1DajJKcExtX1pnNWRPVGY3dFdXM1ZJbUlkQWx3Q2MxTTFkaHV0SDgtLUt3Vm94aFV3MWlCWGo4ZVlrczVYSUtUYzNCRGlWWmpDSVFOVWh2YmN0WXF3M0dGdUljUnFObzd3N2owWHBrNnc?oc=5",
-     "l": "pos",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "[테마시황] 연료전지·조선·로봇 강세…美 인프라·수주·공급망 이슈 부각 By 인포스탁데일리",
-     "d": "Investing.com 한국어",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuekkzSDZjZjNieHQzY01aaUpFWTJ3Y3hvaWNGMjhIUWJ4NGZwTVZFY1JUd3U5Xy01MUhFeU1kckpzMk9DZ1k5bGx6WkU3d1oydEhQSFhjTGNFUUZWRkROTjlVWlpoTzI3aUN1VlU4Qmk?oc=5",
-     "l": "pos",
-     "dt": "12-01"
-    }
-   ]
-  },
-  "007660": {
-   "score": 0,
-   "issues": [],
-   "news": [
-    {
-     "k": "공시",
-     "t": "풍문또는보도에대한해명(미확정)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800525",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "이수페타시스 주가 상승 중",
-     "d": "아시아뉴스통신",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RQUtUdzk4ZmRwbG95bW9HN0Z0aTQ3czZaYVp4N2V4WktGQ2dIWjBHRzhldDVialpzZXJHMkhCczZqbU5wWWMyUkcyUkIxOW1XYmpjQkRGS01DOXNW?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "이수페타시스, 장중 8만3300원 기록 후 7만9600원 마감",
-     "d": "비건뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oeFNieERULS05c1h0cXlLOVJKbzNNY0JCTEQ1ellTTVNCSlM5U2ZDUnZJNlVROXVzOVc2b21qemtkY1A1U0JUekdlRnlNYU9lRDQxeFRRN0hKTm00SHhQSHM0WGhidw?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "AI 투자심리 회복에 반도체 소부장주 강세…이수페타시스 2%↑·케이씨텍 10%↑",
-     "d": "스페셜타임스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xTjhaOXZpc1JFbVdWeFQzUVJLRGZvUm4wRU5uVjI0d3hrRXFNRGRzRkxhRGtFZGswcHAwQWlCUk83ZC11cVNaWlJkRUszSmhlaTZsU00xX1hxYzVqWmFrTGlxMWtEWUZVd1hENGRaSm9nQTA?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "이수페타시스 주가 1,500원 상승 후 장마감",
-     "d": "아시아뉴스통신",
-     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55TUFOalJYbmJ0TWF3SE1RRm1ZZnFrdVhfbEdEdUh4QmQ1QVZoN1QyQ1VoRElsYThDVjRlcW13ZVd1ZHlRaEF1bVg5NGl6UFNKV2Z0YXhLVTdBSUdVNS1ncVdB?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    }
-   ]
-  },
-  "056190": {
-   "score": -25,
-   "issues": [
-    "실적 부진"
-   ],
-   "news": [
-    {
-     "k": "뉴스",
-     "t": "[Who Is ?] 김동진 SFA넥셀 대표이사",
-     "d": "비즈니스포스트",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WUXZ4TVMta29Od1BraFB6aUMxU0dDZVI4MWJWZm0tMl9OTFU5MmhJQlB5Unk5eE9rM2FwdXp6a3RveF9Qd2tFdkZjSS01aTc4OFJ1U202bU1BaFYxVXFhN1NVclplMzhvdDZlNUZodw?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "SFA 박정현 상무, 보통주 200주 신규 취득…취득 단가 25,021원",
-     "d": "파이낸스투데이",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pZ1FVNHkxdkUzQTEtWTVPYmVsV2gza1dvOUw0elc4ck1RbjRQR3NOY1l2RENTT1E3VTZOY3E1NmhTRUhfUnRfeEY1R0pqbUphNGIxV2h2NkdlZHlweWx1VDNfUHhEdmpwTEFOWQ?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "반도체 후공정 수율 개선 맡을 엔지니어…SFA반도체, 천안 정규직 채용",
-     "d": "잡포스트",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE41WVR6RjRvdkZLZnlqUzNfODV2WDNySmc5Q25NR0x3RVhTcmZIQ1l2NldBRWg5SU1JdUdNY0pZYWd0Y0ZtUEI3Ukl0a2ZwY3VGeFd5LTVLc29USjVjRWlodzh2UlZGaVNEeDltSWw5RW9yUdIBckFVX3lxTE41WVR6RjRvdkZLZnlqUzNfODV2WDNySmc5Q25NR0x3RVhTcmZIQ1l2NldBRWg5SU1JdUdNY0pZYWd0Y0ZtUEI3Ukl0a2ZwY3VGeFd5LTVLc29USjVjRWlodzh2UlZGaVNEeDltSWw5RW9yUQ?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "SFA반도체 10.90% 상승…분기 매출 늘고 영업적자 지속",
-     "d": "잡포스트",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QSmRWLWh1R1ZDVm9VZVpFeHZTTjVYZ3lvamQ1cGlXUFdwWWVyWGNKdmhuS2lneUJFZFdzTldXMTJ2a0E0WEYyTEdmRWpEbUk3TlMxUnJzbWJPcXFkV1QyOHU2VWxrLTBmVkg2ZXpITjlhd9IBckFVX3lxTE1QSmRWLWh1R1ZDVm9VZVpFeHZTTjVYZ3lvamQ1cGlXUFdwWWVyWGNKdmhuS2lneUJFZFdzTldXMTJ2a0E0WEYyTEdmRWpEbUk3TlMxUnJzbWJPcXFkV1QyOHU2VWxrLTBmVkg2ZXpITjlhdw?oc=5",
-     "l": "neg",
-     "dt": "11-30"
-    }
-   ]
-  },
-  "074600": {
-   "score": 0,
-   "issues": [],
-   "news": [
-    {
-     "k": "공시",
-     "t": "신규시설투자등",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900871",
-     "l": "neu",
-     "dt": "11-30"
-    },
-    {
-     "k": "공시",
-     "t": "[기재정정]대규모기업집단현황공시[분기별공시(개별회사용)]",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001845",
-     "l": "neu",
-     "dt": "11-27"
-    },
-    {
-     "k": "공시",
-     "t": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001186",
-     "l": "neu",
-     "dt": "11-27"
-    },
-    {
-     "k": "뉴스",
-     "t": "원익홀딩스, 0.91% 상승한 33,350원에 거래 마감",
-     "d": "شبكة تواصل الإخبارية",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wYU93TkoyWXhfaGFRTkJlR2tNR3VwbGl3Y256OHBScTUzNTE5VE5qMGhKMHpKNm1xc1lfTVV5X2h0bUVEUVNTWnQtV3lnMEhSdDQw?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "반도체 예산 3조4000억원 투입… 가온칩스·원익IPS 수혜 '촉각'",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11VzBzTGVKMUVwelRwR09fNzZIWjhvY0FYT0lseUJHYjBtTHloS0Vxb0ZUQUlETHM0djRWcjdsUllHbXFBNUVkbjJvdHVjZnhaRUF1TkZvOFRCaW8xYW9BbjJwck9wWW02MHhnaDZoOWVVWVXSAXdBVV95cUxOMDE1cVk0aUMwZlBSU3VFbUIwLTd2RkxSLXhKR2dGeXNBYlJUTEF5Mk5LYUhzVHl6dm53SmlVUEN2WnMxX19HT3J0LVFHY2V6b2dJMEI5ZnViam9zTmFyUUpPMU1zNlJQZDB0RmRIWHFBVHBqU1FIZw?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "반도체 미세공정 전환 수혜 기대…원익QnC·월덱스·티씨케이 '날개'",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83WmNhZTI4UzMzTUU0SXd5bmZKa09YSldsb0g1QWpZb2pPZVpzNUJTS1NTRm5jdnJZdmMwLS1Nc2gwYXVtdVh5VkM5Z1YwRGN4YzU2cnU4MFNGLVFtRXBERWFWRGhGbWg3SHpjTGxlemRfTXfSAXdBVV95cUxPQjJkUjNhbnFXc2lYLVJpTzFKVlhpV2JrOW8zcEU5QndwUGN1aXAxM19LQ0NHUVlzYzVNdC1ZZGhGbG1OS0VaYW1BZjJWYmU1SGE4eGlLNF91bFBvSTlCR3l5b0NyT3JweFhRUHBxMk9KdG9RN0pLOA?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "[모닝 리포트] \"반도체, 1월이 피크아웃 논쟁의 시금석\"",
-     "d": "뉴스핌",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHMFpJb0tXaEY5LXZXV3otdWlNeDFoUUttVWNLaWE4MGE4SkxMR2xBYzMxLTNoa0RLb3VXWFhJenBIelNVUXlCeGRzTUFZbm8tdGh6a05yMF9KQzh1?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    }
-   ]
-  },
-  "222800": {
-   "score": 50,
-   "issues": [
-    "수주",
-    "자금조달",
-    "실적 개선",
-    "신고가"
-   ],
-   "news": [
-    {
-     "k": "공시",
-     "t": "주요사항보고서(신주인수권부사채권발행결정)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000721",
-     "l": "neg",
-     "dt": "11-26"
-    },
-    {
-     "k": "공시",
-     "t": "주요사항보고서(전환사채권발행결정)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000689",
-     "l": "neg",
-     "dt": "11-26"
-    },
-    {
-     "k": "공시",
-     "t": "주요사항보고서(자본으로인정되는채무증권발행결정)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000735",
-     "l": "neu",
-     "dt": "11-26"
-    },
-    {
-     "k": "뉴스",
-     "t": "심텍홀딩스 2026년 3분기 실적 개선",
-     "d": "머니터링",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91V3YydFA0LVVDcFJoNm5zV0JRX1RkUThNYW9LUVNQWmgtZGJJYnFJN0dwSzk1OFViWThmc2JicTlUNEdSU2VtNVBVVlZQZw?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "AI 메모리 기판이 판도 바꾸는 PCB 시장… 심텍·티엘비 수주 탄력",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HdElWWFpKUTZKNWxOWnVHTEIwQUx0bldscEFBRzBpQmpBemtQRlpBRnlNMDRiVmc3cldFM19CclEtLUFCdklDN0ZENFF4SHptQi05VXVGSTVNZEYxY0JaaHR3cUJ2SnF3blZZUFBPZHpwRUZHb0FV0gF3QVVfeXFMTkd0SVZYWkpRNko1bE5adUdMQjBBTHRuV2xwQUFHMGlCakF6a1BGWkFGeU0wNGJWZzdyV0UzX0JyUS0tQUJ2SUM3RkQ0UXhIem1CLTlVdUZJNU1kRjFjQlpodHdxQnZKcXduVllQUE9kenBFRkdvQVU?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "[표]11월 30일 52주 신고가 종목 및 최근 동향",
-     "d": "뉴스핌",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Mc3pJeXRTc1RPWmY0a2NYdnh3UklNYV9IT2ZMR0xsVmV4d2V4MHBIazJVUF9uaHpMVmMyMUV4cFdsUkY3dnB0ZERXY3lTZXpjOTdHdFljRzQ1QUxX?oc=5",
-     "l": "pos",
-     "dt": "11-30"
-    },
-    {
-     "k": "뉴스",
-     "t": "韓 반도체 기판 3사, 올해만 1조원대 증설···AI 메모리 ‘훈풍’ 지속",
-     "d": "시사저널e",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CRHRqaHJYc21NZVlHT1FSa3BHdVk5RlJhbVVQS24wd3MzTzhLY2JGb3ljNVZOc3h5amFjZmVhSU1YWkpCcXg1VTFkVHF2MnJyeTZNajJaNUNXeTNLUEVobTY0YWxxcVZ5ckR5WGQ5a3g3QdIBdkFVX3lxTE0xeXlzdVdxVFY0dVFES1NfSEw1RGZYSTZhUFdMeFliaTBFUERPdjM4elZBOTdZR0ozdzZWTzV1SDZTUHhuTkdUb1l3RWRpRWNYWDRtZzFFTGE0cWt6UkFQQjVMemRXVHFVZXAyQTZVM2NLM1J3OXc?oc=5",
-     "l": "pos",
-     "dt": "11-30"
-    }
-   ]
-  },
-  "281740": {
-   "score": 0,
-   "issues": [],
-   "news": [
-    {
-     "k": "뉴스",
-     "t": "반도체 미세공정 전환 수혜 기대…원익QnC·월덱스·티씨케이 '날개'",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CMmRSM2FucVdzaVgtUmlPMUpWWGlXYms5bzNwRTlCd3BQY3VpcDEzX0tDQ0dRWXNjNU10LVlkaEZsbU5LRVphbUFmMlZiZTVIYTh4aUs0X3VsUG9JOUJHeXlvQ3JPcnB4WFFQcHEyT0p0b1E3Sks40gF3QVVfeXFMT0IyZFIzYW5xV3NpWC1SaU8xSlZYaVdiazlvM3BFOUJ3cFBjdWlwMTNfS0NDR1FZc2M1TXQtWWRoRmxtTktFWmFtQWYyVmJlNUhhOHhpSzRfdWxQb0k5Qkd5eW9Dck9ycHhYUVBwcTJPSnRvUTdKSzg?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "레이크머티리얼즈, 코스닥서 6.59% 올라 1만3100원 마감",
-     "d": "비건뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EeEd0M081Vk1QTWEtVFVpNHNyU182MXFaNXVkRGRNdFV0MV9zVUNTZWo2NlRrVjhUYUtfMThnS0hTMTY4enE1OTRiMllKM3AtX2FGck80bk9NZFZzVU1zRHFsZ0s3Zw?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "올해 벤처업계 최고 영예기업은 ㈜루트로닉",
-     "d": "서울Pn",
-     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBEUG9aaWh3ODhCOWFsNHoxZXg1QTJvUXVBOVlGaWRtcjdqZXNxZlh0NzB5enpsQWxDUF9qZW9LZmt3ajdXSDZZaVp6YzZiUEpkbkJEbTBHdnhnQ3RNTHRrVUhvX0NtajBadEtnQ2cwOU45TFZRQUxadFBuWQ?oc=5",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "LED 테마 다시 달아오른다…나노신소재 급등에 관련주 '요동'",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01WVFLSTBMTzVNOG1nVmZOc294S0I4ZHBtRFBHOWkta1NTWWpTLWJoaGFlZVo4NnF6dkxNSGtrSnVHeFJxZGktRjlZSDV5WVZJTHpMZGV6MVdFSTM2bVc5SnV1V1FUZlctLUVvWTlwcnVlWW1KSWNj0gF3QVVfeXFMTTVZUUtJMExPNU04bWdWZk5zb3hLQjhkcG1EUEc5aS1rU1NZalMtYmhoYWVlWjg2cXp2TE1Ia2tKdUd4UnFkaS1GOVlINXlZVklMekxkZXoxV0VJMzZtVzlKdXVXUVRmVy0tRW9ZOXBydWVZbUpJY2M?oc=5",
-     "l": "neu",
-     "dt": "11-30"
-    }
-   ]
-  },
-  "078930": {
-   "score": 100,
-   "issues": [
-    "수주",
-    "배당",
-    "목표가 상향",
-    "실적 개선"
-   ],
-   "news": [
-    {
-     "k": "공시",
-     "t": "대규모기업집단현황공시[분기별공시(대표회사용)]",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001580",
-     "l": "neu",
-     "dt": "11-27"
-    },
-    {
-     "k": "공시",
-     "t": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800435",
-     "l": "pos",
-     "dt": "11-26"
-    },
-    {
-     "k": "뉴스",
-     "t": "GS건설, 송파한양2차 재건축 공급계약 체결",
-     "d": "한국주택경제신문",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VYVRacDlFV1dGVVhzVFNTTTJLUmtaVEpjT0dGNFRzT1dySHBXM2lTWjRwa0pJUzVobVhGaDV4UDhELTNlTFlsVy1vNEotOVlfalhvR05NQlJ0cUtWSVBidzZ1eElRMENw?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "GS건설, 동해 AI 데이터센터 사업 본격화 실적・수주 모멘텀 회복 기대",
-     "d": "한국증권신문",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54anIyRmF4Yk5nbk5PV3cwTmVkYjFCeVpzdmJrMWpjdHBtOG9WUDFSbmJTNjRjUjNZY2pFOENRb0ZxY0JYWWEtaExOb01EanlSLVRMeXV6TkpmV3Z6MHM3ajVvdlhsT1RfVjBz?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "iM증권 “GS건설, 본업은 정상화 구간, AI ADC로 커지는 성장 기대감”…목표가 상향",
-     "d": "에너지경제신문",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rWTE2NndvMVo4eWs3WjJJcXhiS3N1N1VWVjdkcXMyWnNOZ1Nhb19EckI4Z1pIVV9vU2I5Qnp1VWVMY0M3eG44QmpyMzBXNjZDZUhPcFRPcjk5d1U?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "iM증권 \"GS건설, 본업 정상화·AIDC 건설로 실적 개선\"…목표가↑",
-     "d": "연합뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmUmNZTS1Ob1paZHVGRERUNFk3aVduQUhSQXZFZ3JVSVFQQkpVbG1uZ3NBMzA3a2FtU2x3UTdpRWs1ZDZVV1V5YTZIMDZDaXNwblk2OVcwUW9PclFiQVNjUtIBYEFVX3lxTFBmUmNZTS1Ob1paZHVGRERUNFk3aVduQUhSQXZFZ3JVSVFQQkpVbG1uZ3NBMzA3a2FtU2x3UTdpRWs1ZDZVV1V5YTZIMDZDaXNwblk2OVcwUW9PclFiQVNjUg?oc=5",
-     "l": "pos",
-     "dt": "12-02"
-    }
-   ]
-  },
-  "0126Z0": {
-   "score": 0,
-   "issues": [],
-   "news": [
-    {
-     "k": "공시",
-     "t": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000569",
-     "l": "neu",
-     "dt": "11-30"
-    },
-    {
-     "k": "공시",
-     "t": "풍문또는보도에대한해명(미확정)(자회사의 주요경영사항)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120800677",
-     "l": "neu",
-     "dt": "11-20"
-    },
-    {
-     "k": "뉴스",
-     "t": "삼성에피스홀딩스 주가 상승 중",
-     "d": "아시아뉴스통신",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMklTbm5lbEVtbjRMODJDQmd5ZGxVZzhKQ2NJeTZCdzkzTXNPeDVtTHB5NnJRTTlNX3hQSC03ZGlHVXkzX3dvTkNERlFULUFGV0ZETFVVT0FZMkdI?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "“중국 바이오 굴기 올라타라“… K-제약ㆍ바이오, ‘차이나 드림’",
-     "d": "메디소비자뉴스",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QaHBXZjdTXzJQNS1pTmd3Z18tVl8tcjVhdkZpcXlRak04NzBVd052SlI3SjBTekRYbEJ0X3BJUGM0eTNMSjU0V3lERC0zRVJGa0lqMXVJMlhUM1NYazdaazlsbUZtSERWVVN4OHlrNGZzVndPdmfSAXZBVV95cUxOUGhwV2Y3U18yUDUtaU5nd2dfLVZfLXI1YXZGaXF5UWpNODcwVXdOdkpSN0owU3pEWGxCdF9wSVBjNHkzTEo1NFd5REQtM0VSRmtJajF1STJYVDNTWGs3Wms5bG1GbUhEVlVTeDh5azRmc1Z3T3Zn?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "삼성에피스홀딩스 주가 5,000원 하락 후 장마감",
-     "d": "아시아뉴스통신",
-     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40SlYzU1ltS1BKRG1YeXlGOGYyRC1iVm8yV2ZDcEk5VmxaZ3l4X1QtZnpPMGN1QkhBdGlfcnoxd2RkUjFJX215b1dkcjZ0cjRqbDdFeTZEaTE4b1JfNzRoUEpKN1NVYzljeEdZRFFqTmQzRW9a?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "삼성에피스홀딩스 주가 하락 중",
-     "d": "아시아뉴스통신",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JRkVrbWpIaXJjOF96VmJ2eGhRQUhUdzBnUk9QS1cyMFR3ME9Ra3QtcHBoQXNSby1LV2JWbFhYbEt3SFg3SUtEcjhhazlQRWRrUzZ3eTBqRUZfRFBq?oc=5",
-     "l": "neu",
-     "dt": "12-02"
-    }
-   ]
-  },
-  "011070": {
-   "score": 25,
-   "issues": [
-    "증설"
-   ],
-   "news": [
-    {
-     "k": "공시",
-     "t": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000117",
-     "l": "neu",
-     "dt": "11-30"
-    },
-    {
-     "k": "공시",
-     "t": "동일인등출자계열회사와의상품ㆍ용역거래",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000357",
-     "l": "neu",
-     "dt": "11-19"
-    },
-    {
-     "k": "공시",
-     "t": "동일인등출자계열회사와의상품ㆍ용역거래변경",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000341",
-     "l": "neu",
-     "dt": "11-19"
-    },
-    {
-     "k": "뉴스",
-     "t": "LG이노텍, 금·팔라듐 뺀 IC 기판 양산…친환경 카드 시장 정조준",
-     "d": "녹색경제신문",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xTkp3eVd1bFBfeXZRZ0Jzblhna2xQUnBfRG03SjhTbktLYUFWdEhsVmp6RXhnY296WC1QT0IwMVJHTDBOMHRnZ05XNl81U0xVNXVubVpDcFZIMFVYekhlWEE4SEVQdU1s?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "LG이노텍, 탄소 배출 절반 줄인 스마트 IC 기판 양산… 프랑스 결제·보안 기업에 공급",
-     "d": "Chosunbiz",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWhvdmQ4YjBBVkV2eDd5Z2swRTFDT3RLWGxMaUNsVDhRRC1GSHpNQmRtVW9LdlRzRjROczVUbkQzbGxmdlR2cHNXZ1NkZWFSVE1KZ0V6VzF0Q2tuUkZ6cVM5dU9lWFUtWE10VkdvSUktVHM4V1U5ODBBRzNnODdHSEpR0gGWAUFVX3lxTE9wRlJJdjJrNlZMOEk4SnFrQTZrc0FrU1lPRUZ1M3IwLTBuMzZuM2VUSXZJdzFwcWxULXJBU3o3OGFDUE1HMEZDWjJSNFd6TGE2aDRwZlpFTU1PN1hsOU5LTnAzU1dVTUhyc3ZrMElBZzlmUUw3Q2ZhMjFiaURKVHRJbEpfcDNYeXlvZVVBRC1VSU5ZLW1yZw?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "LG이노텍, 스마트 IC 기판 '에코노바' 글로벌 금융사 공급 시작",
-     "d": "ER 이코노믹리뷰",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YTkFwa1RjSlFKaUQ1T3dsMmZja2lsWmRNWnZ5OEZLMHhnSjVqRHEtVHlScVVFSFVzOXZFNnh1QnZTZGs4Y1cyQk5vR1VCd3J3ZEo0RFV1UnB6VGdReG9YaGR5RURhMEZzZU9lNw?oc=5",
-     "l": "neu",
-     "dt": "12-03"
-    },
-    {
-     "k": "뉴스",
-     "t": "수조원대 증설에도 못 따라가는 수요…반도체 기판 장기 호황 예고",
-     "d": "아주경제",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xQUJDbGRUdHE2TG9SZGNzeDdiWl90ZTMtdWx5SWNFTXcxUDNod0JIVWRpUVdIbE1YYXp4YmpmLTJhS21wMkFlLXR1UUVGTU5rbEFWTHRTSkpwd9IBWEFVX3lxTE9GaV94Z2l3RjlfaGZrVEZkbFBGWUtWQVRrTk9uQU1KcU5jdEQtZi00VFBkeWpMamdZY21qUGZfajZwVk9heW9NS2M5VFpQdzZqbm5sODRpc1I?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbmozMVRrUzhLelJiZURVZGd3R0FyQjFoMUpqY1NHZE9adkczQmNZQXl3aEtMeGp3MGpqc0w3UlpOeFZ1RGFkZC1uWkx1UDR2QWtuT2hwTWFIWVBNdDdDeDJwdDZwbEdZZm9B0gFvQVVfeXFMUGFad25FeWdZZGNqalRvNFVTQkZWa3lqTWxVOGlIbkIxRm5qUy0wQWZ1T1BYeFFpLUxBNTVWM2pVX0ZqWGJXY3ktRFl6aWhoOGlEX0NEOExMemZPenJuN19NTVotSG9vai1sb19uT0Zz?oc=5",
      "l": "pos",
      "dt": "12-02"
     }
@@ -1466,27 +1055,27 @@
     },
     {
      "k": "뉴스",
-     "t": "롯데에너지머티리얼즈, AI용 고부가 회로박사업으로 전환한다",
-     "d": "CatchNews",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JaHpWVUlyVnJyU0tnZUJDTENjZlBRTHMxMjZfM0NxLXFkNXZUNzNyRWRyaGNobi15c0lxNHlxYkItQnhCVV95RkNDUi1HNlZIQ1R4T19yZ196eUhncE9Oa2JqRm1vSVFHbDVn0gFvQVVfeXFMT3RqcXlIMzM2MWFiSjFTZnR1eTI5NlNMYVJDbkJMOEZjbkVtcnRneGJ1dXE0NEJTZmVSWUxkamM1azJ4dHRkaHdlbjZ0V1RNazAtLTdHdzhfTkppQjdrMFBrcFR0blR6cWpyWWhMOWhr?oc=5",
+     "t": "2차전지주 다시 살아나나…포스코퓨처엠·SKC·롯데에너지머티리얼즈 '폭풍매수'",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrRU9oc2hMNmlIVURSMXdIUkZrLXRRandfZ0Y2cHRidnM3UmxZUEpTTGdSSnpLVldzMHY5SktkUmVoR1hKTHhIaTZ3UlU0V1JRSWpqRXFLNm5NVW1kcDUwN0o0b255TjFVWGVvVi1SYmpLMkHSAXdBVV95cUxPWmhHcWNQV0lMcWQtZXh0QkRDaWNBajBuZEJDMldlY3puNFFURVE2ODAxWldpcEpWaWVjaFBOMDRrWU92a1BGZmFscUJZSlRCS3BMZDhpUjZMMkhKUDBsWm5jNUQ3TTdDRzJNZUIyS2JScG5IUm1HYw?oc=5",
      "l": "neu",
-     "dt": "12-02"
+     "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "NH투자증권 \"2차전지 실적, 내년부터 반등…최소 2029년까지 개선\" |",
-     "d": "팝콘뉴스",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zR0JPSXdyUmY1OHFjLXFyYmtxUEhFRTBPdDlJWXhLMGZPVTU2WkJnVUdUWHNaVkZEWmExMjRRSVpOS01GSkZBU2xqS0NBZGhxZTdMZUpfN01vUTh0Ymt4Zlk2X0otZVU5RG5pR3FmS2dYQQ?oc=5",
+     "t": "전고체 배터리 상용화 기대 커지나…레이크머티리얼즈·롯데에너지머티리얼즈 '덩실덩실'",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HQXI5VVVPa2JwN0VmWTY0cE1RLV96MUV1Nm9kZGoySUlXelhaX0tDNFc4NU5VN0Z6Slk5SW1IbFpZd0lSNUNkSzlka2tXZm1nazBLVUFoQ240U3BYbFAzbVlZdmRVV3Z4SnVzbkljdExsRmM?oc=5",
      "l": "neu",
-     "dt": "12-02"
+     "dt": "12-03"
     },
     {
      "k": "뉴스",
-     "t": "롯데케미칼 발목잡은 '2.7조' 동박 인수, 관건은 회로박 수요",
-     "d": "네이버 프리미엄콘텐츠",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeERUc1hyYWRwdmxsVnNDZlBuTlBueEdCN1BlTzZxMXQwTTlpczRBeHpkTUM3cHNyZldnaHJwbkwyN25QSkZ3XzFmam90RVc3djlGQ2NrRU1xVWZCNURtNGF3V3A2NUhCUTM3WmwwM1l1U3RIMWRwRndIOG5femt2NQ?oc=5",
+     "t": "[장중수급포착] 롯데에너지머티리얼즈, 외국인/기관 동시 순매수… 주가 +3.58%",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ndUMxS3ZERzM5ZHZmTFprV0JTaWxxZi1UcXdPRTd4NE1RWnUybFg1ZllES1R2M1lxTEZ1TTRWb0JISC1JRDlDbDlNWTkxWFF6WFMtRkRJdkU1WWdU?oc=5",
      "l": "neu",
-     "dt": "12-02"
+     "dt": "12-03"
     },
     {
      "k": "뉴스",
@@ -1495,6 +1084,326 @@
      "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QbUhVenAtRlgxa002Z0tEaUxYaUJvRTZqLUppTjNFb19KWWl4YUNEbDV2UGRud19IZjZRTjZJZ0ROMDFTSjBFV1FKV29EeWRfR3BN0gFYQVVfeXFMTWpnWXpld0swWnhPMUVZNFhWX0prZnR4elR2WGphZDhHNEY2emZXa1l4LVVfUEhqSmpvbi15eG9FODltcUVldmVSalRnNXB0MVRXeHRNVUFLTw?oc=5",
      "l": "pos",
      "dt": "12-01"
+    }
+   ]
+  },
+  "006805": {
+   "score": -50,
+   "issues": [
+    "거래정지",
+    "시장조치"
+   ],
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "미래에셋證, 5년연속 퇴직연금 우수 사업자",
+     "d": "파이낸셜뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tNjBFYVdRQmJyTGlwSjZDUDNYc0tEcmxRcmFjN2ZmSjBJV1ZJUnVLMWtfVk81UlAxV1dHbklKdEsyaHJnajhfQ3JteFhibWkzVGxxVHU5NmVrQQ?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "[공시] 대성하이텍 '거래정지 예고', 라온시큐어·안랩·케이앤에스아이앤씨 '투자경고' 등...44건",
+     "d": "뉴스티앤티",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oQ3RLSXdWanhfVW54VWwwWFdvd0RlMUdPd0xnbjE2c1JCdHZiZGVPSlRHR1R4cVNIUmZBUGdtTFk3Y0taMGZWNUNRQUJoVVNhOHFwRk96QTRnemJqSmlOSEQtTENZVWw2eFE?oc=5",
+     "l": "neg",
+     "dt": "12-01"
+    },
+    {
+     "k": "뉴스",
+     "t": "증시 나흘째 반등...시장보다 더 뛴 섹터 어디?",
+     "d": "파이낸셜뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13a3RPZnNvZ3RGWHZSdTNsYTU1M1ZCTlowUEpJT0xZcDY3aUdYUGQ2OUhhU0lNZU95TGdrZ0tiNU9wMjU4VmltU0MwTnR0YTJwcmx4THlleU9FQQ?oc=5",
+     "l": "neu",
+     "dt": "12-01"
+    },
+    {
+     "k": "뉴스",
+     "t": "박현주 장남, 미래에셋증권 성장투자팀장 선임…이직 1년만",
+     "d": "파이낸셜뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHcVV3OTdjcjdabXd3Yi13cGUxTThNVVVSY0NHeHhuWDIyZlBfZjE2a2xCaTRjeHgxTVB6T19SR0hldU8zcXF3N2NtakVHeXlrSVJuWEp0UkhSQQ?oc=5",
+     "l": "neu",
+     "dt": "12-01"
+    }
+   ]
+  },
+  "078930": {
+   "score": 100,
+   "issues": [
+    "수주",
+    "배당",
+    "실적 개선"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001580",
+     "l": "neu",
+     "dt": "11-27"
+    },
+    {
+     "k": "공시",
+     "t": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126800435",
+     "l": "pos",
+     "dt": "11-26"
+    },
+    {
+     "k": "뉴스",
+     "t": "GS칼텍스, 실바 ‘트리플 크라운’ 활약 속 IBK 침몰",
+     "d": "STN SPORTS",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aaXFwZjJ5a3dsbVQtUWl3LWZfRWdma3VqSmYxWjNUemhBZzFNVTRrcm85OG5UcU53enhwTDYtWnhzN292WnhrSHl1WU5QNi1TU1Bxb2Y5czVGc3pFcDN4S0Y1RXZIdmlYU18xWlhuZw?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "'실바 괴력 미쳤다! 트리플크라운' GS칼텍스, IBK기업은행 잡고 6연승 질주 [장충 리뷰]",
+     "d": "조선일보",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd01UZlE1UUROblEzMnZ5dGFzWVRQbXVXUDhhVF9IbXZsYkx2aEJ5cjJmTHdOQmI1ZG1LSFd3VzFYaFRHWG53dGtsZ1VaUzMtWDl2STNobTBUeTVnRXJfV0UxRlRtRXJkS05GSVc2Vm5yYm1QLWc5ckNpUXNoUkV1TDRNVk4ydw?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "허윤홍 GS건설 대표, 11년 만에 도시정비 수주 신기록 갈아 치운다",
+     "d": "인사이트코리아",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pS01VRjVJb0s4dUhVSUdRbjlQQVZiWnpaRHpoNGZmUE1DNVZtRDlRVFd5d0NNTXU2YTJTbVhvcng5RmhIa3ZRQ0tidDF4SnZucWJOemxBbXp3eXRxWTI4RGhLeHI4bmdqeklJYmZKek03ZjTSAXdBVV95cUxQTDFMcHFxMmpiT2EweU5Da21tNTBmS3lWUFJ6ZG5FeUV6c3Fac0JGTldGY0lsWjVUSGJGUkFZUDZjRWVGdjU2OFFnbzQtcnZkalBhMmNXakRYdy0yMGpBTW01dUE5YmVFME9DT1ZmOEI2aWhrTXZNSQ?oc=5",
+     "l": "pos",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "iM증권 \"GS건설, 본업 정상화·AIDC 건설로 실적 개선\"…목표가↑",
+     "d": "연합뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmUmNZTS1Ob1paZHVGRERUNFk3aVduQUhSQXZFZ3JVSVFQQkpVbG1uZ3NBMzA3a2FtU2x3UTdpRWs1ZDZVV1V5YTZIMDZDaXNwblk2OVcwUW9PclFiQVNjUtIBYEFVX3lxTFBmUmNZTS1Ob1paZHVGRERUNFk3aVduQUhSQXZFZ3JVSVFQQkpVbG1uZ3NBMzA3a2FtU2x3UTdpRWs1ZDZVV1V5YTZIMDZDaXNwblk2OVcwUW9PclFiQVNjUg?oc=5",
+     "l": "pos",
+     "dt": "12-02"
+    }
+   ]
+  },
+  "090360": {
+   "score": 25,
+   "issues": [
+    "실적 개선",
+    "실적 부진"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000521",
+     "l": "neu",
+     "dt": "11-30"
+    },
+    {
+     "k": "뉴스",
+     "t": "에이엘로봇 상한가 직행…두산·벡트로보틱스까지 로봇주 매수 뜨겁다",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hQXJkdnZnSEFMTzBCRDVabGllVnZzV25wZUFROUdvUUdpMU50U2hjZmN3Qm1GQm1Pa0J3R0h6Ty0tQjdIbHg4THNDTHhmQjc0V3MtcGdoekxTZTN0azBqLTBYTWxWWnZkR3NJemRDcUUteEZWU2xB0gF3QVVfeXFMT2FBcmR2dmdIQUxPMEJENVpsaWVWdnNXbnBlQVE5R29RR2kxTnRTaGNmY3dCbUZCbU9rQndHSHpPLS1CN0hseDhMc0NMeGZCNzRXcy1wZ2h6TFNlM3RrMGotMFhNbFZadmRHc0l6ZENxRS14RlZTbEE?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "원전·로봇 투자 기대 커졌다… 레인보우로보틱스·두산로보틱스 '신바람'",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBubmh2enU3aVFDeno2OERhRFFDNG44X1RZNkU3ZHIzQUZlZ0ljRkd1eVpHN3g1QXNWbFFVdlNlQXVmSldoekhlVFh1QlVSNFE0NjlEMmZiRHFJajRlWE9sUDZyVDh5UVNUbHo3bWl6MFJlOVYyM0Vz0gF3QVVfeXFMUG5uaHZ6dTdpUUN6ejY4RGFEUUM0bjhfVFk2RTdkcjNBRmVnSWNGR3V5Wkc3eDVBc1ZsUVV2U2VBdWZKV2h6SGVUWHVCVVI0UTQ2OUQyZmJEcUlqNGVYT2xQNnJUOHlRU1RsejdtaXowUmU5VjIzRXM?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "“전고점 멀고 실적 적자인데”…로봇주, CES 앞두고 다시 뜬다",
+     "d": "인사이트코리아",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02NUItV0NKZ1NFMTB0NFlrRnk5bnplc3dPWFlNWDFoMVFfWVlfZU5lVWprU3QzcExLMk11Tmtlbm5xYl9UaHF5LWZMQnF4eDllUmN0bERwSkdiYmo5T1pXTkJpdTlWZ1dMZThTNS1nMl9IUGxZVU9B0gF3QVVfeXFMTTY1Qi1XQ0pnU0UxMHQ0WWtGeTluemVzd09YWU1YMWgxUV9ZWV9lTmVVamtTdDNwTEsyTXVOa2VubnFiX1RocXktZkxCcXh4OWVSY3RsRHBKR2JiajlPWldOQml1OVZnV0xlOFM1LWcyX0hQbFlVT0E?oc=5",
+     "l": "neg",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "정밀기계 실적 개선 부각…대성하이텍 영업이익 증가에 폭등랠리",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81cVNJb1BtQ2oySnBMbV9aZzVkT1RmN3RXVzNWSW1JZEFsd0NjMU0xZGh1dEg4LS1Ld1ZveGhVdzFpQlhqOGVZa3M1WElLVGMzQkRpVlpqQ0lRTlVodmJjdFlxdzNHRnVJY1JxTm83dzdqMFhwazZ30gF3QVVfeXFMTzVxU0lvUG1DajJKcExtX1pnNWRPVGY3dFdXM1ZJbUlkQWx3Q2MxTTFkaHV0SDgtLUt3Vm94aFV3MWlCWGo4ZVlrczVYSUtUYzNCRGlWWmpDSVFOVWh2YmN0WXF3M0dGdUljUnFObzd3N2owWHBrNnc?oc=5",
+     "l": "pos",
+     "dt": "12-01"
+    }
+   ]
+  },
+  "003535": {
+   "score": 0,
+   "issues": [],
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "한화금융 PLUS, 63빌딩 멤버십 출시…결제·미션으로 쿠폰 혜택",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Pdk4zRmwyaHVWSF9pTWMyUG13ZFRkeDFPRUdBQnQyNUVrTmhuTmtIc1J2STRuRE1QVDM0RmMxZmptUEcwV0F5TUJOb1U2Yzc2WWVsa1p2OU1MalVR?oc=5",
+     "l": "neu",
+     "dt": "12-01"
+    }
+   ]
+  },
+  "281740": {
+   "score": 0,
+   "issues": [],
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "전고체 배터리 상용화 기대 커지나…레이크머티리얼즈·롯데에너지머티리얼즈 '덩실덩실'",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HQXI5VVVPa2JwN0VmWTY0cE1RLV96MUV1Nm9kZGoySUlXelhaX0tDNFc4NU5VN0Z6Slk5SW1IbFpZd0lSNUNkSzlka2tXZm1nazBLVUFoQ240U3BYbFAzbVlZdmRVV3Z4SnVzbkljdExsRmM?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "커스텀 패브릭’ 위누’, 클러스트벤처스로부터 투자 유치",
+     "d": "와우테일",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtdjJtSUdkT1dkelhwTTg5VlhNUHNEQ19fMXNpVXhZd1YyV0R3V3hWTndUZi1pUnU2SlpYcUxRV1hXbG1Kbm9vZk5wTUV6T0E?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "커지는 차세대 배터리 파일럿 시장…석경에이티·덕산테코피아 재평가 '모락모락'",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWMVpuQm5tZExuZkQtRnlRU0p3ZXhrM0RvbjZPT1R4Zkk3YU1vdDlXUGVjc1BUbGo0M1hlUnZyTHJydXJNSVlSVnd4amNydVZEekVGYmpTa25CTXZlWUNnblhsLV9wQ1JxdlROSFJIVkU5c3BBc2hF0gF3QVVfeXFMUFYxWm5Cbm1kTG5mRC1GeVFTSndleGszRG9uNk9PVHhmSTdhTW90OVdQZWNzUFRsajQzWGVSdnJMcnJ1ck1JWVJWd3hqY3J1VkR6RUZialNrbkJNdmVZQ2duWGwtX3BDUnF2VE5IUkhWRTlzcEFzaEU?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "미코·에프에스티 이어 두산까지…반도체 소재 부품주로 투심 이동",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDZjZGSnlHWFVXeXpXMVduakxMQmNmQTVJY3lxQnVyQWNKVTBzRkVrVlV4amZWMG0yS0ZaOUwxNC1jTktwaV9TeHVRNFNiclVzQlB0VDg1SmJZMXJpQXJkblF6NTJYYWZXXzJrVEdCQ0FETk5tNEE40gF3QVVfeXFMUENmNkZKeUdYVVd5elcxV25qTExCY2ZBNUljeXFCdXJBY0pVMHNGRWtWVXhqZlYwbTJLRlo5TDE0LWNOS3BpX1N4dVE0U2JyVXNCUHRUODVKYlkxcmlBcmRuUXo1MlhhZldfMmtUR0JDQUROTm00QTg?oc=5",
+     "l": "neu",
+     "dt": "12-02"
+    }
+   ]
+  },
+  "005940": {
+   "score": 25,
+   "issues": [
+    "자사주"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "투자설명서(일괄신고)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000385",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "공시",
+     "t": "일괄신고추가서류(파생결합증권-주가연계증권)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000352",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "공시",
+     "t": "증권발행실적보고서",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000004",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "NH투자증권·키움증권·코스콤, 정형증권 토큰화 업무협약 체결",
+     "d": "뉴스티앤티",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zeUhFS3V6N2RGQnNZU2NGU1hCcFpDSE9waDF5aTc0MkthMXZ3bThrZ0JLMWJfdmVaZUVtazdGUEJaVmM2Y1hjd25zWEdUSHRHcmw4b19CTGVya1l0RFk2MVlHOF9UcXRnalE?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "NH투자증권 목포WM센터, 2,001만 원 상당 통 큰 나눔…지역사회 온기 더해",
+     "d": "K채널",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hUUx3T1Y3cjVSX2VzLWJfZ0xwN2VuWFdmU0E5S3hPMXVmZ3IxNXdOZ3VUS0R4X2VoZjViVzlHSEJiUy1BMUlxMmhVdjQxU3VVZXNoOWhTMU1vNng0NWF2dkd0cGluQ1YwUWc?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "NH투자증권·키움증권·코스콤, 사모 MMF 토큰화 추진",
+     "d": "코리아리포트",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mYWN0UnpETE5WNXhRazlwN1oyZkN6VTQtRG84V090dWY3QnJPaHBOLU1lVlgyOXhoWUVKNUU2VDJDTXhsVVNWTFhqR29XVG5qSjFwT3JIN0FMTml3RzIxTHBpR2o1MXVLeWtvRnhEYlU?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "유비쿼스, NH투자증권과 30억원 규모 자기주식취득 신탁계약 체결 결정",
+     "d": "디지털투데이",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MajBxOFQyM21FcTJjX2VDV29aRUc5Q01nSE9pQV9PbkEwWlhna3I2MFREUjdfZ3J0d2RMZnA3R0dNTEdSZ1lSWlRMNHc1dUtDbElkUFU5LTRCRWpuNDAyY1BsdUF0T1VkeFJWUEhPa3NqWjZ6RTZKdE1jRQ?oc=5",
+     "l": "pos",
+     "dt": "12-03"
+    }
+   ]
+  },
+  "377300": {
+   "score": -25,
+   "issues": [
+    "실적 부진"
+   ],
+   "news": [
+    {
+     "k": "공시",
+     "t": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000580",
+     "l": "neu",
+     "dt": "11-25"
+    },
+    {
+     "k": "공시",
+     "t": "기업설명회(IR)개최(안내공시)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123800485",
+     "l": "neu",
+     "dt": "11-23"
+    },
+    {
+     "k": "뉴스",
+     "t": "12월 3일 카카오페이 퀴즈타임 정답…500P 도넛 문항",
+     "d": "비건뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vY25zNi1LUjM2YUxGZXlDcEhRNnFaUHNGTjlJTWRZcTZ1d2JOakhSS1JneDVnX05ZREJiTW5ZUHZydlhvVk41NXV4LWlQb1NxQ1JSLVdpREJiTEtHaU84d0JfUEN6QQ?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "외부 비용보다 싼 수수료…카카오·토스페이, 영세 가맹점 결제 역마진",
+     "d": "뉴스저널리즘",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMUmRLU2R1YjhERHBNMldFRXZldnZ3Vzc3NklIc3JpN3R0UnFSVXhQeF95elVCWHVwOWVLZlNmSktFVHpCQWI1SWZldjhOcUdyaEIzYlg5Ujd4c3VJby1zV0VWRkhHdWtKVFVV?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "'카카오페이 퀴즈타임' 정답 바로 공개 (12월 3일)",
+     "d": "위키트리",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UdnlucGR5V21LaFlhTkVIazFLMjY3LXRkbWtNeHNUcDN0WEloRVhXZDhHTkJOUTRaTXVkZEpjN0hOaEJzeWNyM29FNmJfU2czM3NlanVB?oc=5",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "카카오페이손보, 장기보험 키워 외형 확대…적자·자본 부담 지속",
+     "d": "한스경제",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sYllxTllkMUhHcDlYbVJnQVN6VU9DclFGX09MWU1fTzE0ZU40TktxRFV6NUx3bW9sMFUyMGE1YV8xZ1F0UTNzbV9uWVZEVVl1YWl4WUVBQW1icnNlMFpkMUhqZzBMcDc2MDV30gFvQVVfeXFMTXp2R0tsanIxd09hQm5KeHRJME05QVNqT0VWZE1MU1FKUURNMkpmMTlYUmpzS00xa2NSY2k3Q0Q4N3ZyeWpWWXVZVDdEQmxlZW1mQmYxM0Rnd0pEREgteGE2c0p0WXU4MWV4UEZYOWU4?oc=5",
+     "l": "neg",
+     "dt": "12-02"
     }
    ]
   }
