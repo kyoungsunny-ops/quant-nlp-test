@@ -25,16 +25,44 @@ pd.set_option('display.width', 300)
 
 # ============================================================
 # [실행 시간대 설정] 한국시간 기준
-#  - 15시 이전 실행 = 12시 슬롯(장중 시세), 이후 = 21시 슬롯(종가 기준)
-#  - 수동 실행 시 환경변수 RUN_SLOT=1200 / 2100 으로 강제 지정 가능
-#  - FORCE_RUN=1 이면 휴장일/데이터 미반영이어도 강제 실행
+#  - 실행 '시각'이 아니라 '어느 예약이 깨웠는가(RUN_ROLE)'와 '데이터'로 판정한다.
+#    GitHub 예약 실행은 몇 시간씩 늦어질 수 있기 때문이다.
+#      RUN_ROLE=intraday (12시 예약) : 오늘 일봉이 확정 전이면 12시 신호(장중), 확정 뒤에 늦게 시작했다면 오늘 종가 신호
+#      RUN_ROLE=close    (21시·00시·아침 예약) : 항상 21시 신호. 장중에 늦게 시작하면 오늘 미완성 일봉은 빼고 직전 거래일 종가로 계산
+#      RUN_ROLE 없음 (수동 실행) : 데이터로 판단
+#  - 오늘 일봉은 FINAL_TIME(20:10, NXT·KRX 애프터마켓이 끝난 뒤) 이후에 확정된 것으로 본다.
+#  - 이미 저장된 신호(날짜+슬롯)면 계산 없이 종료한다. 보조 예약이 여러 번 떠도 중복 저장·중복 발송이 없다.
+#  - 수동 실행: 환경변수 RUN_SLOT=1200 / 2100 으로 슬롯 강제, FORCE_RUN=1 이면 이미 저장된 신호도 다시 계산
 # ============================================================
 KST = ZoneInfo('Asia/Seoul')
 now_kst = datetime.now(KST)
-RUN_SLOT = os.environ.get('RUN_SLOT') or ('1200' if now_kst.hour < 15 else '2100')
-IS_INTRADAY = (RUN_SLOT == '1200')
-SLOT_LABEL = '12시 장중 시세 (지연 가능)' if IS_INTRADAY else '21시 종가 기준'
 FORCE_RUN = os.environ.get('FORCE_RUN') == '1'
+MANUAL_SLOT = os.environ.get('RUN_SLOT', '').strip()
+RUN_ROLE = os.environ.get('RUN_ROLE', '').strip()
+FINAL_TIME = (20, 10)       # 오늘 일봉 확정 시각(시, 분). verify.py와 같은 값을 쓴다
+
+
+def today_final(now):
+    """오늘 일봉이 확정되었는가"""
+    return (now.hour, now.minute) >= FINAL_TIME
+
+
+def slot_info(slot):
+    """슬롯 -> (장중 여부, 표시 문구)"""
+    intraday = (slot == '1200')
+    return intraday, ('12시 장중 시세 (지연 가능)' if intraday else '21시 종가 기준')
+
+
+def set_output(key, value):
+    """GitHub Actions의 다음 단계가 읽을 값을 남긴다 (로컬 실행에서는 아무 일도 하지 않음)"""
+    path = os.environ.get('GITHUB_OUTPUT')
+    if path:
+        with open(path, 'a', encoding='utf-8') as f:
+            f.write(f'{key}={value}\n')
+
+
+RUN_SLOT = MANUAL_SLOT or '2100'            # 지수 데이터를 본 뒤 아래에서 최종 결정
+IS_INTRADAY, SLOT_LABEL = slot_info(RUN_SLOT)
 
 # ============================================================
 # [TEST SETTINGS]
@@ -221,7 +249,7 @@ def load_previous_scores(current_analysis_date):
     except: return {}, {}
 
 print('=' * 100)
-print(f'QUANT V3.2 STABLE + RISK STRONG 시작 | 슬롯: {SLOT_LABEL} | KST {now_kst:%Y-%m-%d %H:%M}')
+print(f'QUANT V3.2 STABLE + RISK STRONG 시작 | KST {now_kst:%Y-%m-%d %H:%M}')
 print('=' * 100)
 
 kospi = get_top('KSC', 'KOSPI', KOSPI_COUNT)
@@ -257,10 +285,33 @@ if len(ksp) < 30 or len(kqd) < 30:
     print("[치명적 오류] 지수 데이터 수집 실패")
     sys.exit(1)
 
-# 휴장일/데이터 미반영 체크: 오늘 날짜 데이터가 없으면 발송·저장 없이 종료
-if ad is None and not FORCE_RUN and ksp.index[-1].date() != now_kst.date():
-    print(f'[종료] 오늘({now_kst.date()}) 데이터 없음 (최신: {ksp.index[-1].date()}). 휴장일이거나 데이터 미반영입니다. 강제 실행은 FORCE_RUN=1')
-    sys.exit(0)
+# 슬롯 판정 + 이미 저장된 신호 건너뛰기 (예약의 역할과 데이터 기준)
+if ad is None:
+    today = now_kst.date()
+    last_date = ksp.index[-1].date()                                   # 지수 데이터의 마지막 거래일
+    partial_today = (last_date == today) and not today_final(now_kst)  # 오늘 일봉이 아직 확정 전(장중·애프터마켓)
+    if MANUAL_SLOT:
+        pass                                                           # 수동으로 지정한 슬롯을 그대로 쓴다
+    elif RUN_ROLE == 'close':
+        RUN_SLOT = '2100'
+        if partial_today:                                              # 장중에 늦게 시작한 종가 담당: 오늘 미완성 일봉 제외
+            keep = [x.date() < today for x in ksp.index]
+            if not any(keep):
+                print('[종료] 직전 거래일 데이터가 없습니다')
+                set_output('new_signal', 'false')
+                sys.exit(0)
+            ad = pd.Timestamp(max(x for x in ksp.index.date if x < today))
+            ksp = ksp[[x.date() <= ad.date() for x in ksp.index]]
+            kqd = kqd[[x.date() <= ad.date() for x in kqd.index]]
+            last_date = ad.date()
+    else:                                                              # 12시 예약 또는 수동 실행: 데이터로 판단
+        RUN_SLOT = '1200' if partial_today else '2100'
+    IS_INTRADAY, SLOT_LABEL = slot_info(RUN_SLOT)
+    print(f'[슬롯] 역할 {RUN_ROLE or "수동"} | 데이터 최신 거래일 {last_date} | {SLOT_LABEL} (KST {now_kst:%Y-%m-%d %H:%M})')
+    if os.path.exists(f'{JSON_DIR}/snapshots/{last_date}_{RUN_SLOT}.json') and not FORCE_RUN:
+        print(f'[건너뜀] {last_date} {RUN_SLOT} 신호는 이미 저장되어 있습니다 (휴장일이거나 앞선 실행이 처리함). 다시 계산하려면 FORCE_RUN=1')
+        set_output('new_signal', 'false')
+        sys.exit(0)
 
 mr = {'KOSPI': {n: get_ret(ksp, n) for n in [1, 3, 5, 10, 20]}, 'KOSDAQ': {n: get_ret(kqd, n) for n in [1, 3, 5, 10, 20]}}
 
@@ -287,7 +338,7 @@ for _, st in tqdm(universe.iterrows(), total=len(universe)):
     t, n, m = st.ticker, st['name'], st.market
     d = get_stock(raw, t)
     if d is None: continue
-    if ad is not None: d = d[d.index <= ad]
+    if ad is not None: d = d[pd.to_datetime(d.index).tz_localize(None) <= ad]
     if len(d) < MIN_HISTORY: continue
     c, v = d.close, d.volume
     price = float(c.iloc[-1])
@@ -428,6 +479,26 @@ for path in (f'{JSON_DIR}/latest.json', f'{JSON_DIR}/snapshots/{date_disp}_{RUN_
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
 print(f'[저장] {JSON_DIR}/latest.json, snapshots/{date_disp}_{RUN_SLOT}.json')
+
+# 조용한 매집 후보 (21시 종가 신호에서만). 실패해도 모멘텀 신호에는 영향이 없도록 분리한다
+if not IS_INTRADAY:
+    try:
+        import accumulation
+        acc = accumulation.build_candidates(raw, universe, get_stock, as_of=current_analysis_date, now=now_kst)
+        acc_names = fetch_korean_names([x['code'] for x in acc['stocks']], dict(names_cache))
+        for x in acc['stocks']:
+            x['name_en'] = x['name']
+            x['name'] = acc_names.get(x['code'], x['name'])
+        with open(NAMES_FILE, 'w', encoding='utf-8') as f:
+            json.dump(acc_names, f, ensure_ascii=False, indent=1, sort_keys=True)
+        acc['meta']['slot'] = RUN_SLOT
+        accumulation.save(acc, JSON_DIR)
+        print(f'[매집] 후보 {len(acc["stocks"])}개 저장 (조건 통과 {acc["meta"]["passed_gate"]}개 / 분석 {acc["meta"]["universe_size"]}개)')
+    except Exception as e:
+        print('[매집 오류] 모멘텀 신호는 정상 저장되었습니다:', type(e).__name__, e)
+
+set_output('new_signal', 'true')        # 다음 단계(NLP·검증)를 돌릴지 알려 준다
+set_output('slot', RUN_SLOT)
 
 # ------------------------------------------------------------
 # 텔레그램 발송 (4096자 제한 때문에 나눠서 전송)

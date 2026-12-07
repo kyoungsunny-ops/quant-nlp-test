@@ -28,6 +28,9 @@ ul.rules{margin:6px 0 0;padding-left:18px}
 .hbar button[aria-pressed="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
 .hbar button:focus-visible{outline:2px solid var(--down)}
 .hbar button.empty{opacity:.45}
+.tabs{display:flex;gap:6px;max-width:1180px;margin:12px auto 0;padding:0 20px}
+.tabs button{font:inherit;font-size:14px;font-weight:600;padding:7px 16px;border:1px solid var(--line);background:var(--panel);color:var(--sub);border-radius:8px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
 .l{text-align:left}
 .scroll{overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
@@ -44,8 +47,9 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 24px;color:var(--sub);font-
 <body>
 <header>
   <h1>선정 종목 검증</h1>
-  <div class="meta"><a href="index.html">← 종목 순위</a> &nbsp;|&nbsp; <span id="asof">불러오는 중…</span></div>
+  <div class="meta"><a href="index.html">← 종목 목록</a> &nbsp;|&nbsp; <span id="asof">불러오는 중…</span></div>
 </header>
+<nav class="tabs" id="tabs" aria-label="검증 대상"></nav>
 <main id="app"></main>
 <footer>검증은 과거 선정 이력 기준이며 미래 수익을 보장하지 않습니다. 투자 권유가 아닌 참고용 정보입니다.</footer>
 
@@ -59,7 +63,11 @@ var RECORD_SHOW = 100;     // 하단 표에 보여줄 기록 수
 var MIN_SIGNALS = 20;      // 이보다 신호가 적으면 "표본 적음" 경고
 var DEFAULT_MIN_N = 100;   // 처음 화면에서 고르는 평가 기간: 표본이 이만큼 이상인 가장 긴 기간
 
-var DATA = null, state = {h: 5};
+var TABS = {                 // 새 전략을 추가하려면 여기에 한 항목을 더 적는다 (파일은 verify.py의 STRATEGIES 'out')
+  momentum:     {label: "모멘텀 순위", file: "verify.json"},
+  accumulation: {label: "조용한 매집", file: "verify_acc.json"}
+};
+var DATA = null, state = {tab: "momentum", h: 5};
 
 // ===== 작은 도우미 =====
 function el(id){ return document.getElementById(id); }
@@ -106,6 +114,7 @@ function viewNotice(meta){
   return '<div class="warn">' +
     (few ? "지금까지 선정 신호가 " + meta.n_signals + "회뿐이라 표본이 적습니다. 숫자는 참고만 하세요. " : "") +
     "같은 종목이 며칠씩 반복 선정되므로 표본은 서로 독립이 아니고, 시장이 오르는 시기와 내리는 시기에 결과가 크게 달라질 수 있습니다." +
+    (meta.strategy === "accumulation" ? " 매집 신호는 효과가 가격에 나타나기까지 몇 주~몇 달이 걸릴 수 있어 평가 기간을 길게 잡았습니다." : "") +
     "</div>";
 }
 
@@ -126,12 +135,14 @@ function viewQuality(meta){        // 가격 수집 점검 결과 (verify.py의 
 
 function viewAssumptions(meta){
   var rule = {next_open: "다음 거래일 시가에 매수", same_close: "선정일 종가에 매수", signal: "선정 시점 가격에 매수"};
+  var entry = Object.keys(meta.entry_rules).sort().reverse().map(function(k){ return slotName(k) + " 선정: " + (rule[meta.entry_rules[k]] || "-"); }).join(" / ");
   return '<div class="panel"><h2>검증 기준</h2><ul class="rules">' +
-    "<li>21시 선정: " + (rule[meta.entry_rules["2100"]] || "-") + " / 12시 선정: " + (rule[meta.entry_rules["1200"]] || "-") + "</li>" +
+    "<li>" + entry + "</li>" +
     "<li>수익률 = 선정일 기준 N거래일 뒤 종가, 거래비용 " + meta.cost_pct + "% 차감</li>" +
     "<li>지수 대비 = 같은 기간 코스피·코스닥(소속 시장) 수익률과의 차이</li>" +
-    "<li>목표가·손절가 도달 = 매수 후 " + meta.window_days + "거래일 안에 닿았는지 (같은 날 둘 다 닿으면 손절로 계산)</li>" +
-    "<li>뉴스·공시 구분 = 선정 당시 감성 점수 ±" + meta.nlp_threshold + " 기준 (저장이 시작된 날부터만 집계)</li>" +
+    (meta.window_days ? "<li>목표가·손절가 도달 = 매수 후 " + meta.window_days + "거래일 안에 닿았는지 (같은 날 둘 다 닿으면 손절로 계산)</li>" : "") +
+    "<li>뉴스·공시 구분 = 선정 당시 감성 점수 ±" + meta.nlp_threshold + " 기준" +
+      (meta.nlp_latest_ver ? " · 키워드 규칙 v" + meta.nlp_latest_ver + " 기록만 비교" + (meta.nlp_excluded ? " (이전 규칙 기록 " + meta.nlp_excluded + "건 제외)" : "") : " (저장이 시작된 날부터만 집계)") + "</li>" +
     "</ul></div>";
 }
 
@@ -162,16 +173,19 @@ function viewHorizonBar(meta, st){
     '</div><p class="sub" style="margin:8px 0 0">흐리게 표시된 기간은 아직 그만큼 지난 선정 기록이 없습니다.</p></div>';
 }
 
-function viewGroup(g){
-  var h = String(state.h);
+function viewGroup(g, meta){
+  var h = String(state.h), win = !!meta.window_days;
   var rows = g.rows.map(function(r){
     var s = r.stats[h], hit = r.hit;
-    return tr([esc(r.label), s ? s.n : dash(), s ? pct(s.avg) : dash(), s ? pct(s.avg_excess) : dash(),
-      s ? plain(s.win, "%") : dash(), s ? plain(s.beat, "%") : dash(),
-      hit ? hit.target + "%" : dash(), hit ? hit.stop + "%" : dash()]);
+    var cells = [esc(r.label), s ? s.n : dash(), s ? pct(s.avg) : dash(), s ? pct(s.avg_excess) : dash(),
+      s ? plain(s.win, "%") : dash(), s ? plain(s.beat, "%") : dash()];
+    if (win) cells.push(hit ? hit.target + "%" : dash(), hit ? hit.stop + "%" : dash());
+    return tr(cells);
   });
-  return '<div class="panel"><h2>' + esc(g.title) + "별</h2>" +
-    table(["구분", "표본", "평균 수익률", "지수 대비", "승률", "지수 이김", "목표 도달", "손절 도달"], rows) + "</div>";
+  var head = ["구분", "표본", "평균 수익률", "지수 대비", "승률", "지수 이김"].concat(win ? ["목표 도달", "손절 도달"] : []);
+  var note = (g.key === "nlp" && meta.nlp_latest_ver)
+    ? '<p class="sub" style="margin:8px 0 0">규칙 v' + meta.nlp_latest_ver + " 기준" + (meta.nlp_excluded ? " · 이전 규칙 기록 " + meta.nlp_excluded + "건 제외" : "") + "</p>" : "";
+  return '<div class="panel"><h2>' + esc(g.title) + "별</h2>" + table(head, rows) + note + "</div>";
 }
 
 function viewSignals(list, meta){
@@ -186,37 +200,64 @@ function viewSignals(list, meta){
     table(["선정 시점", "종목"].concat(meta.horizons.map(function(h){ return h + "일"; })), rows, [0]) + "</div>";
 }
 
-function viewRecords(records){
-  var h = String(state.h), label = {target: "목표 도달", stop: "손절 도달", none: "해당 없음", pending: "대기"};
+function viewRecords(records, meta){
+  var h = String(state.h), win = !!meta.window_days, acc = meta.strategy === "accumulation";
+  var label = {target: "목표 도달", stop: "손절 도달", none: "해당 없음", pending: "대기"};
   var rows = records.slice(0, RECORD_SHOW).map(function(r){
-    return tr([esc(r.date) + " " + slotName(r.slot), r.rank, esc(r.name) + ' <span class="sub">' + esc(r.code) + "</span>",
-      esc(r.ma5_status), esc(r.nlp_group), pct(r.ret[h]), pct(r.excess[h]), label[r.outcome] || "-", r.mae == null ? dash() : pct(r.mae, 1)], [0, 2]);
+    var cells = [esc(r.date) + " " + slotName(r.slot), r.rank, esc(r.name) + ' <span class="sub">' + esc(r.code) + "</span>"];
+    cells.push(acc ? pct(r.sel_ret20, 1) : esc(r.ma5_status));                 // 선정 당시의 모습
+    if (acc) cells.push(r.cmf20 == null ? dash() : (r.cmf20 > 0 ? "+" : "") + r.cmf20.toFixed(2));
+    cells.push(esc(r.nlp_group), pct(r.ret[h]), pct(r.excess[h]));
+    if (win) cells.push(label[r.outcome] || "-", r.mae == null ? dash() : pct(r.mae, 1));
+    return tr(cells, [0, 2]);
   });
+  var head = ["선정 시점", "순위", "종목"].concat(acc ? ["선정 시 20일 수익률", "매수 압력(CMF 20일)"] : ["5일선"]).concat(["뉴스·공시", state.h + "일 수익률", "지수 대비"]).concat(win ? ["목표·손절", "최대 하락"] : []);
   return '<div class="panel"><h2>종목별 기록 (최근 ' + Math.min(RECORD_SHOW, records.length) + "건)</h2>" +
     '<p class="sub">수익률·지수 대비는 위에서 고른 ' + state.h + "거래일 기준이며, 아직 기간이 지나지 않았으면 -로 표시됩니다.</p>" +
-    table(["선정 시점", "순위", "종목", "5일선", "뉴스·공시", state.h + "일 수익률", "지수 대비", "목표·손절", "최대 하락"], rows, [0, 2]) + "</div>";
+    table(head, rows, [0, 2]) + "</div>";
 }
 
 // ===== 전체 그리기 =====
+function renderTabs(){
+  el("tabs").innerHTML = Object.keys(TABS).map(function(id){
+    return '<button data-tab="' + id + '" aria-pressed="' + (id === state.tab) + '">' + esc(TABS[id].label) + "</button>";
+  }).join("");
+  document.querySelectorAll("#tabs button").forEach(function(b){
+    b.addEventListener("click", function(){ setTab(b.dataset.tab); });
+  });
+}
+
 function render(){
   var d = DATA, m = d.meta;
+  renderTabs();
   el("asof").textContent = "선정 기간 " + m.first_date + " ~ " + m.last_date + " · 신호 " + m.n_signals + "회 · 생성 " + m.generated_at + " (KST)";
   var hasData = !!d.summary.overall.stats[String(state.h)];
-  var left = hasData ? d.summary.groups.map(viewGroup).join("")
+  var left = hasData ? d.summary.groups.map(function(g){ return viewGroup(g, m); }).join("")
     : '<div class="panel" style="grid-column:1/-1"><h2>그룹 비교</h2><p class="sub">아직 ' + state.h + "거래일이 지난 선정 기록이 없어 비교할 수 없습니다. 흐리지 않은 다른 기간을 선택해 보세요.</p></div>";
   el("app").innerHTML = viewNotice(m) + viewQuality(m) + viewAssumptions(m) + viewOverall(d.summary, m) + viewHorizonBar(m, d.summary.overall.stats) +
-    '<div id="groups" class="cols">' + left + "</div>" + viewSignals(d.signals, m) + '<div id="records">' + viewRecords(d.records) + "</div>";
+    '<div id="groups" class="cols">' + left + "</div>" + viewSignals(d.signals, m) + '<div id="records">' + viewRecords(d.records, m) + "</div>";
   document.querySelectorAll(".hbar button").forEach(function(b){
     b.addEventListener("click", function(){ state.h = +b.dataset.h; render(); });
   });
 }
 
-loadJson("verify.json").then(function(d){ DATA = d; state.h = defaultHorizon(d); render(); }).catch(function(e){
+function showError(e){
+  renderTabs();
   el("asof").textContent = "불러오기 실패";
-  el("app").innerHTML = '<div class="err"><b>검증 데이터를 불러오지 못했습니다.</b><p class="sub">' + esc(e.message) + "</p>" +
-    '<p class="sub">아직 data/verify.json이 없을 수 있습니다. Actions에서 21시 실행(또는 수동 실행) 후 생성됩니다. ' +
+  var f = TABS[state.tab].file;
+  el("app").innerHTML = '<div class="err"><b>' + esc(TABS[state.tab].label) + ' 검증 데이터를 불러오지 못했습니다.</b><p class="sub">' + esc(e.message) + "</p>" +
+    '<p class="sub">아직 data/' + esc(f) + '이 없을 수 있습니다. 선정 기록이 쌓인 뒤 Actions의 21시 종가 신호 실행에서 생성됩니다. ' +
     "저장소가 공개(Public)인지, 브랜치 이름이 main인지도 확인하세요.</p></div>";
-});
+}
+
+function setTab(id){
+  if (!TABS[id]) id = "momentum";
+  state.tab = id;
+  if (location.hash !== "#" + id) location.hash = id;
+  loadJson(TABS[id].file).then(function(d){ DATA = d; state.h = defaultHorizon(d); render(); }).catch(showError);
+}
+window.addEventListener("hashchange", function(){ var id = location.hash.replace("#", ""); if (TABS[id] && id !== state.tab) setTab(id); });
+setTab(TABS[location.hash.replace("#", "")] ? location.hash.replace("#", "") : "momentum");
 </script>
 </body>
 </html>

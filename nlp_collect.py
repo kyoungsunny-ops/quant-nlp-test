@@ -5,7 +5,7 @@
 #  - 뉴스: 구글 뉴스 RSS (키 불필요, 제목·링크·언론사만 사용)
 #  - 감성: 키워드 규칙 (숫자는 코드가 계산, LLM 미사용)
 # ============================================================
-import os, sys, io, json, html, time, zipfile
+import os, re, sys, io, json, html, time, zipfile
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from email.utils import parsedate_to_datetime
@@ -17,6 +17,8 @@ KST = ZoneInfo('Asia/Seoul')
 NOW = datetime.now(KST)
 LATEST = 'data/latest.json'
 OUT = 'data/nlp.json'
+ACC_LATEST = 'data/accumulation.json'     # 조용한 매집 후보 (quant_v32.py가 21시 종가 신호에서 만든다)
+ACC_OUT = 'data/nlp_acc.json'
 DART_KEY = os.environ.get('DART_API_KEY', '').strip()
 FORCE_RUN = os.environ.get('FORCE_RUN') == '1'
 
@@ -24,6 +26,11 @@ DART_DAYS = 14      # 공시 조회 기간(일)
 NEWS_DAYS = 3       # 뉴스 조회 기간(일)
 MAX_DART = 3        # 종목당 표시할 공시 수
 MAX_NEWS = 4        # 종목당 표시할 뉴스 수
+RULES_VERSION = 2   # 점수 계산·키워드 규칙을 크게 바꿀 때 직접 올린다 (검증 페이지가 같은 버전끼리만 비교)
+                    #  v1 = 기사별 점수를 모두 더함 / v2 = 이슈(태그)별로 묶고 반복 보도는 약하게만 가산
+REPEAT_BONUS = 0.25     # 같은 이슈를 다룬 추가 근거(공시·기사) 1건마다 대표 점수의 25%를 더한다
+REPEAT_MAX_EXTRA = 2    # 추가 근거는 최대 2건까지만 인정 (대표 점수의 1.5배가 상한)
+FRESH_MINUTES = 180     # latest.json이 이 시간(분) 안에 만들어진 것일 때만 실행 (이미 처리한 신호는 건너뜀)
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0 Safari/537.36'}
 
 # ------------------------------------------------------------
@@ -83,30 +90,40 @@ def _flip_mode(text, start, end):
     return None
 
 
-def classify(text):
-    """텍스트 -> (가중치 -2~+2, 이슈 태그 목록)"""
-    w, soft_w, tags = 0, 0, []
+def classify_detail(text):
+    """텍스트 -> (항목 점수 -2~+2, 이슈 태그 목록, 태그별 점수 {태그: -2~+2})"""
+    w, soft_w, tags, tw = 0, 0, [], {}
     for kw, wt, tag in RULES:
         i = text.find(kw)
         if i == -1:
             continue
         if kw in EXCLUDE and any(x in text for x in EXCLUDE[kw]):
             continue
-        t = tag
+        t, add = tag, wt
         fm = _flip_mode(text, i, i + len(kw))
         if fm:
             word, mode = fm
-            if mode == 'full':
-                w += -wt
-            else:
-                soft_w += -wt        # soft 항목은 따로 모아 합계를 제한 ('적자전환'+'적자' 중복 방지)
             t = f'{tag} {word}'
+            if mode == 'full':
+                add = -wt
+                w += add
+            else:
+                add = max(-FLIP_MAX, min(FLIP_MAX, -wt))
+                soft_w += -wt        # 항목 점수에서는 soft 합계를 제한 ('적자전환'+'적자' 중복 방지)
         else:
             w += wt
+        tw[t] = tw.get(t, 0) + add
         if t not in tags:
             tags.append(t)
     w += max(-FLIP_MAX, min(FLIP_MAX, soft_w))
-    return max(-2, min(2, w)), tags
+    tw = {t: max(-2, min(2, v)) for t, v in tw.items() if v != 0}
+    return max(-2, min(2, w)), [t for t in tags if t in tw], tw
+
+
+def classify(text):
+    """텍스트 -> (항목 점수, 이슈 태그 목록)  (태그별 점수가 필요 없을 때)"""
+    w, tags, _ = classify_detail(text)
+    return w, tags
 
 
 def label(w):
@@ -168,13 +185,13 @@ def fetch_dart(corp_code):
         dt = it.get('rcept_dt') or ''
         if len(dt) != 8:
             continue
-        w, tags = classify(nm)
+        w, tags, tw = classify_detail(nm)
         items.append({'k': '공시', 't': nm, 'd': '', 'u': f'https://dart.fss.or.kr/dsaf001/main.do?rcpNo={it.get("rcept_no")}',
-                      'l': label(w), 'dt': f'{dt[4:6]}-{dt[6:8]}', 'ts': dt, 'w': w, 'tags': tags, 'mult': 1.5})
+                      'l': label(w), 'dt': f'{dt[4:6]}-{dt[6:8]}', 'ts': dt, 'w': w, 'tags': tags, 'tw': tw, 'mult': 1.5})
     return items
 
 
-def fetch_news(name):
+def fetch_news(name, code=None):
     """구글 뉴스 RSS (제목·링크·언론사만). 실패 None"""
     q = f'"{name}" when:{NEWS_DAYS}d'
     r = safe_get('https://news.google.com/rss/search?q=' + quote(q) + '&hl=ko&gl=KR&ceid=KR:ko')
@@ -199,9 +216,10 @@ def fetch_news(name):
         if not title or key in seen or pub < cutoff:
             continue
         seen.add(key)
-        w, tags = classify(title)
+        w, tags, tw = classify_detail(title)
         items.append({'k': '뉴스', 't': title, 'd': src, 'u': (it.findtext('link') or '').strip(),
-                      'l': label(w), 'dt': pub.strftime('%m-%d'), 'ts': pub.strftime('%Y%m%d%H%M'), 'w': w, 'tags': tags, 'mult': 1.0})
+                      'l': label(w), 'dt': pub.strftime('%m-%d'), 'ts': pub.strftime('%Y%m%d%H%M'),
+                      'w': w, 'tags': tags, 'tw': tw, 'mult': 1.0})
     return items
 
 
@@ -211,43 +229,103 @@ def pick(items, n):
     return sorted(top, key=lambda x: x['ts'], reverse=True)
 
 
+def issue_scores(chosen):
+    """이슈(태그)별로 묶어 점수를 계산한다 {태그: 점수}.
+    - 대표 점수 = 그 이슈에서 가장 큰 점수 (공시는 1.5배)
+    - 같은 방향의 추가 근거 1건마다 대표 점수의 25%를 더하고, 최대 2건까지만 인정 (상한 1.5배)
+    -> 같은 사건을 여러 언론이 반복 보도해도 점수가 폭주하지 않지만, 반복 자체는 약하게 반영된다."""
+    groups = {}
+    for x in chosen:
+        for tag, v in x['tw'].items():
+            groups.setdefault(tag, []).append(v * x['mult'])
+    out = {}
+    for tag, vals in groups.items():
+        base = max(vals, key=abs)
+        extra = sum(1 for v in vals if v * base > 0) - 1
+        out[tag] = base * (1 + REPEAT_BONUS * min(max(extra, 0), REPEAT_MAX_EXTRA))
+    return out
+
+
 def build_stock(dart, news):
-    chosen = pick(dart or [], MAX_DART) + pick(news or [], MAX_NEWS)
-    raw = sum(x['w'] * x['mult'] for x in chosen)
-    score = max(-100, min(100, round(raw * 25)))
-    tags = []
-    for x in sorted(chosen, key=lambda x: -abs(x['w'])):
-        for t in x['tags']:
-            if t not in tags:
-                tags.append(t)
+    chosen = pick(dart or [], MAX_DART) + pick(news or [], MAX_NEWS)     # 화면에 보이는 항목 = 점수의 근거
+    issues = issue_scores(chosen)
+    score = max(-100, min(100, round(sum(issues.values()) * 25)))
+    tags = [t for t, _ in sorted(issues.items(), key=lambda kv: -abs(kv[1]))]
+    evidence = sum(1 for x in chosen if x['tw'])                          # 점수에 실제로 쓰인 공시·기사 수
     news_out = [{k: x[k] for k in ('k', 't', 'd', 'u', 'l', 'dt')} for x in chosen]
-    return {'score': score, 'issues': tags[:4], 'news': news_out}
+    return {'score': score, 'issues': tags[:4], 'evidence': {'items': evidence, 'issues': len(issues)}, 'news': news_out}
 
 
-def save_snapshot(payload, latest_meta):
-    """검증 페이지용: 선정 당시의 감성 점수를 날짜·시간대별로 보관 (점수·태그만 저장해 용량을 줄임)"""
-    date, slot = latest_meta.get('analysis_date'), latest_meta.get('slot')
-    if not date or not slot:
-        print('[스냅샷] latest.json에 analysis_date/slot이 없어 건너뜁니다')
-        return
-    os.makedirs('data/snapshots', exist_ok=True)
-    small = {'meta': payload['meta'],
-             'stocks': {c: {'score': v['score'], 'issues': v['issues']} for c, v in payload['stocks'].items()}}
-    path = f'data/snapshots/{date}_{slot}_nlp.json'
-    with open(path, 'w', encoding='utf-8') as f:
-        json.dump(small, f, ensure_ascii=False)
-    print(f'[스냅샷] {path}')
+def load_json(path):
+    try:
+        with open(path, encoding='utf-8') as f:
+            return json.load(f)
+    except Exception:
+        return None
+
+
+def is_fresh(meta):
+    """이 목록이 방금(FRESH_MINUTES 안에) 만들어진 새 신호인가. 이미 처리한 옛 신호면 False"""
+    try:
+        age = (NOW - datetime.strptime(meta.get('generated_at') or '', '%Y-%m-%d %H:%M').replace(tzinfo=KST)).total_seconds() / 60
+    except ValueError:
+        return False
+    return age <= FRESH_MINUTES
+
+
+def analyze(stocks, corp):
+    """종목 목록 -> ({코드: 분석 결과}, 수집에 성공한 종목 수)"""
+    out, ok = {}, 0
+    for s in stocks:
+        code, name = s['code'], s['name']
+        dart = fetch_dart(corp[code]) if corp and code in corp else None
+        time.sleep(0.2)
+        news = fetch_news(name, code)
+        time.sleep(0.5)
+        if dart is not None or news is not None:
+            ok += 1
+        out[code] = build_stock(dart, news)
+        r = out[code]
+        print(f'{s["rank"]:>2}위 {name} | 공시 {len(dart) if dart is not None else "미조회"} 뉴스 {len(news) if news is not None else "실패"}'
+              f' -> 감성 {r["score"]:+d} 근거 {r["evidence"]["items"]}건/이슈 {r["evidence"]["issues"]}개 {r["issues"]}')
+    return out, ok
+
+
+def write_result(out, analysis_date, corp, out_path, snap_path):
+    """분석 결과 저장 + 검증 페이지용 스냅샷(점수·태그만) 저장"""
+    payload = {'meta': {'generated_at': NOW.strftime('%Y-%m-%d %H:%M'), 'analysis_date': analysis_date,
+                        'method': f'키워드 규칙 v{RULES_VERSION} (이슈별 대표 점수 + 반복 근거 1건당 25% 가산·최대 1.5배, 공시 1.5배, 점수 = 합 x 25, 범위 -100~100)',
+                        'rules_version': RULES_VERSION,
+                        'sources': ['OpenDART', 'Google News RSS'], 'dart_enabled': bool(corp)},
+               'stocks': out}
+    with open(out_path, 'w', encoding='utf-8') as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1)
+    print(f'[저장] {out_path} ({len(out)}종목)')
+    if snap_path:
+        os.makedirs('data/snapshots', exist_ok=True)
+        small = {'meta': payload['meta'],
+                 'stocks': {c: {'score': v['score'], 'issues': v['issues']} for c, v in out.items()}}
+        with open(snap_path, 'w', encoding='utf-8') as f:
+            json.dump(small, f, ensure_ascii=False)
+        print(f'[스냅샷] {snap_path}')
 
 
 def main():
-    if not os.path.exists(LATEST):
-        print('[오류] data/latest.json 이 없습니다. 퀀트 단계를 먼저 실행하세요.')
-        sys.exit(1)
-    with open(LATEST, encoding='utf-8') as f:
-        d = json.load(f)
-    gen = (d.get('meta', {}).get('generated_at') or '')[:10]
-    if not FORCE_RUN and gen != NOW.strftime('%Y-%m-%d'):
-        print(f'[종료] latest.json 이 오늘 생성된 것이 아닙니다({gen}). 휴장일로 보고 건너뜁니다. 강제 실행은 FORCE_RUN=1')
+    # 이번 실행에서 새로 만들어진 목록만 처리한다: (이름, 목록 파일, 결과 파일, 스냅샷 경로를 만드는 함수)
+    jobs = [
+        ('모멘텀', LATEST, OUT, lambda m: f"data/snapshots/{m.get('analysis_date')}_{m.get('slot')}_nlp.json"),
+        ('조용한 매집', ACC_LATEST, ACC_OUT, lambda m: f"data/snapshots/{m.get('analysis_date')}_2100_acc_nlp.json"),
+    ]
+    todo = []
+    for name, src, out_path, snap_fn in jobs:
+        d = load_json(src)
+        if d is None:
+            print(f'[{name}] {src} 없음 - 건너뜁니다')
+        elif not FORCE_RUN and not is_fresh(d.get('meta', {})):
+            print(f'[{name}] {src}({d.get("meta", {}).get("generated_at")})은 이번 실행에서 만든 것이 아니라 건너뜁니다 (이미 처리한 신호). 강제 실행은 FORCE_RUN=1')
+        elif d.get('stocks'):
+            todo.append((name, d, out_path, snap_fn))
+    if not todo:
         return
 
     corp = None
@@ -257,31 +335,19 @@ def main():
     else:
         print('[DART] DART_API_KEY 없음 - 공시 수집 생략')
 
-    out, ok = {}, 0
-    for s in d['stocks']:
-        code, name = s['code'], s['name']
-        dart = fetch_dart(corp[code]) if corp and code in corp else None
-        time.sleep(0.2)
-        news = fetch_news(name)
-        time.sleep(0.5)
-        if dart is not None or news is not None:
-            ok += 1
-        out[code] = build_stock(dart, news)
-        print(f'{s["rank"]:>2}위 {name} | 공시 {len(dart) if dart is not None else "미조회"} 뉴스 {len(news) if news is not None else "실패"}'
-              f' -> 감성 {out[code]["score"]:+d} {out[code]["issues"]}')
-
-    if ok == 0:
-        print('[오류] 모든 종목의 수집이 실패했습니다. 기존 nlp.json 을 유지합니다.')
+    failed = False
+    for name, d, out_path, snap_fn in todo:
+        print(f'===== {name} 목록 분석 =====')
+        out, ok = analyze(d['stocks'], corp)
+        if ok == 0:
+            print(f'[오류] {name}: 모든 종목의 수집이 실패했습니다. 기존 {out_path} 를 유지합니다.')
+            failed = True
+            continue
+        meta = d.get('meta', {})
+        snap = snap_fn(meta) if meta.get('analysis_date') else None
+        write_result(out, meta.get('analysis_date'), corp, out_path, snap)
+    if failed:
         sys.exit(1)
-
-    payload = {'meta': {'generated_at': NOW.strftime('%Y-%m-%d %H:%M'), 'analysis_date': d.get('meta', {}).get('analysis_date'),
-                        'method': '키워드 규칙 기반 (공시 가중 1.5배, 점수 = 가중치 합 x 25, 범위 -100~100)',
-                        'sources': ['OpenDART', 'Google News RSS'], 'dart_enabled': bool(corp)},
-               'stocks': out}
-    with open(OUT, 'w', encoding='utf-8') as f:
-        json.dump(payload, f, ensure_ascii=False, indent=1)
-    print(f'[저장] {OUT} ({len(out)}종목)')
-    save_snapshot(payload, d.get('meta', {}))
 
 
 if __name__ == '__main__':
