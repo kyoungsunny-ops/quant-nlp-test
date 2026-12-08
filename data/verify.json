@@ -2,9 +2,9 @@
  "meta": {
   "strategy": "momentum",
   "title": "모멘텀 순위",
-  "generated_at": "2026-12-08 10:53",
-  "n_signals": 17,
-  "n_records": 480,
+  "generated_at": "2026-12-08 13:15",
+  "n_signals": 18,
+  "n_records": 510,
   "first_date": "2026-11-23",
   "last_date": "2026-12-08",
   "horizons": [
@@ -27,18 +27,18 @@
   },
   "nlp_latest_ver": 2,
   "nlp_excluded": 240,
-  "records_shown": 480,
+  "records_shown": 510,
   "data_quality": {
-   "requested": 178,
-   "received": 178,
+   "requested": 185,
+   "received": 185,
    "missing": [],
    "stale_count": 0,
    "stale": [],
-   "reference_date": "2026-12-04",
+   "reference_date": "2026-12-07",
    "today_close_ok": true,
    "latest_missing": [],
-   "total": 510,
-   "evaluated": 480,
+   "total": 540,
+   "evaluated": 510,
    "skipped_no_price": 0,
    "skipped_no_date": 30
   }
@@ -46,39 +46,39 @@
  "summary": {
   "overall": {
    "label": "전체",
-   "records": 480,
+   "records": 510,
    "stats": {
     "1": {
      "n": 450,
      "avg": -0.17,
      "median": -0.25,
      "win": 46.7,
-     "avg_excess": -0.44,
-     "beat": 41.5
+     "avg_excess": -0.32,
+     "beat": 43.3
     },
     "3": {
      "n": 330,
      "avg": 1.57,
      "median": 1.15,
      "win": 56.7,
-     "avg_excess": -4.26,
-     "beat": 24.3
+     "avg_excess": -3.91,
+     "beat": 25.8
     },
     "5": {
      "n": 270,
      "avg": 2.99,
      "median": 1.77,
      "win": 60.4,
-     "avg_excess": -7.7,
-     "beat": 12.9
+     "avg_excess": -6.95,
+     "beat": 15.2
     },
     "10": {
      "n": 30,
      "avg": 3.55,
      "median": 4.82,
      "win": 70.0,
-     "avg_excess": null,
-     "beat": null
+     "avg_excess": -4.3,
+     "beat": 33.3
     },
     "20": null
    },
@@ -95,39 +95,39 @@
     "rows": [
      {
       "label": "1~10위",
-      "records": 160,
+      "records": 170,
       "stats": {
        "1": {
         "n": 150,
         "avg": -0.66,
         "median": -0.43,
         "win": 44.0,
-        "avg_excess": -0.8,
-        "beat": 40.0
+        "avg_excess": -0.71,
+        "beat": 42.0
        },
        "3": {
         "n": 110,
         "avg": -0.01,
         "median": 0.32,
         "win": 52.7,
-        "avg_excess": -5.71,
-        "beat": 25.0
+        "avg_excess": -5.43,
+        "beat": 24.5
        },
        "5": {
         "n": 90,
         "avg": 0.98,
         "median": 1.18,
         "win": 57.8,
-        "avg_excess": -10.15,
-        "beat": 7.5
+        "avg_excess": -9.15,
+        "beat": 12.2
        },
        "10": {
         "n": 10,
         "avg": 2.78,
         "median": 4.79,
         "win": 80.0,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": -5.0,
+        "beat": 20.0
        },
        "20": null
       },
@@ -139,39 +139,39 @@
      },
      {
       "label": "11~20위",
-      "records": 160,
+      "records": 170,
       "stats": {
        "1": {
         "n": 150,
         "avg": -0.09,
         "median": -0.01,
         "win": 48.7,
-        "avg_excess": -0.42,
-        "beat": 44.6
+        "avg_excess": -0.29,
+        "beat": 46.7
        },
        "3": {
         "n": 110,
         "avg": 1.2,
         "median": 1.11,
         "win": 57.3,
-        "avg_excess": -5.21,
-        "beat": 18.0
+        "avg_excess": -4.61,
+        "beat": 21.8
        },
        "5": {
         "n": 90,
         "avg": 1.89,
         "median": 1.06,
         "win": 55.6,
-        "avg_excess": -8.94,
-        "beat": 5.0
+        "avg_excess": -8.31,
+        "beat": 5.6
        },
        "10": {
         "n": 10,
         "avg": -2.57,
         "median": 0.79,
         "win": 50.0,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": -10.55,
+        "beat": 10.0
        },
        "20": null
       },
@@ -183,39 +183,39 @@
      },
      {
       "label": "21~30위",
-      "records": 160,
+      "records": 170,
       "stats": {
        "1": {
         "n": 150,
         "avg": 0.24,
         "median": -0.2,
         "win": 47.3,
-        "avg_excess": -0.1,
-        "beat": 40.0
+        "avg_excess": 0.04,
+        "beat": 41.3
        },
        "3": {
         "n": 110,
         "avg": 3.52,
         "median": 1.42,
         "win": 60.0,
-        "avg_excess": -1.84,
-        "beat": 30.0
+        "avg_excess": -1.69,
+        "beat": 30.9
        },
        "5": {
         "n": 90,
         "avg": 6.1,
         "median": 3.05,
         "win": 67.8,
-        "avg_excess": -4.01,
-        "beat": 26.2
+        "avg_excess": -3.38,
+        "beat": 27.8
        },
        "10": {
         "n": 10,
         "avg": 10.43,
         "median": 12.87,
         "win": 80.0,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": 2.66,
+        "beat": 70.0
        },
        "20": null
       },
@@ -233,7 +233,7 @@
     "rows": [
      {
       "label": "상승전환",
-      "records": 69,
+      "records": 77,
       "stats": {
        "1": {
         "n": 62,
@@ -248,8 +248,8 @@
         "avg": 2.71,
         "median": 1.53,
         "win": 59.3,
-        "avg_excess": -4.36,
-        "beat": 29.1
+        "avg_excess": -4.12,
+        "beat": 28.8
        },
        "5": {
         "n": 55,
@@ -264,8 +264,8 @@
         "avg": 10.05,
         "median": 10.05,
         "win": 100.0,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": 1.96,
+        "beat": 50.0
        },
        "20": null
       },
@@ -277,39 +277,39 @@
      },
      {
       "label": "5일선 위(유지)",
-      "records": 372,
+      "records": 391,
       "stats": {
        "1": {
         "n": 352,
         "avg": -0.3,
         "median": -0.32,
         "win": 44.3,
-        "avg_excess": -0.74,
-        "beat": 36.5
+        "avg_excess": -0.56,
+        "beat": 39.2
        },
        "3": {
         "n": 241,
         "avg": 1.31,
         "median": 0.4,
         "win": 53.5,
-        "avg_excess": -4.61,
-        "beat": 20.7
+        "avg_excess": -4.2,
+        "beat": 22.8
        },
        "5": {
         "n": 189,
         "avg": 2.41,
         "median": 1.54,
         "win": 57.7,
-        "avg_excess": -8.17,
-        "beat": 12.6
+        "avg_excess": -7.02,
+        "beat": 15.9
        },
        "10": {
         "n": 15,
         "avg": 3.96,
         "median": 3.73,
         "win": 66.7,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": -3.99,
+        "beat": 20.0
        },
        "20": null
       },
@@ -321,23 +321,23 @@
      },
      {
       "label": "5일선 아래·하락전환",
-      "records": 39,
+      "records": 42,
       "stats": {
        "1": {
         "n": 36,
         "avg": 0.3,
         "median": 1.3,
         "win": 72.2,
-        "avg_excess": 0.04,
-        "beat": 59.4
+        "avg_excess": 0.17,
+        "beat": 61.1
        },
        "3": {
         "n": 30,
         "avg": 1.44,
         "median": 2.57,
         "win": 76.7,
-        "avg_excess": -1.3,
-        "beat": 42.9
+        "avg_excess": -1.16,
+        "beat": 43.3
        },
        "5": {
         "n": 26,
@@ -352,8 +352,8 @@
         "avg": 2.07,
         "median": 6.6,
         "win": 69.2,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": -5.61,
+        "beat": 46.2
        },
        "20": null
       },
@@ -371,15 +371,15 @@
     "rows": [
      {
       "label": "일치",
-      "records": 11,
+      "records": 18,
       "stats": {
        "1": {
         "n": 4,
         "avg": 0.19,
         "median": 0.14,
         "win": 50.0,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": 2.4,
+        "beat": 100.0
        },
        "3": null,
        "5": null,
@@ -390,15 +390,15 @@
      },
      {
       "label": "중립",
-      "records": 45,
+      "records": 65,
       "stats": {
        "1": {
         "n": 24,
         "avg": -1.81,
         "median": -1.12,
         "win": 33.3,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": 0.41,
+        "beat": 54.2
        },
        "3": null,
        "5": null,
@@ -409,15 +409,15 @@
      },
      {
       "label": "엇갈림",
-      "records": 4,
+      "records": 7,
       "stats": {
        "1": {
         "n": 2,
         "avg": -3.0,
         "median": -3.0,
         "win": 50.0,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": -0.78,
+        "beat": 50.0
        },
        "3": null,
        "5": null,
@@ -459,8 +459,8 @@
         "avg": 3.55,
         "median": 4.82,
         "win": 70.0,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": -4.3,
+        "beat": 33.3
        },
        "20": null
       },
@@ -478,39 +478,39 @@
     "rows": [
      {
       "label": "21시 종가",
-      "records": 240,
+      "records": 270,
       "stats": {
        "1": {
         "n": 240,
         "avg": -0.14,
         "median": -0.15,
         "win": 46.7,
-        "avg_excess": -0.16,
-        "beat": 46.7
+        "avg_excess": -0.07,
+        "beat": 48.3
        },
        "3": {
         "n": 180,
         "avg": 1.68,
         "median": 1.46,
         "win": 60.0,
-        "avg_excess": -3.52,
-        "beat": 26.7
+        "avg_excess": -3.0,
+        "beat": 28.9
        },
        "5": {
         "n": 150,
         "avg": 3.31,
         "median": 2.38,
         "win": 62.7,
-        "avg_excess": -7.6,
-        "beat": 15.0
+        "avg_excess": -6.26,
+        "beat": 18.7
        },
        "10": {
         "n": 30,
         "avg": 3.55,
         "median": 4.82,
         "win": 70.0,
-        "avg_excess": null,
-        "beat": null
+        "avg_excess": -4.3,
+        "beat": 33.3
        },
        "20": null
       },
@@ -529,8 +529,8 @@
         "avg": -0.21,
         "median": -0.25,
         "win": 46.7,
-        "avg_excess": -0.76,
-        "beat": 35.6
+        "avg_excess": -0.61,
+        "beat": 37.6
        },
        "3": {
         "n": 150,
@@ -564,6 +564,25 @@
  "signals": [
   {
    "date": "2026-12-07",
+   "slot": "2100",
+   "n": 30,
+   "ret": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "3": null,
+    "5": null,
+    "10": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-07",
    "slot": "1200",
    "n": 30,
    "ret": {
@@ -593,7 +612,7 @@
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 0.59,
     "3": null,
     "5": null,
     "10": null,
@@ -612,7 +631,7 @@
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 0.3,
     "3": null,
     "5": null,
     "10": null,
@@ -670,7 +689,7 @@
    },
    "excess": {
     "1": -0.17,
-    "3": null,
+    "3": -0.42,
     "5": null,
     "10": null,
     "20": null
@@ -709,7 +728,7 @@
    "excess": {
     "1": -0.61,
     "3": -3.2,
-    "5": null,
+    "5": -0.91,
     "10": null,
     "20": null
    }
@@ -862,12 +881,702 @@
     "1": -0.31,
     "3": 3.24,
     "5": -2.86,
-    "10": null,
+    "10": -4.3,
     "20": null
    }
   }
  ],
  "records": [
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "236200",
+   "ticker": "236200.KQ",
+   "name": "슈프리마",
+   "market": "KOSDAQ",
+   "rank": 1,
+   "score": 64.36,
+   "grade": "B",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 25,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "022100",
+   "ticker": "022100.KS",
+   "name": "포스코DX",
+   "market": "KOSPI",
+   "rank": 2,
+   "score": 63.88,
+   "grade": "B",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 25,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "011200",
+   "ticker": "011200.KS",
+   "name": "HMM",
+   "market": "KOSPI",
+   "rank": 3,
+   "score": 62.65,
+   "grade": "B",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "000500",
+   "ticker": "000500.KS",
+   "name": "가온전선",
+   "market": "KOSPI",
+   "rank": 4,
+   "score": 60.28,
+   "grade": "C",
+   "ma5_status": "5일선 아래",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 38,
+   "nlp_ver": 2,
+   "nlp_group": "일치",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "047050",
+   "ticker": "047050.KS",
+   "name": "포스코인터내셔널",
+   "market": "KOSPI",
+   "rank": 5,
+   "score": 60.1,
+   "grade": "C",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": -25,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "00499K",
+   "ticker": "00499K.KS",
+   "name": "롯데지주우",
+   "market": "KOSPI",
+   "rank": 6,
+   "score": 60.09,
+   "grade": "C",
+   "ma5_status": "상승전환",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "028050",
+   "ticker": "028050.KS",
+   "name": "삼성E&A",
+   "market": "KOSPI",
+   "rank": 7,
+   "score": 59.65,
+   "grade": "C",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 100,
+   "nlp_ver": 2,
+   "nlp_group": "일치",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "064400",
+   "ticker": "064400.KS",
+   "name": "LG씨엔에스",
+   "market": "KOSPI",
+   "rank": 8,
+   "score": 57.81,
+   "grade": "C",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 100,
+   "nlp_ver": 2,
+   "nlp_group": "일치",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "032190",
+   "ticker": "032190.KQ",
+   "name": "다우데이타",
+   "market": "KOSDAQ",
+   "rank": 9,
+   "score": 57.61,
+   "grade": "C",
+   "ma5_status": "상승전환",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "002790",
+   "ticker": "002790.KS",
+   "name": "아모레퍼시픽홀딩스",
+   "market": "KOSPI",
+   "rank": 10,
+   "score": 57.03,
+   "grade": "C",
+   "ma5_status": "상승전환",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "010170",
+   "ticker": "010170.KQ",
+   "name": "대한광통신",
+   "market": "KOSDAQ",
+   "rank": 11,
+   "score": 56.96,
+   "grade": "C",
+   "ma5_status": "상승전환",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": -100,
+   "nlp_ver": 2,
+   "nlp_group": "엇갈림",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "032640",
+   "ticker": "032640.KS",
+   "name": "LG유플러스",
+   "market": "KOSPI",
+   "rank": 12,
+   "score": 56.83,
+   "grade": "C",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": -31,
+   "nlp_ver": 2,
+   "nlp_group": "엇갈림",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "090430",
+   "ticker": "090430.KS",
+   "name": "아모레퍼시픽",
+   "market": "KOSPI",
+   "rank": 13,
+   "score": 56.23,
+   "grade": "C",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 75,
+   "nlp_ver": 2,
+   "nlp_group": "일치",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "078935",
+   "ticker": "078935.KS",
+   "name": "GS우",
+   "market": "KOSPI",
+   "rank": 14,
+   "score": 55.95,
+   "grade": "C",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "028670",
+   "ticker": "028670.KS",
+   "name": "팬오션",
+   "market": "KOSPI",
+   "rank": 15,
+   "score": 55.45,
+   "grade": "C",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "086900",
+   "ticker": "086900.KQ",
+   "name": "메디톡스",
+   "market": "KOSDAQ",
+   "rank": 16,
+   "score": 55.06,
+   "grade": "C",
+   "ma5_status": "상승전환",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "267260",
+   "ticker": "267260.KS",
+   "name": "HD현대일렉트릭",
+   "market": "KOSPI",
+   "rank": 17,
+   "score": 54.74,
+   "grade": "D",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 100,
+   "nlp_ver": 2,
+   "nlp_group": "일치",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "006360",
+   "ticker": "006360.KS",
+   "name": "GS건설",
+   "market": "KOSPI",
+   "rank": 18,
+   "score": 54.71,
+   "grade": "D",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 62,
+   "nlp_ver": 2,
+   "nlp_group": "일치",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "003380",
+   "ticker": "003380.KQ",
+   "name": "하림지주",
+   "market": "KOSDAQ",
+   "rank": 19,
+   "score": 54.66,
+   "grade": "D",
+   "ma5_status": "상승전환",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "005830",
+   "ticker": "005830.KS",
+   "name": "DB손해보험",
+   "market": "KOSPI",
+   "rank": 20,
+   "score": 54.62,
+   "grade": "D",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "097950",
+   "ticker": "097950.KS",
+   "name": "CJ제일제당",
+   "market": "KOSPI",
+   "rank": 21,
+   "score": 54.53,
+   "grade": "D",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "069540",
+   "ticker": "069540.KQ",
+   "name": "빛과전자",
+   "market": "KOSDAQ",
+   "rank": 22,
+   "score": 54.47,
+   "grade": "D",
+   "ma5_status": "하락전환",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": -38,
+   "nlp_ver": 2,
+   "nlp_group": "엇갈림",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "003550",
+   "ticker": "003550.KS",
+   "name": "LG",
+   "market": "KOSPI",
+   "rank": 23,
+   "score": 54.44,
+   "grade": "D",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "204620",
+   "ticker": "204620.KQ",
+   "name": "글로벌텍스프리",
+   "market": "KOSDAQ",
+   "rank": 24,
+   "score": 54.41,
+   "grade": "D",
+   "ma5_status": "상승전환",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "298040",
+   "ticker": "298040.KS",
+   "name": "효성중공업",
+   "market": "KOSPI",
+   "rank": 25,
+   "score": 54.39,
+   "grade": "D",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "001440",
+   "ticker": "001440.KS",
+   "name": "대한전선",
+   "market": "KOSPI",
+   "rank": 26,
+   "score": 54.34,
+   "grade": "D",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 75,
+   "nlp_ver": 2,
+   "nlp_group": "일치",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "018880",
+   "ticker": "018880.KS",
+   "name": "한온시스템",
+   "market": "KOSPI",
+   "rank": 27,
+   "score": 54.06,
+   "grade": "D",
+   "ma5_status": "5일선 아래",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "310210",
+   "ticker": "310210.KQ",
+   "name": "보로노이",
+   "market": "KOSDAQ",
+   "rank": 28,
+   "score": 53.92,
+   "grade": "D",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "004020",
+   "ticker": "004020.KS",
+   "name": "현대제철",
+   "market": "KOSPI",
+   "rank": 29,
+   "score": 53.87,
+   "grade": "D",
+   "ma5_status": "상승전환",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "2100",
+   "code": "383220",
+   "ticker": "383220.KS",
+   "name": "F&F",
+   "market": "KOSPI",
+   "rank": 30,
+   "score": 53.71,
+   "grade": "D",
+   "ma5_status": "5일선 위",
+   "sel_ret20": null,
+   "cmf20": null,
+   "nlp_score": 0,
+   "nlp_ver": 2,
+   "nlp_group": "중립",
+   "entry_rule": "next_open",
+   "entry": null,
+   "ret": {},
+   "excess": {},
+   "outcome": "pending",
+   "mae": null
+  },
   {
    "date": "2026-12-07",
    "slot": "1200",
@@ -1579,7 +2288,9 @@
    "ret": {
     "1": -0.57
    },
-   "excess": {},
+   "excess": {
+    "1": 1.65
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1604,7 +2315,9 @@
    "ret": {
     "1": 2.65
    },
-   "excess": {},
+   "excess": {
+    "1": 4.85
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1629,7 +2342,9 @@
    "ret": {
     "1": 4.23
    },
-   "excess": {},
+   "excess": {
+    "1": 6.43
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1654,7 +2369,9 @@
    "ret": {
     "1": -0.25
    },
-   "excess": {},
+   "excess": {
+    "1": 1.95
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1679,7 +2396,9 @@
    "ret": {
     "1": -6.92
    },
-   "excess": {},
+   "excess": {
+    "1": -4.72
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1704,7 +2423,9 @@
    "ret": {
     "1": -3.52
    },
-   "excess": {},
+   "excess": {
+    "1": -1.29
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1729,7 +2450,9 @@
    "ret": {
     "1": 5.4
    },
-   "excess": {},
+   "excess": {
+    "1": 7.59
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1754,7 +2477,9 @@
    "ret": {
     "1": -1.15
    },
-   "excess": {},
+   "excess": {
+    "1": 1.05
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1779,7 +2504,9 @@
    "ret": {
     "1": -9.61
    },
-   "excess": {},
+   "excess": {
+    "1": -7.38
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1804,7 +2531,9 @@
    "ret": {
     "1": -10.83
    },
-   "excess": {},
+   "excess": {
+    "1": -8.61
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1829,7 +2558,9 @@
    "ret": {
     "1": -0.65
    },
-   "excess": {},
+   "excess": {
+    "1": 1.55
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1854,7 +2585,9 @@
    "ret": {
     "1": 0.96
    },
-   "excess": {},
+   "excess": {
+    "1": 3.16
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1879,7 +2612,9 @@
    "ret": {
     "1": -8.02
    },
-   "excess": {},
+   "excess": {
+    "1": -5.79
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1904,7 +2639,9 @@
    "ret": {
     "1": -0.15
    },
-   "excess": {},
+   "excess": {
+    "1": 2.08
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1929,7 +2666,9 @@
    "ret": {
     "1": -6.25
    },
-   "excess": {},
+   "excess": {
+    "1": -4.02
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1954,7 +2693,9 @@
    "ret": {
     "1": 1.89
    },
-   "excess": {},
+   "excess": {
+    "1": 4.11
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -1979,7 +2720,9 @@
    "ret": {
     "1": -2.92
    },
-   "excess": {},
+   "excess": {
+    "1": -0.72
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2004,7 +2747,9 @@
    "ret": {
     "1": 2.34
    },
-   "excess": {},
+   "excess": {
+    "1": 4.53
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2029,7 +2774,9 @@
    "ret": {
     "1": -5.26
    },
-   "excess": {},
+   "excess": {
+    "1": -3.04
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2054,7 +2801,9 @@
    "ret": {
     "1": -0.49
    },
-   "excess": {},
+   "excess": {
+    "1": 1.74
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2079,7 +2828,9 @@
    "ret": {
     "1": -1.1
    },
-   "excess": {},
+   "excess": {
+    "1": 1.13
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2104,7 +2855,9 @@
    "ret": {
     "1": -2.64
    },
-   "excess": {},
+   "excess": {
+    "1": -0.42
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2129,7 +2882,9 @@
    "ret": {
     "1": 0.53
    },
-   "excess": {},
+   "excess": {
+    "1": 2.73
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2154,7 +2909,9 @@
    "ret": {
     "1": 3.26
    },
-   "excess": {},
+   "excess": {
+    "1": 5.46
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2179,7 +2936,9 @@
    "ret": {
     "1": 0.51
    },
-   "excess": {},
+   "excess": {
+    "1": 2.74
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2204,7 +2963,9 @@
    "ret": {
     "1": -7.57
    },
-   "excess": {},
+   "excess": {
+    "1": -5.34
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2229,7 +2990,9 @@
    "ret": {
     "1": 3.68
    },
-   "excess": {},
+   "excess": {
+    "1": 5.88
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2254,7 +3017,9 @@
    "ret": {
     "1": -4.2
    },
-   "excess": {},
+   "excess": {
+    "1": -1.97
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2279,7 +3044,9 @@
    "ret": {
     "1": 2.03
    },
-   "excess": {},
+   "excess": {
+    "1": 4.23
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2304,7 +3071,9 @@
    "ret": {
     "1": -4.02
    },
-   "excess": {},
+   "excess": {
+    "1": -1.8
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2329,7 +3098,9 @@
    "ret": {
     "1": 1.91
    },
-   "excess": {},
+   "excess": {
+    "1": 2.49
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2354,7 +3125,9 @@
    "ret": {
     "1": -2.45
    },
-   "excess": {},
+   "excess": {
+    "1": -2.11
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2379,7 +3152,9 @@
    "ret": {
     "1": 3.86
    },
-   "excess": {},
+   "excess": {
+    "1": 4.2
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2404,7 +3179,9 @@
    "ret": {
     "1": -1.45
    },
-   "excess": {},
+   "excess": {
+    "1": -0.87
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2429,7 +3206,9 @@
    "ret": {
     "1": -6.25
    },
-   "excess": {},
+   "excess": {
+    "1": -5.67
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2454,7 +3233,9 @@
    "ret": {
     "1": 9.83
    },
-   "excess": {},
+   "excess": {
+    "1": 10.17
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2479,7 +3260,9 @@
    "ret": {
     "1": -0.25
    },
-   "excess": {},
+   "excess": {
+    "1": 0.09
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2504,7 +3287,9 @@
    "ret": {
     "1": 1.56
    },
-   "excess": {},
+   "excess": {
+    "1": 1.9
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2529,7 +3314,9 @@
    "ret": {
     "1": -8.09
    },
-   "excess": {},
+   "excess": {
+    "1": -7.51
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2554,7 +3341,9 @@
    "ret": {
     "1": -7.99
    },
-   "excess": {},
+   "excess": {
+    "1": -7.41
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2579,7 +3368,9 @@
    "ret": {
     "1": -1.74
    },
-   "excess": {},
+   "excess": {
+    "1": -1.16
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2604,7 +3395,9 @@
    "ret": {
     "1": 4.8
    },
-   "excess": {},
+   "excess": {
+    "1": 5.14
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2629,7 +3422,9 @@
    "ret": {
     "1": 3.61
    },
-   "excess": {},
+   "excess": {
+    "1": 3.94
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2654,7 +3449,9 @@
    "ret": {
     "1": 1.13
    },
-   "excess": {},
+   "excess": {
+    "1": 1.71
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2679,7 +3476,9 @@
    "ret": {
     "1": 4.68
    },
-   "excess": {},
+   "excess": {
+    "1": 5.01
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2704,7 +3503,9 @@
    "ret": {
     "1": 3.12
    },
-   "excess": {},
+   "excess": {
+    "1": 3.46
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2729,7 +3530,9 @@
    "ret": {
     "1": 5.77
    },
-   "excess": {},
+   "excess": {
+    "1": 6.35
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2754,7 +3557,9 @@
    "ret": {
     "1": -3.32
    },
-   "excess": {},
+   "excess": {
+    "1": -2.74
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2779,7 +3584,9 @@
    "ret": {
     "1": -4.02
    },
-   "excess": {},
+   "excess": {
+    "1": -3.44
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2804,7 +3611,9 @@
    "ret": {
     "1": -10.83
    },
-   "excess": {},
+   "excess": {
+    "1": -10.25
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2829,7 +3638,9 @@
    "ret": {
     "1": 0.86
    },
-   "excess": {},
+   "excess": {
+    "1": 1.44
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2854,7 +3665,9 @@
    "ret": {
     "1": -2.71
    },
-   "excess": {},
+   "excess": {
+    "1": -2.13
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2879,7 +3692,9 @@
    "ret": {
     "1": 5.89
    },
-   "excess": {},
+   "excess": {
+    "1": 6.23
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2904,7 +3719,9 @@
    "ret": {
     "1": -2.46
    },
-   "excess": {},
+   "excess": {
+    "1": -2.13
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2929,7 +3746,9 @@
    "ret": {
     "1": 6.55
    },
-   "excess": {},
+   "excess": {
+    "1": 6.88
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2954,7 +3773,9 @@
    "ret": {
     "1": -6.47
    },
-   "excess": {},
+   "excess": {
+    "1": -5.89
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -2979,7 +3800,9 @@
    "ret": {
     "1": -4.32
    },
-   "excess": {},
+   "excess": {
+    "1": -3.74
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -3004,7 +3827,9 @@
    "ret": {
     "1": -1.49
    },
-   "excess": {},
+   "excess": {
+    "1": -0.91
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -3029,7 +3854,9 @@
    "ret": {
     "1": -0.57
    },
-   "excess": {},
+   "excess": {
+    "1": -0.24
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -3054,7 +3881,9 @@
    "ret": {
     "1": 6.0
    },
-   "excess": {},
+   "excess": {
+    "1": 6.33
+   },
    "outcome": "pending",
    "mae": null
   },
@@ -4701,7 +5530,8 @@
     "3": -5.19
    },
    "excess": {
-    "1": 1.83
+    "1": 1.83,
+    "3": -1.41
    },
    "outcome": "pending",
    "mae": null
@@ -4729,7 +5559,8 @@
     "3": -4.58
    },
    "excess": {
-    "1": -2.57
+    "1": -2.57,
+    "3": -0.8
    },
    "outcome": "pending",
    "mae": null
@@ -4757,7 +5588,8 @@
     "3": -3.22
    },
    "excess": {
-    "1": -3.98
+    "1": -3.98,
+    "3": -0.77
    },
    "outcome": "pending",
    "mae": null
@@ -4785,7 +5617,8 @@
     "3": 1.18
    },
    "excess": {
-    "1": 1.66
+    "1": 1.66,
+    "3": 4.97
    },
    "outcome": "pending",
    "mae": null
@@ -4813,7 +5646,8 @@
     "3": 1.45
    },
    "excess": {
-    "1": -0.03
+    "1": -0.03,
+    "3": 5.23
    },
    "outcome": "pending",
    "mae": null
@@ -4841,7 +5675,8 @@
     "3": -8.55
    },
    "excess": {
-    "1": -4.64
+    "1": -4.64,
+    "3": -4.76
    },
    "outcome": "pending",
    "mae": null
@@ -4869,7 +5704,8 @@
     "3": -5.13
    },
    "excess": {
-    "1": -3.58
+    "1": -3.58,
+    "3": -2.67
    },
    "outcome": "pending",
    "mae": null
@@ -4897,7 +5733,8 @@
     "3": -12.55
    },
    "excess": {
-    "1": -2.87
+    "1": -2.87,
+    "3": -8.77
    },
    "outcome": "pending",
    "mae": null
@@ -4925,7 +5762,8 @@
     "3": -11.4
    },
    "excess": {
-    "1": -0.61
+    "1": -0.61,
+    "3": -7.62
    },
    "outcome": "pending",
    "mae": null
@@ -4953,7 +5791,8 @@
     "3": -12.75
    },
    "excess": {
-    "1": -5.08
+    "1": -5.08,
+    "3": -8.97
    },
    "outcome": "pending",
    "mae": null
@@ -4981,7 +5820,8 @@
     "3": -5.51
    },
    "excess": {
-    "1": -3.96
+    "1": -3.96,
+    "3": -3.06
    },
    "outcome": "pending",
    "mae": null
@@ -5009,7 +5849,8 @@
     "3": -6.04
    },
    "excess": {
-    "1": 1.05
+    "1": 1.05,
+    "3": -2.26
    },
    "outcome": "pending",
    "mae": null
@@ -5037,7 +5878,8 @@
     "3": -8.15
    },
    "excess": {
-    "1": 1.5
+    "1": 1.5,
+    "3": -4.37
    },
    "outcome": "pending",
    "mae": null
@@ -5065,7 +5907,8 @@
     "3": 5.54
    },
    "excess": {
-    "1": 3.14
+    "1": 3.14,
+    "3": 8.0
    },
    "outcome": "pending",
    "mae": null
@@ -5093,7 +5936,8 @@
     "3": -0.43
    },
    "excess": {
-    "1": 0.36
+    "1": 0.36,
+    "3": 3.35
    },
    "outcome": "pending",
    "mae": null
@@ -5121,7 +5965,8 @@
     "3": -3.62
    },
    "excess": {
-    "1": 3.51
+    "1": 3.51,
+    "3": 0.16
    },
    "outcome": "pending",
    "mae": null
@@ -5149,7 +5994,8 @@
     "3": 1.54
    },
    "excess": {
-    "1": 3.49
+    "1": 3.49,
+    "3": 5.32
    },
    "outcome": "pending",
    "mae": null
@@ -5177,7 +6023,8 @@
     "3": 0.32
    },
    "excess": {
-    "1": 2.62
+    "1": 2.62,
+    "3": 4.11
    },
    "outcome": "pending",
    "mae": null
@@ -5205,7 +6052,8 @@
     "3": -4.91
    },
    "excess": {
-    "1": -2.92
+    "1": -2.92,
+    "3": -1.13
    },
    "outcome": "pending",
    "mae": null
@@ -5233,7 +6081,8 @@
     "3": 1.81
    },
    "excess": {
-    "1": -2.26
+    "1": -2.26,
+    "3": 4.27
    },
    "outcome": "pending",
    "mae": null
@@ -5261,7 +6110,8 @@
     "3": -7.36
    },
    "excess": {
-    "1": -0.19
+    "1": -0.19,
+    "3": -3.58
    },
    "outcome": "pending",
    "mae": null
@@ -5289,7 +6139,8 @@
     "3": -11.48
    },
    "excess": {
-    "1": 1.46
+    "1": 1.46,
+    "3": -7.69
    },
    "outcome": "pending",
    "mae": null
@@ -5317,7 +6168,8 @@
     "3": 11.96
    },
    "excess": {
-    "1": 16.19
+    "1": 16.19,
+    "3": 14.42
    },
    "outcome": "pending",
    "mae": null
@@ -5345,7 +6197,8 @@
     "3": -3.29
    },
    "excess": {
-    "1": 2.05
+    "1": 2.05,
+    "3": 0.49
    },
    "outcome": "pending",
    "mae": null
@@ -5373,7 +6226,8 @@
     "3": -5.22
    },
    "excess": {
-    "1": 0.03
+    "1": 0.03,
+    "3": -1.44
    },
    "outcome": "pending",
    "mae": null
@@ -5401,7 +6255,8 @@
     "3": -1.59
    },
    "excess": {
-    "1": -3.44
+    "1": -3.44,
+    "3": 0.86
    },
    "outcome": "pending",
    "mae": null
@@ -5429,7 +6284,8 @@
     "3": -5.98
    },
    "excess": {
-    "1": -3.12
+    "1": -3.12,
+    "3": -2.2
    },
    "outcome": "pending",
    "mae": null
@@ -5457,7 +6313,8 @@
     "3": -8.33
    },
    "excess": {
-    "1": -0.77
+    "1": -0.77,
+    "3": -4.55
    },
    "outcome": "pending",
    "mae": null
@@ -5485,7 +6342,8 @@
     "3": -3.3
    },
    "excess": {
-    "1": -2.93
+    "1": -2.93,
+    "3": -0.84
    },
    "outcome": "pending",
    "mae": null
@@ -5513,7 +6371,8 @@
     "3": -0.72
    },
    "excess": {
-    "1": -0.93
+    "1": -0.93,
+    "3": 3.06
    },
    "outcome": "pending",
    "mae": null
@@ -6413,7 +7272,8 @@
    },
    "excess": {
     "1": -3.47,
-    "3": -4.88
+    "3": -4.88,
+    "5": -1.71
    },
    "outcome": "stop",
    "mae": -6.94
@@ -6443,7 +7303,8 @@
    },
    "excess": {
     "1": -3.17,
-    "3": -0.83
+    "3": -0.83,
+    "5": 4.43
    },
    "outcome": "target",
    "mae": -3.82
@@ -6473,7 +7334,8 @@
    },
    "excess": {
     "1": 3.15,
-    "3": -2.62
+    "3": -2.62,
+    "5": 2.51
    },
    "outcome": "target",
    "mae": -1.12
@@ -6503,7 +7365,8 @@
    },
    "excess": {
     "1": 0.35,
-    "3": -0.03
+    "3": -0.03,
+    "5": -7.78
    },
    "outcome": "target",
    "mae": -12.92
@@ -6533,7 +7396,8 @@
    },
    "excess": {
     "1": -1.35,
-    "3": -3.58
+    "3": -3.58,
+    "5": -10.18
    },
    "outcome": "stop",
    "mae": -15.92
@@ -6563,7 +7427,8 @@
    },
    "excess": {
     "1": -0.91,
-    "3": 0.66
+    "3": 0.66,
+    "5": -5.81
    },
    "outcome": "target",
    "mae": -10.18
@@ -6593,7 +7458,8 @@
    },
    "excess": {
     "1": -1.16,
-    "3": -7.92
+    "3": -7.92,
+    "5": -4.31
    },
    "outcome": "stop",
    "mae": -5.64
@@ -6623,7 +7489,8 @@
    },
    "excess": {
     "1": 0.27,
-    "3": -2.42
+    "3": -2.42,
+    "5": 4.2
    },
    "outcome": "target",
    "mae": -2.26
@@ -6653,7 +7520,8 @@
    },
    "excess": {
     "1": -0.75,
-    "3": -4.37
+    "3": -4.37,
+    "5": 4.91
    },
    "outcome": "target",
    "mae": -2.09
@@ -6683,7 +7551,8 @@
    },
    "excess": {
     "1": -0.74,
-    "3": -1.57
+    "3": -1.57,
+    "5": 2.43
    },
    "outcome": "none",
    "mae": -6.35
@@ -6713,7 +7582,8 @@
    },
    "excess": {
     "1": -1.73,
-    "3": -4.2
+    "3": -4.2,
+    "5": -1.76
    },
    "outcome": "target",
    "mae": -3.79
@@ -6743,7 +7613,8 @@
    },
    "excess": {
     "1": -1.49,
-    "3": -8.96
+    "3": -8.96,
+    "5": -3.76
    },
    "outcome": "stop",
    "mae": -6.24
@@ -6773,7 +7644,8 @@
    },
    "excess": {
     "1": -9.78,
-    "3": -14.76
+    "3": -14.76,
+    "5": -23.38
    },
    "outcome": "target",
    "mae": -28.08
@@ -6803,7 +7675,8 @@
    },
    "excess": {
     "1": 1.91,
-    "3": -9.86
+    "3": -9.86,
+    "5": -3.28
    },
    "outcome": "target",
    "mae": -8.01
@@ -6833,7 +7706,8 @@
    },
    "excess": {
     "1": -0.18,
-    "3": -9.35
+    "3": -9.35,
+    "5": -4.64
    },
    "outcome": "stop",
    "mae": -7.2
@@ -6863,7 +7737,8 @@
    },
    "excess": {
     "1": -0.38,
-    "3": -0.34
+    "3": -0.34,
+    "5": -2.89
    },
    "outcome": "stop",
    "mae": -7.58
@@ -6893,7 +7768,8 @@
    },
    "excess": {
     "1": -2.68,
-    "3": -1.13
+    "3": -1.13,
+    "5": -2.55
    },
    "outcome": "target",
    "mae": -4.07
@@ -6923,7 +7799,8 @@
    },
    "excess": {
     "1": 8.81,
-    "3": 9.73
+    "3": 9.73,
+    "5": 11.68
    },
    "outcome": "target",
    "mae": -1.07
@@ -6953,7 +7830,8 @@
    },
    "excess": {
     "1": 0.71,
-    "3": -5.31
+    "3": -5.31,
+    "5": -0.41
    },
    "outcome": "target",
    "mae": -2.05
@@ -6983,7 +7861,8 @@
    },
    "excess": {
     "1": 2.16,
-    "3": -3.63
+    "3": -3.63,
+    "5": -1.61
    },
    "outcome": "target",
    "mae": -4.91
@@ -7013,7 +7892,8 @@
    },
    "excess": {
     "1": -0.42,
-    "3": -3.67
+    "3": -3.67,
+    "5": 4.27
    },
    "outcome": "target",
    "mae": -1.29
@@ -7043,7 +7923,8 @@
    },
    "excess": {
     "1": -1.5,
-    "3": -5.98
+    "3": -5.98,
+    "5": -2.58
    },
    "outcome": "stop",
    "mae": -6.94
@@ -7073,7 +7954,8 @@
    },
    "excess": {
     "1": -1.11,
-    "3": 8.46
+    "3": 8.46,
+    "5": 13.36
    },
    "outcome": "target",
    "mae": -2.82
@@ -7103,7 +7985,8 @@
    },
    "excess": {
     "1": -0.64,
-    "3": -2.76
+    "3": -2.76,
+    "5": -6.58
    },
    "outcome": "target",
    "mae": -8.17
@@ -7133,7 +8016,8 @@
    },
    "excess": {
     "1": 1.45,
-    "3": -0.65
+    "3": -0.65,
+    "5": 3.68
    },
    "outcome": "target",
    "mae": -1.71
@@ -7163,7 +8047,8 @@
    },
    "excess": {
     "1": -0.78,
-    "3": -1.42
+    "3": -1.42,
+    "5": -14.81
    },
    "outcome": "stop",
    "mae": -18.48
@@ -7193,7 +8078,8 @@
    },
    "excess": {
     "1": 0.74,
-    "3": -0.5
+    "3": -0.5,
+    "5": -1.61
    },
    "outcome": "target",
    "mae": -4.04
@@ -7223,7 +8109,8 @@
    },
    "excess": {
     "1": -0.42,
-    "3": -4.75
+    "3": -4.75,
+    "5": -1.31
    },
    "outcome": "none",
    "mae": -4.48
@@ -7253,7 +8140,8 @@
    },
    "excess": {
     "1": -0.82,
-    "3": -5.25
+    "3": -5.25,
+    "5": -3.81
    },
    "outcome": "target",
    "mae": -6.31
@@ -7283,7 +8171,8 @@
    },
    "excess": {
     "1": -4.49,
-    "3": -4.18
+    "3": -4.18,
+    "5": 26.03
    },
    "outcome": "target",
    "mae": -7.55
@@ -13825,7 +14714,8 @@
    "excess": {
     "1": -1.92,
     "3": 10.85,
-    "5": -6.4
+    "5": -6.4,
+    "10": -4.37
    },
    "outcome": "target",
    "mae": -2.96
@@ -13857,7 +14747,8 @@
    "excess": {
     "1": -9.13,
     "3": -19.13,
-    "5": -14.89
+    "5": -14.89,
+    "10": -23.75
    },
    "outcome": "target",
    "mae": -19.7
@@ -13889,7 +14780,8 @@
    "excess": {
     "1": 0.4,
     "3": 2.56,
-    "5": -7.58
+    "5": -7.58,
+    "10": -1.49
    },
    "outcome": "target",
    "mae": -2.42
@@ -13921,7 +14813,8 @@
    "excess": {
     "1": 1.42,
     "3": 12.16,
-    "5": -4.63
+    "5": -4.63,
+    "10": -1.18
    },
    "outcome": "target",
    "mae": -0.07
@@ -13953,7 +14846,8 @@
    "excess": {
     "1": 1.82,
     "3": 11.2,
-    "5": 0.2
+    "5": 0.2,
+    "10": 3.3
    },
    "outcome": "target",
    "mae": -0.37
@@ -13985,7 +14879,8 @@
    "excess": {
     "1": -4.29,
     "3": 1.89,
-    "5": -7.95
+    "5": -7.95,
+    "10": -12.03
    },
    "outcome": "target",
    "mae": -3.85
@@ -14017,7 +14912,8 @@
    "excess": {
     "1": -2.14,
     "3": 4.4,
-    "5": -5.75
+    "5": -5.75,
+    "10": 1.31
    },
    "outcome": "stop",
    "mae": -1.98
@@ -14049,7 +14945,8 @@
    "excess": {
     "1": 3.32,
     "3": 7.42,
-    "5": 2.07
+    "5": 2.07,
+    "10": -1.57
    },
    "outcome": "target",
    "mae": -0.11
@@ -14081,7 +14978,8 @@
    "excess": {
     "1": 6.6,
     "3": 3.16,
-    "5": 5.8
+    "5": 5.8,
+    "10": -4.38
    },
    "outcome": "target",
    "mae": -1.55
@@ -14113,7 +15011,8 @@
    "excess": {
     "1": 10.84,
     "3": 7.21,
-    "5": 4.07
+    "5": 4.07,
+    "10": -5.85
    },
    "outcome": "target",
    "mae": -1.54
@@ -14145,7 +15044,8 @@
    "excess": {
     "1": -2.49,
     "3": -8.97,
-    "5": -16.03
+    "5": -16.03,
+    "10": -6.27
    },
    "outcome": "target",
    "mae": -11.59
@@ -14177,7 +15077,8 @@
    "excess": {
     "1": -0.85,
     "3": 2.4,
-    "5": -5.02
+    "5": -5.02,
+    "10": -3.53
    },
    "outcome": "target",
    "mae": -0.91
@@ -14209,7 +15110,8 @@
    "excess": {
     "1": -11.24,
     "3": -22.61,
-    "5": -25.46
+    "5": -25.46,
+    "10": -37.72
    },
    "outcome": "target",
    "mae": -29.13
@@ -14241,7 +15143,8 @@
    "excess": {
     "1": 0.36,
     "3": 6.85,
-    "5": -4.04
+    "5": -4.04,
+    "10": -2.49
    },
    "outcome": "target",
    "mae": -2.01
@@ -14273,7 +15176,8 @@
    "excess": {
     "1": -3.62,
     "3": -3.11,
-    "5": -9.71
+    "5": -9.71,
+    "10": -10.42
    },
    "outcome": "target",
    "mae": -3.58
@@ -14305,7 +15209,8 @@
    "excess": {
     "1": -6.0,
     "3": -10.56,
-    "5": -11.82
+    "5": -11.82,
+    "10": -8.34
    },
    "outcome": "target",
    "mae": -11.81
@@ -14337,7 +15242,8 @@
    "excess": {
     "1": 2.91,
     "3": 8.17,
-    "5": -2.13
+    "5": -2.13,
+    "10": -3.0
    },
    "outcome": "target",
    "mae": 0.0
@@ -14369,7 +15275,8 @@
    "excess": {
     "1": 0.92,
     "3": -11.79,
-    "5": -16.02
+    "5": -16.02,
+    "10": -20.44
    },
    "outcome": "target",
    "mae": -13.76
@@ -14401,7 +15308,8 @@
    "excess": {
     "1": -4.23,
     "3": -1.35,
-    "5": -7.51
+    "5": -7.51,
+    "10": -23.09
    },
    "outcome": "target",
    "mae": -9.14
@@ -14433,7 +15341,8 @@
    "excess": {
     "1": -0.5,
     "3": 9.58,
-    "5": 14.73
+    "5": 14.73,
+    "10": 9.77
    },
    "outcome": "target",
    "mae": -3.2
@@ -14465,7 +15374,8 @@
    "excess": {
     "1": 0.68,
     "3": 7.08,
-    "5": 21.99
+    "5": 21.99,
+    "10": 4.81
    },
    "outcome": "target",
    "mae": -3.62
@@ -14497,7 +15407,8 @@
    "excess": {
     "1": 0.48,
     "3": 6.31,
-    "5": -9.1
+    "5": -9.1,
+    "10": -4.4
    },
    "outcome": "target",
    "mae": -2.07
@@ -14529,7 +15440,8 @@
    "excess": {
     "1": -4.78,
     "3": -1.02,
-    "5": -10.8
+    "5": -10.8,
+    "10": -14.41
    },
    "outcome": "target",
    "mae": -6.62
@@ -14561,7 +15473,8 @@
    "excess": {
     "1": 3.76,
     "3": 9.84,
-    "5": 5.41
+    "5": 5.41,
+    "10": 0.83
    },
    "outcome": "target",
    "mae": -0.91
@@ -14593,7 +15506,8 @@
    "excess": {
     "1": -1.52,
     "3": 2.76,
-    "5": -9.35
+    "5": -9.35,
+    "10": -10.28
    },
    "outcome": "target",
    "mae": -2.58
@@ -14625,7 +15539,8 @@
    "excess": {
     "1": -6.25,
     "3": -3.78,
-    "5": -6.93
+    "5": -6.93,
+    "10": 4.73
    },
    "outcome": "stop",
    "mae": -8.29
@@ -14657,7 +15572,8 @@
    "excess": {
     "1": -1.33,
     "3": 10.53,
-    "5": 0.58
+    "5": 0.58,
+    "10": 4.89
    },
    "outcome": "target",
    "mae": -1.72
@@ -14689,7 +15605,8 @@
    "excess": {
     "1": 3.36,
     "3": 25.8,
-    "5": 9.7
+    "5": 9.7,
+    "10": 13.11
    },
    "outcome": "target",
    "mae": -0.36
@@ -14721,7 +15638,8 @@
    "excess": {
     "1": 3.1,
     "3": 17.7,
-    "5": 6.2
+    "5": 6.2,
+    "10": 11.64
    },
    "outcome": "target",
    "mae": 0.0
@@ -14753,7 +15671,8 @@
    "excess": {
     "1": 11.17,
     "3": 11.53,
-    "5": 24.59
+    "5": 24.59,
+    "10": 15.64
    },
    "outcome": "target",
    "mae": -1.08
