@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-15 19:00",
-  "analysis_date": "2026-12-14",
+  "generated_at": "2026-12-15 20:58",
+  "analysis_date": "2026-12-15",
   "method": "키워드 규칙 v2 (이슈별 대표 점수 + 반복 근거 1건당 25% 가산·최대 1.5배, 공시 1.5배, 점수 = 합 x 25, 범위 -100~100)",
   "rules_version": 2,
   "sources": [
@@ -11,6 +11,73 @@
   "dart_enabled": true
  },
  "stocks": {
+  "002790": {
+   "score": 0,
+   "issues": [],
+   "evidence": {
+    "items": 0,
+    "issues": 0
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "기타경영사항(자율공시)              (배당기준일 안내)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800158",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "공시",
+     "t": "주주명부폐쇄기간또는기준일설정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800142",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "아모레퍼시픽 에스트라, 학술대회서 피부장벽 연구 성과 공유",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mV0hrWnM2TUE4VUhQaW40UkJmNXlvOFpUSWhXYTRtNk5ucDdpa2NvOXNQaHJVckxuRWVzM2I4RkdVdkE5YlpNVTVVLXZWcEhLT3RGRWNiYmFjUmtM?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "아모레퍼시픽홀딩스, 2027년 2월 이사회 결의로 결산배당기준일 확정",
+     "d": "디지털투데이",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SOVBoNDUyQm9CNHc1N2xzZkNkLXNwRmxEWlZFbkI0bDBpbzIzVWJ2aF8wajlOaXdfQTZpMTdEQUM1X0RfNG1qSTJqMVkwekpFMzVlaWVlMmNGVDBXZ0xuSXNGaHYyenZHTzJCa21FamxfYVFvaTIzMW9tMA?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "아모레퍼시픽홀딩스, 2026년 결산배당기준일 2027년 2월 이사회서 결정",
+     "d": "데이터투자",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lQUVIOHh3RklOQ2NkTmNKWE12N01wOFltbEZFWXBjY085RGMwd0lmeGo2R2phRjYyZFRoc2E4QmFpRmxlUEFQV0ZJM3JlWHVaM1VIS1VmQm5VdE54RkY4ZGcyZTdJZm4yczB5SXNSTFJXZXc?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "아모레퍼시픽홀딩스, 결산배당기준일 2027년 2월 이사회서 결정… 기준일 보유 주주에 배당",
+     "d": "파이낸스투데이",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HN0xSMm5oSXJkOHA1RGFLTklYQ05TeXY3c3JvTnpZS2x6Qkp1c0NTVmxkQjdwZU1tRUxVRHpOZlRkQlhOM0R2SjFHcF9lT3NYVlFKQUp3cXVFaUowQkZhTi1rcjNRb2FMaDd4Mg?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    }
+   ]
+  },
+  "02826K": {
+   "score": 0,
+   "issues": [],
+   "evidence": {
+    "items": 0,
+    "issues": 0
+   },
+   "news": []
+  },
   "011200": {
    "score": 0,
    "issues": [],
@@ -29,6 +96,22 @@
     },
     {
      "k": "뉴스",
+     "t": "HMM 프리미어 얼라이언스, 2027년 항로 전면 개편…수에즈운하 복귀 추진",
+     "d": "해사신문",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Mei1FdC1RV0ZmNDVoenJscFdNc0xQRE01dW5WRVRWaU5Nak01aWxEZVg1VU1WZkZfRGp2aHZSM0tyR0NUMjFCZVFkZlJVZnp3aHhDY01ra1lYRXZUakFzcjE1Zy1tVnVOSnRr?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "부산광역시, HMM 노동조합, 사회복지시설 지원 기부금 1천만 원 전달",
+     "d": "누리일보",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vRXhjclI1QUo2LU54cHE1LUdHM0R0c2g3endfczFsQVFNS0l6enRLQjNTTHJKQkxLb1REWGctU3Rma3c1RDRERlRLc0tBejNoYlRQbkxhSGRYc2tE?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
      "t": "HMM·양밍해운, 2027년 동서항로 개편…수에즈 운하 복귀 시동",
      "d": "한국신용신문",
      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EU28yMVdjUXNDdzNiNVhiMndIaUpETkhqakRXRjVjQ19hSzZoV05jUDRreFVieFRqU0JFMkY1QVVXX0J6UWtOY1pScS1xeTFtMllRc0FWM251Zk9VSG9JbVZKSGRkQkhBOUIw?oc=5",
@@ -37,31 +120,15 @@
     },
     {
      "k": "뉴스",
-     "t": "HMM 노조, 부산 사회복지시설에 1000만원 기부",
-     "d": "헤럴드경제",
-     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ldGZYM254dWVxSjJ5eUtheEZGRnJNUmotTTVXdWJ1TXRSb08zZzlCYXBZNFNiaXVldDFMNnhKQVg4VFNPTzYyZ0NGNlpkUDd0V2xZOUl3?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "HMM 노동조합, 부산 사회복지시설에 1천만원 기부",
-     "d": "전국매일신문",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00bkFYUmU0a0d3RFY0TWtFZUNtVkYtOGZOQTBsNzFmYVlsQS1BXzRBajczRkpXMGhBVTRoUmRKNUI5Y3dpN3NQbnM4Wm9vMlN5YkR2WG5xUjY4UUEtNjlrck1iazYyd0dEUUNXci1R?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "HMM 해원연합노조, 부산 취약계층에 이웃사랑성금 1000만원 기탁",
-     "d": "뉴스1",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lblF5NU50UFU5ZlYwZXh5RlN1NHFfckpfai1Zd0NjVlBERnlULUhmcU9OMFlxSkJHQVo2cWhlUmZQX05vNWE4S1luVDVneElhT1A3Tlo2OWtTUlVnaW1v?oc=5",
+     "t": "부산시·HMM 노동조합, 사회복지시설에 기부금 1천만 원 전달",
+     "d": "세계환경신문",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VZkxQb2hPbXVkY2xkb29zOWszYkk3RVhBR0c1ZFFTLWZkUkdLNW5LY1NCWTlWMDV4WXJOM2hOb1cwZEFtYlB4THMwLW9FcTYydm84YklYOHo0aFg3SlNj?oc=5",
      "l": "neu",
      "dt": "12-15"
     }
    ]
   },
-  "028670": {
+  "086280": {
    "score": 0,
    "issues": [],
    "evidence": {
@@ -71,70 +138,125 @@
    "news": [
     {
      "k": "공시",
-     "t": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800306",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "공시",
      "t": "주주명부폐쇄기간또는기준일설정",
      "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800210",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800456",
      "l": "neu",
-     "dt": "12-15"
+     "dt": "12-11"
     },
     {
-     "k": "공시",
-     "t": "동일인등출자계열회사와의상품ㆍ용역거래",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000036",
+     "k": "뉴스",
+     "t": "주안부평 스마트그린산단사업단, 성과공유회 개최",
+     "d": "콜드체인뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iNEI0NS1pM3cxN2xHMlU3eDFrbjNjMEM2dWZWTnZRSXUxM0szZlJ1WjJnUHVnSTc3SnhfMlJBTGNnemZia296cVB2NVBEcEwycFFFaFdoUUNuQVNNSmdfVXBsVTdMQQ?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "기아·농심·팬오션, 배당기준일 변경…달라지는 연말 배당 공식",
-     "d": "이슈밸리",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwUTY2UnNBTGU3ZjZHb1JSdU9HSlh3VFhPV1B2emQ1NWlWRk9EM3R5ekJGRi0tQjNUS1I2bWluWDZZWEFCVk1Sb3pHMGw0OXQtU3AzZGQ1VWpUY2hQS0c1VkV3cTJIZGVGdS0zOUJR?oc=5",
+     "t": "현대글로비스 주가 1,500원 상승 후 장마감",
+     "d": "아시아뉴스통신",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4VjdFNG16X2hEX2xKSzlRVE44V2plYlJFeVI0NEFRZkpUTVBMblBHdGNiMUZ6aEZMdVM1Z21VQncwZV9wcGotS255NWxxUzFKQ1djRHpOeE1VUkJ2?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "팬오션, 결산배당 기준일 이사회 결의로 정하는 날로 변경 안내",
-     "d": "디지털투데이",
-     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzenpHYUhVTHBuaWFBS1Qzaks2ZE5TRlJYTTlpZzh0NU11cXJwRzVsUjdnWVFHbUU0dTZHMnJuMWdPb3IwaXVrbW1jQTF1ZjAxM1RXWnB1eFhHTENnaE80cUFmd1FaRGpzTTF3R3Itd0E0U1B3X09MVTI1UQ?oc=5",
+     "t": "[2026 해운 결산] 韓 해운사, 올해 매매된 초대형 유조선 45척 중 35척 쓸어담았다",
+     "d": "뉴스로드",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjVON3VlRWxoRWxoYmhsNkJiNmJMeE94T0wwRlAwRnYzcFVvRElBNlJoVThnQm5udHRuRFJCeWZMVThxNi1FTmpXMnFnalRDbmF4T2VmcnNqanN1NTNuTzdNV1F6OTcxUVd5UdIBb0FVX3lxTE5ucWxQYXNhWUlKaVlZQ25NelVvdThhNGMweXVYZ1ZUVXJSVll5bFNHcmtaMmlTRzhNaTBxQzZqZXZZbkxUQWllNmdZTEN3eGhVM2k2dWtjRk0zQU9MNk5FblRDOW1Ta2thbHU4MFUtWQ?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "팬오션, 2026년 사업연도 결산배당기준일 변경 안내",
-     "d": "데이터투자",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QaEEzcmpzZ1I5aEM3UmtwUGlJVzJDaHZpeTl0d3JrbzV6aVV3M0gtNjF6RXdxdlR2Ni1VWE5TMlpRRDg3UXppZWNMaURxbEx5SmxSTkh1c3J1RXl0aVZRY1dfY2Nyalk1TWY5QW50TFhVZFk?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "팬오션, 배당기준일 이사회 결정으로 변경…2026년 기준일 추후 공시",
-     "d": "파이낸스투데이",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkdTY3bGZoNnlObUVab29FdlpUNHdlN3lUQVBYSkVSTmtlNG9kd1dDbklMWWxPS1pRVXV1SWVtWWVRamxTT1FfNVVZbGtJemluWXpuRGZraDNaYnpQRXZoNjJzVkxQTHQ5Ymg4aw?oc=5",
+     "t": "현대글로비스 주가 하락 중",
+     "d": "아시아뉴스통신",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WNHNhakRYdUVqYVFzVmNvS01DdmMxWVhjQWp0VE9SM0NfLTNrTFRuakhXU042X1c3bEhLYm83T01XLVFkZ19xNGsyakRtU1BLa0RPU29Za2dRLTZRZzRRTTd1NFpnMFhidzFrWDEyRU1vNXY2?oc=5",
      "l": "neu",
      "dt": "12-15"
     }
    ]
   },
-  "02826K": {
+  "207940": {
+   "score": 19,
+   "issues": [
+    "급락",
+    "증설",
+    "실적 개선"
+   ],
+   "evidence": {
+    "items": 4,
+    "issues": 3
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "최대주주등소유주식변동신고서",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800519",
+     "l": "neu",
+     "dt": "12-07"
+    },
+    {
+     "k": "뉴스",
+     "t": "인천 송도 바이오클러스터 생산시설 증설 주춤… 삼성바이오·셀트리온 “추진 계획 변함없어”",
+     "d": "중부일보",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMDNkSnotV2x1Y0VVSTYxUlpEWkJZMkhaY1l3RTVMSUtrVHhsb1RYbm1DWGtaZUgtRk94WGtQQ1JENzJoeGwwNjZNbDlSYmVCWWV4U3FoaWp1ZDgwNmxROVRwX1BOM3Y3NktNTDZmcw?oc=5",
+     "l": "pos",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "코스피 3%대 급락, 5,000선 붕괴…외국인 1조원 매도 공세",
+     "d": "산경투데이",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83Z1YxUWo2ZEw2Y2Z0Ti16TE1JVmZDX051ZzhnWFFicUNCdFliQTFsMm0zeVZ2elVuZVNaNEZraVJXckZ3SHFrYXAyOGNoUGtpM3JSZVlQWmJ2NXYwY2ZnZGFiZDBjNVNLTGZpM1ByN0jSAXRBVV95cUxQN19rQ200Y1ZhWlBROEdCRWpoU2liRWFJNC1IelU3OEJxV3UwVXB6MnFJbzM1Y05qd2RQajJPZDI5VklFX2dCMEJ1LWJHeXhUck9kNEZFNEhJNU11RmRkQ25velRTVXhZRkdTQUdTblJ4RGRmZg?oc=5",
+     "l": "neg",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "삼성바이오로직스 인수 앞둔 폴리펩타이드 실적 개선 청신호, 존 림 비만·당뇨병 치료제 시장 진출 탄력",
+     "d": "비즈니스포스트",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xdmw5RUJRYVMyM1dkTlhwbFpOOXliN3RyeThtTTM1elBVbjM5bENyV19sVmFJUmlVM3dOTDMwTU9CMnF4REdZd09oX0lMVjQySHdwVWtheF9tU0tRVkNWSHRUNXktbUVXalgwRWs1NGRkSTQ?oc=5",
+     "l": "pos",
+     "dt": "12-14"
+    },
+    {
+     "k": "뉴스",
+     "t": "반도체 급락장서 빛난 삼성바이오로직스…기업가치 재평가 기대",
+     "d": "뉴스1",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TeVk3OTNmWEZkeU44N3hLOVpDeDhPV0FrX1dvenNkRG5qUnV6TXlGemVTWWxyZzZfZXV0WVZVQndRNmI3bm03SHZ5TTRBSW9WVncyNUlwOUwzYmVEM2hFeg?oc=5",
+     "l": "neg",
+     "dt": "12-14"
+    }
+   ]
+  },
+  "251970": {
    "score": 0,
    "issues": [],
    "evidence": {
     "items": 0,
     "issues": 0
    },
-   "news": []
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "[동정] 파켓, 3천만 불 수출의 탑 수상",
+     "d": "주간신문씨엠엔",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BZDlNWTNvckp0S05BUW1zNm9PbjNjOGdDZEl0RGtuNllfeldqeDRMSXN6OVNqOEhMWTB2Y3JFeF9LLXZTdHZISGNMelVpUWxsS3FyMnlvUTRodUx4YXpHUm9LdUdGT1R3SHVr?oc=5",
+     "l": "neu",
+     "dt": "12-14"
+    },
+    {
+     "k": "뉴스",
+     "t": "에스엠씨지, 공정 자동화로 수익성 개선…적정주가 4900원-리서치알음",
+     "d": "녹색경제신문",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNWhMdEg0NG9iMkRkbU1XQ01fUlZjQXpmdlNHemY2eDFQZ0FNcmwzTHJ1eWI0WUNNdndMMjF0VkpFOEZLalYzQUhGejh3aHdVTk56VUpsMjJnbENmQlM1eXYyMHdsZXI5?oc=5",
+     "l": "neu",
+     "dt": "12-14"
+    }
+   ]
   },
   "251270": {
    "score": 0,
@@ -151,6 +273,14 @@
      "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800681",
      "l": "neu",
      "dt": "12-07"
+    },
+    {
+     "k": "뉴스",
+     "t": "넷마블문화재단, 남양주에 게임문화체험관 개관",
+     "d": "국민일보",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03ZG1vUWxkWmMwNGVnNHJiUWlaYjlCT2JnU05naGxzMUJ6TUNWOGRnaE9UMDRYajNydzJkeUFkSGwyaTBnZ0hWX0FVOHVTa0h5NjBZMXRfcHY?oc=5",
+     "l": "neu",
+     "dt": "12-15"
     },
     {
      "k": "뉴스",
@@ -175,18 +305,70 @@
      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHaXZnSUhDY3V5ZDVEaEIwWmtHMFRuakgyUWoxTWV0YVEyMDQxZXdFZ3drWFpSemlITUZxUzUwRnprMWJsQ0NtSlcxcmJIRVBGS3QwNUpMQVZxalRUTmM2QWsyZmNYaEFxQkpB0gFvQVVfeXFMTXFSaWdQdkFmXzFsN3ZIck1IaGtVLWpQenM0WC11SDBsWDdjanVNZ29wLUlTdlJyQVlLSmNURjZiUEk0SGZUZ1FKQmVTaXFiVVpDYUlpcTVmNEdwMW9faGdncG9JUHBETHdvN2lYRF80?oc=5",
      "l": "neu",
      "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "넷마블문화재단, 남양주시장애인복지관에 제41호 게임문화체험관 개관",
-     "d": "서울타임즈뉴스",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uN09VNVVoYWtrQms3bmpOT2FhY1M2bE5DYUhkODVXd2tDa3FtMXNHbGY1TEtqTnJkcFd3dzRGN0xNbXVrV3NzMUZFZ1dIc1g5TUQ0dF9nU2kzYWFkV19VZmFaZ0V1VktBZ21R?oc=5",
-     "l": "neu",
-     "dt": "12-15"
     }
    ]
   },
-  "279570": {
+  "383220": {
+   "score": 50,
+   "issues": [
+    "자사주"
+   ],
+   "evidence": {
+    "items": 1,
+    "issues": 1
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "주주명부폐쇄기간또는기준일설정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801603",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "공시",
+     "t": "풍문또는보도에대한해명(미확정)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800860",
+     "l": "neu",
+     "dt": "12-04"
+    },
+    {
+     "k": "뉴스",
+     "t": "F&F, 주식소각으로 보통주 발행주식수 변경상장",
+     "d": "톱스타뉴스",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DSmNWV3RZNmN2MVVienJsVmdZVjRMX2x3YUdqVGdGVkZlZ0o1a2diQWRiR1pJZDdRNkxPZzI2d0s1YURUOFQ2QlpzTHJMOTZvdEsxb1pMamk0eG1pSGotUXp4Y0lhR01vVGVQUmVnb3hKZw?oc=5",
+     "l": "pos",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "F&F 테일러메이드 인수 결정 임박…주주는 회수 요구",
+     "d": "자본시장뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KcTZBVjBJVnRjOGtDOExlRE9PSUtWUl94MnVGQWg2ajhEcEstRUhvRUpobmFFQWswb0VkbnFYZmFpcVZVY3V5OHpuQ3JZZGFxd1RqYXBSQ0JOaG1xUEk1WHFYRUtROVZZ?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "인수해도 매각해도 남는 장사…F&F, 테일러메이드 결단 초읽기",
+     "d": "미디어펜",
+     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOVmdVOXNxUEtWaUpFVTN1RnBWaU1HdWRTdkJVYlVfYWxZUXItcUhpSG16WXk4dUtZZzRXTllqd1dxZjRrdjFFZHJ3ZGpKLVU4MVJtY9IBWEFVX3lxTFBsMzJfYVJrZEd0R2o4bHU4alJ6dFdZRWtQSXFLUTZkYVJ6X3RSRW9BM3pGQUEtY0ltT0hXajhMZEFIOGVhc1kxc1VQTlFKanpOaURWeHg1Sks?oc=5",
+     "l": "neu",
+     "dt": "12-14"
+    },
+    {
+     "k": "뉴스",
+     "t": "[데이터 뉴스룸] 섬유패션業 50곳 매출 제자리서 맴돌아…신원 매출 늘고 vs F&F 줄어 희비 교차",
+     "d": "녹색경제신문",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jNmFsRGFVeDNWMVd5TG9rcC1tUml2bzJBbzJoNjBsdzI2RGg3bzFHUEFEN1MzS1ZLODlucGpHQkpsYXZBQXZ0TnUtLTJXNWpXbW0ySFM5bHBFRWw2N1ZGdVE5bHFjclE?oc=5",
+     "l": "neu",
+     "dt": "12-14"
+    }
+   ]
+  },
+  "033790": {
    "score": 0,
    "issues": [],
    "evidence": {
@@ -196,43 +378,111 @@
    "news": [
     {
      "k": "공시",
+     "t": "금전대여결정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901419",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "공시",
+     "t": "타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900741",
+     "l": "neu",
+     "dt": "12-09"
+    },
+    {
+     "k": "공시",
+     "t": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208900710",
+     "l": "neu",
+     "dt": "12-08"
+    },
+    {
+     "k": "뉴스",
+     "t": "피노, 인도네시아 배터리 법인에 792억9000만원 금전대여 결정",
+     "d": "디지털투데이",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1udzZaVVhNc3k4TzJRejZkYWJkdDFHMjAzV3l0bVBROEpiS0ZnbGhIdUFmY2tfTkRiaWk3cEJZVlhVSjY1Vy1FTmNrcFhKWEgyYmdaSDdnVmM2WmsxSm4tYVAtdVlNYnQwNWl6VVNJUk9lRXE5dXZVXzUxRQ?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "피노, PT ABEB에 792억 원 대여 결정…기존 주주차입금 상환 목적",
+     "d": "파이낸스투데이",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KN2ZLNEFGYkpYWWdpYk1HTGdMX0hOSnpiOVRCb2IzZUhkN2g5dVY4NEhybU53SDJvTjZGLXNkeEhzcU5kVG9QY1JLT29vcEpudjlNUkZLVVlmelVMb0RvT2EtUHBFUkQ3eUhLcw?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "알자스 와인 거장 ‘마크 템페(Marc Tempé)’ 방한, 조선 팰리스 ‘더 그레이트 홍연’ 특별 간담회 성료",
+     "d": "소믈리에타임즈",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TMUg5Yl90bi1ERGZ3TjN1WE5NYUR0TmZKd3F1RUhvenFQT21KY05jOVdFdWZwYUl4UnZGQUxNbXRlRHBPY1JxZi0tdVhwLUZhM2hpUVJUMzRZeGlTTzdRVFhXc3pVMWRUZ0JESWM1WVRyM3fSAXdBVV95cUxQUlNrLXZiWVN1cmdiMWFqN09SeVZUVUpyd1plcjhQMTBINHppNFdBYmJVdVBVOFBHQ2tFSWVvczZHOTJMblFVX3pmV2NINmJQcGJfM0tQemxUR1dTYXRWakhoOWE4cWVXaVNfcjNmQk93eUF2N21TZw?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "CU, 연말 겨냥 독일 와인 2종 출시... 가격·특징은?",
+     "d": "금강일보",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1Q0xkZWdyc3dDd1VMS3hxWUNkNi1TY3Zic0ljam9lVHBBLXZ4VlVGRHhyOFF5SnNKbDl6VDRPSlRGTXIzSGxaUlJxbHVFSlR6eDRIakxmZE1tWWhHS2s4Q090NmN0Mlp0dnc?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    }
+   ]
+  },
+  "009970": {
+   "score": 50,
+   "issues": [
+    "자사주"
+   ],
+   "evidence": {
+    "items": 1,
+    "issues": 1
+   },
+   "news": [
+    {
+     "k": "공시",
      "t": "주주명부폐쇄기간또는기준일설정",
      "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800250",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800136",
      "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "영원아웃도어 노스페이스, 14년 연속 '대한민국 브랜드 1위'",
+     "d": "신아일보",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DVVJZdDdvanN4czBVNWFxUEpoMTNmQzU3bTZCcHNWWXAzWDdnRUdlSF9KOEl2N1R5MDJldVllTF9EeFdGZGV4YU80aXhaWVJqRzJWbEc0WlJHSUdHM2EtNGpudDBTbmhpek5Wa3hRM2c?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "노스페이스, '대한민국 100대 브랜드' 패션 부문 14년 연속 1위",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PMEVqQ1NNRHpqN0JqbUVjWjBHNUFkb2ZIZ2FGSDVCcEpJb3hCcFVhaVRqRnNvSUU5bVdyTXZ5VlNpNlZrQklkcHpCOXVDT2ZlRFRHUExybVhocWRo?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "영원무역홀딩스 배당 25% 증액 결정과 1,100억 규모 자사주 소각 팩트",
+     "d": "블로그차트",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXZSeUJOeEtoOV9fN3l1NkN2QjNlVkVsQWpEdEJGdkhfSzFERWg2djVib202eXlHd3UtTGhIMk9LZ1pXN1JfdDdpREZZYUJKWGNJZGItWFU3SlVmcUpJNlVic3EwMno3Qnp2UHVmeVBTWlpEei0yR2lyUHJ5TWs0Y0hBUmoyclRZSFh0bVFGT3JBdXR1aHFIeEJkNHl4djhXX3hNQzBQaDlwdlktVXZDdmoxeS1CVjQ?oc=5",
+     "l": "pos",
      "dt": "12-14"
     },
     {
      "k": "뉴스",
-     "t": "유동수 정무위원장 “AI 금융시대 맞춰 인터넷은행 규제 재검토해야”",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xRUwzRXJlbURyS3U3d1lEc05WNDFMOWpBQVhNejJqeHg3aUg1WkxiaDYzUDBzZGtPR1F6UlB4WEcxc214WTA2V1E0YlRvNGJ6VHU4OXVnWk9Cc2o2UWM0cUZyVzFoa2FDUUxhVGZYblhmc0XSAXdBVV95cUxOa3R5WHhFa3ZEUUU4UkpWeFRna1lCTm9DVnlZMzZvN3RZQmp6NWw5WV9YUkdZQVVuaURfbTg4UlpwYjVoT0Q1Rms5THA5cEQydkRrNDk3ZlZZRlFNZmFXd1ZHZXZ6YURWWlBaM243MTdFSnVvRzRsMA?oc=5",
+     "t": "SEC평가원, 1223개 기업·공공기관 평가자료 반영기간 12월31일로 연간 연장 추가",
+     "d": "스페셜타임스",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBveFdLdEw5ZXdrcmJIY21IMmwzbzNfc3d3Q1FNNkVzandqdV9nOFpVQUh2VUQ5SEIxUUR5MktjT2RPOUQ4X3JJcDh2MWZSdHc1cWdOUzB0cHRHbXliRUxPc29XUnFyb2FOaGo5T0JWak9pQQ?oc=5",
      "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "인터넷전문은행 출범 10년 앞두고 '디지털뱅크' 전환 모색…비대면 중심 규제 개선 요구",
-     "d": "소비자가 만드는 신문",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwRDZXTGpYS3hNdnp0eFRlVUY4SGdJeTRWZWt6bk5Za3NNUUUxT29XRzVWOEtDdk9XTlZVUU5kSWlHazB3RGcxWkNYX0R1dGRnalR2MUhCeTVlNElMLW8zSGJkdmhNS3BrZDQwbF9VS3ZjNE0?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "[S-현장 ] 케이뱅크 최우형·카카오뱅크 윤호영·토스뱅크 이은미…AI 시대 ‘퍼스트 펭귄’ 향한 청사진",
-     "d": "S저널",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMXZ3b2NfZEVwYV8ydzJMYmRUV3c1SndHLThla3BWQ09IZXk1dmV6ZFE4WnVQX0owZWU1dnJEVVRIdUJTS3JYQ2RBSDRPNjdnVDZuQTAzVFd2Y2JGRmpaUC1FV3JlOVZSOHRyaFdR?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "[이슈플러스]인터넷은행 10년, 전국민 금융 문법 바꾸다",
-     "d": "전자신문",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5dUxueFhoYUdjMFdSc241Qzh0MGI3LVVpTlB1VnFaN3RCYkN5SndTZ016bVFxR3p2Z2M2VGY5YXNkS3F6VmZMTWlnd2owUQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
+     "dt": "12-14"
     }
    ]
   },
@@ -296,270 +546,6 @@
     }
    ]
   },
-  "024110": {
-   "score": 25,
-   "issues": [
-    "배당"
-   ],
-   "evidence": {
-    "items": 1,
-    "issues": 1
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "풍문또는보도에대한해명(미확정)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800266",
-     "l": "neu",
-     "dt": "12-07"
-    },
-    {
-     "k": "공시",
-     "t": "[기재정정]분기보고서 (2026.09)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000104",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "[금융] IBK기업은행, 금융 문턱 낮추고 고객 혜택 넓힌다…포용금융 강화",
-     "d": "전국뉴스",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53QmZJeG8zZjhjME40U01qckRFRmJzTG53a1lid3FvTk9TWnQtSU53a0ROZjg4WWRITTg2YXozeHVGREZndFQ2LUF6TE9xSDhUcDRxbHd4VElsdC1MNG9TeFg1V2g4dTQxWXVCaXVfdFE?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "“산은·수은·기업은행 서울 잔류 안 돼”… 부울경 14개 시민단체, 2차 공공기관 지방이전 결단 촉구",
-     "d": "스포츠동아",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3NWJhNW96c1dXSG84SzNDcUZCVlZxajNSejB6enJzcGNLc05yV09mYXplR1BQSHRYaUJQWi1zR3JBdmVBMkhyeXZ5VXIxYmhTSkFNTWZ4czh0cXBsNV9yVjZBQkhLckh4M0ZNcmR0eGlDZw?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "기업은행, 나라사랑카드 개편·중금리대출 출시",
-     "d": "컨슈머타임스",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kM19oZlJDZUdSMDR0ZUZpWldVaWZSbks3NGtjOEJXcDdsNzNXcWJEVnJhWTBWYlFnQ1NQbE5vZWNNNHd5OUJGTENLYV9FU1dfalBsbE5VaTNIY1UtT2FfYmRiN1dwSE95YVE?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "기업은행, 대손준비금 적립 70% 줄어…배당 확대로 이어질까",
-     "d": "브릿지경제",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wQkQ4OE1vX0k0aDNiY2hINWs5U0E3RFk4ZlJCUzBndnlCTmRTdzYxRGdnMjV4dmYzdFM3MkF5RGpoNkJzS3lvZl9BWHVNZC1nREgxRWR2MGNnQQ?oc=5",
-     "l": "pos",
-     "dt": "12-14"
-    }
-   ]
-  },
-  "138930": {
-   "score": -25,
-   "issues": [
-    "급락"
-   ],
-   "evidence": {
-    "items": 1,
-    "issues": 1
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "주주명부폐쇄기간또는기준일설정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800868",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "공시",
-     "t": "기타안내사항(안내공시)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800661",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "자대위부터 BNK證까지…'메리츠맨' 잇단 중용",
-     "d": "서울경제TV",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sdEs5TVZTTlI2eDMyWFVNOTMxVXJyS0xLM2Jvb3d4ZVpTZTl3SHl3YUNNNkxyeDBkQnM1NnZqcGVMZzZWUld0aEp4WWpFYlZfQ1RRM1NpWmd6TmF0NG5MNGhxbjk?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "민주당 마산회원구 지역위 \"BNK금융지주, 통합 논의 중단하라\"",
-     "d": "LG헬로비전",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KNk4ta1ZxZHVFX1NVbkVoOEJSMFVDQVlMZG1hLUpfdHN0dzZENzViN09rU01ELXJDeTVKMHNFaWNzblh6ZjF5dnVuRmxqSThiUHcxZ1RHblU2V2h0ZzQ3WWptMGVJTWdNNEMyMGF1RWt1c00?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "경남도의회, BNK금융에 경남·부산은행 합병 중단 촉구…\"당초 약속대로 독립경영 보장해야\"",
-     "d": "더팩트",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yX0JEY1BwOFJVOTZmRVpNUjU1RXBiTExycXZCNERWcS1lYUdMUkNnQ3ZqdkR1TFVGcWFLUlZmZXNybWk4c0xvTnJRNmZoZE1MeEN6OU40eGdCZ0XSAVZBVV95cUxOZ1VsQmFmYXNuNWdDQUVmY2k2R2ZGVzdnbkZVVlFyRlZZQTFxVDZvb2NXUGdsSDNZYXFENTNIc2J6eHBFN2FKanpsaUU0RTRMd1hfMGFmZw?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "하나증권 “은행주 6% 급락은 과민반응…카카오뱅크·BNK금융 최선호주”",
-     "d": "팝콘뉴스",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tV0x5YTRabVZzcVh6YXJtM1RlUm05MzhFUzBxUWJ3anJTM2NfRjRlcVZqTnVLZjQwOXl5OUJaZUFLbEJIVld2VkNjU0lHTmdVbTRhX3BNbU5yRXhQVDFGc2FGRFU1NDJJa1ZTTXpCNzBKZ9IBckFVX3lxTE4tV0x5YTRabVZzcVh6YXJtM1RlUm05MzhFUzBxUWJ3anJTM2NfRjRlcVZqTnVLZjQwOXl5OUJaZUFLbEJIVld2VkNjU0lHTmdVbTRhX3BNbU5yRXhQVDFGc2FGRFU1NDJJa1ZTTXpCNzBKZw?oc=5",
-     "l": "neg",
-     "dt": "12-14"
-    }
-   ]
-  },
-  "009970": {
-   "score": 50,
-   "issues": [
-    "자사주"
-   ],
-   "evidence": {
-    "items": 1,
-    "issues": 1
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "주주명부폐쇄기간또는기준일설정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800136",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "영원아웃도어 노스페이스, 14년 연속 '대한민국 브랜드 1위'",
-     "d": "신아일보",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DVVJZdDdvanN4czBVNWFxUEpoMTNmQzU3bTZCcHNWWXAzWDdnRUdlSF9KOEl2N1R5MDJldVllTF9EeFdGZGV4YU80aXhaWVJqRzJWbEc0WlJHSUdHM2EtNGpudDBTbmhpek5Wa3hRM2c?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "노스페이스, '대한민국 100대 브랜드' 패션 부문 14년 연속 1위",
-     "d": "뉴스핌",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PMEVqQ1NNRHpqN0JqbUVjWjBHNUFkb2ZIZ2FGSDVCcEpJb3hCcFVhaVRqRnNvSUU5bVdyTXZ5VlNpNlZrQklkcHpCOXVDT2ZlRFRHUExybVhocWRo?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "영원무역홀딩스 배당 25% 증액 결정과 1,100억 규모 자사주 소각 팩트",
-     "d": "블로그차트",
-     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXZSeUJOeEtoOV9fN3l1NkN2QjNlVkVsQWpEdEJGdkhfSzFERWg2djVib202eXlHd3UtTGhIMk9LZ1pXN1JfdDdpREZZYUJKWGNJZGItWFU3SlVmcUpJNlVic3EwMno3Qnp2UHVmeVBTWlpEei0yR2lyUHJ5TWs0Y0hBUmoyclRZSFh0bVFGT3JBdXR1aHFIeEJkNHl4djhXX3hNQzBQaDlwdlktVXZDdmoxeS1CVjQ?oc=5",
-     "l": "pos",
-     "dt": "12-14"
-    },
-    {
-     "k": "뉴스",
-     "t": "SEC평가원, 1223개 기업·공공기관 평가자료 반영기간 12월31일로 연간 연장 추가",
-     "d": "스페셜타임스",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBveFdLdEw5ZXdrcmJIY21IMmwzbzNfc3d3Q1FNNkVzandqdV9nOFpVQUh2VUQ5SEIxUUR5MktjT2RPOUQ4X3JJcDh2MWZSdHc1cWdOUzB0cHRHbXliRUxPc29XUnFyb2FOaGo5T0JWak9pQQ?oc=5",
-     "l": "neu",
-     "dt": "12-14"
-    }
-   ]
-  },
-  "251970": {
-   "score": 0,
-   "issues": [],
-   "evidence": {
-    "items": 0,
-    "issues": 0
-   },
-   "news": [
-    {
-     "k": "뉴스",
-     "t": "[동정] 파켓, 3천만 불 수출의 탑 수상",
-     "d": "주간신문씨엠엔",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BZDlNWTNvckp0S05BUW1zNm9PbjNjOGdDZEl0RGtuNllfeldqeDRMSXN6OVNqOEhMWTB2Y3JFeF9LLXZTdHZISGNMelVpUWxsS3FyMnlvUTRodUx4YXpHUm9LdUdGT1R3SHVr?oc=5",
-     "l": "neu",
-     "dt": "12-14"
-    },
-    {
-     "k": "뉴스",
-     "t": "에스엠씨지, 공정 자동화로 수익성 개선…적정주가 4900원-리서치알음",
-     "d": "녹색경제신문",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iNWhMdEg0NG9iMkRkbU1XQ01fUlZjQXpmdlNHemY2eDFQZ0FNcmwzTHJ1eWI0WUNNdndMMjF0VkpFOEZLalYzQUhGejh3aHdVTk56VUpsMjJnbENmQlM1eXYyMHdsZXI5?oc=5",
-     "l": "neu",
-     "dt": "12-14"
-    }
-   ]
-  },
-  "021240": {
-   "score": 0,
-   "issues": [],
-   "evidence": {
-    "items": 0,
-    "issues": 0
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "타인에대한채무보증결정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800985",
-     "l": "neu",
-     "dt": "12-10"
-    },
-    {
-     "k": "공시",
-     "t": "타인에대한채무보증결정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800971",
-     "l": "neu",
-     "dt": "12-10"
-    },
-    {
-     "k": "공시",
-     "t": "타인에대한채무보증결정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800955",
-     "l": "neu",
-     "dt": "12-10"
-    },
-    {
-     "k": "뉴스",
-     "t": "코웨이, 5년 연속 무분규 임단협 체결",
-     "d": "파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BdWZnTThFb1N4OFR5RnI5dHRXMFdIUGo5UFNYQzJRZWY0dTJOU2NUQnNjamtwdTdFR0RmVnU1NERSRFRqVktWUjh4Tm5qaWV4YjFNZ0dLLWVEUQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "코웨이, 서비스매니저 노조와 임단협 체결",
-     "d": "한국금융경제신문",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0bmJGRm9lMkRjMGdzVWQzNXRnLUVaNURZcGY0TFJBa1p6UFlsWm1KUVJOQlI5M3FNVTlCdGpfQUhBeUlCNUZKUVVfSDhucVNoaEhFWUs3WF81TUZZN25RZ0tUM0ZpamxrNzlfTtIBcEFVX3lxTE83M3R5WWxNbVducFB3SDk0UFFaQm9ad3ZpM2I3V2dPXzVYNTZzWl95Mmh0bWtZTDBiUDQ4d0NrYkJ6dEJ3dzQ0MXNwRW1reFcyWkpjNDZ5Mk1PQjd0eWFjLWN4X1dPczBmbFRjWmRuNTI?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "코웨이, 서비스매니저 노조와 ‘임단협’ 체결…5년 연속 무분규 타결",
-     "d": "한국아이닷컴",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByR2Fpc0RZaDRxRHAzTkFhNFZlX0E1bkVtTzhZd3luR3RHVjFYT1lldGJqVHV0QnUxZmU4eE5aNFRHbk1SM0dLaXN3UDQ0aXc4N0JoeDlPcHByVl82MWU3dW9JYW1BRklJMERZ0gFvQVVfeXFMT3dQUnRpN3gtQnBabFlObmVRbXUzY1VwS21CbkNXRlQyd25VQWFhX21YeUk4WlNHUmQ3RlRxc21NQXRMRTkwaUJvU0dTcDluMHdyUTgzWVlaUlAtQ3B3REZTWWg2RnJsZ3hjVzJSc0lr?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "코웨이 서비스매니저 노조, 임단협 합의안 가결…찬성 75.44%",
-     "d": "투어코리아",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jcDY2MkVEUU5aaXUtWVh4TGRRX0NEOGwtZG1pWG4zYTZ4VU5lbjdBZkRPNDNIaEVYNnFuVm9HTW1waVFWY0NaN2g2LWd0a2RJeUN2QzNYY3c5ZVRncktra1BXa3FNekktbU9hZkp3?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    }
-   ]
-  },
   "032830": {
    "score": -25,
    "issues": [
@@ -572,7 +558,7 @@
    "news": [
     {
      "k": "뉴스",
-     "t": "삼성 준감위의 준법감시 활동은 무엇?…“논의 결과 공표 안돼”",
+     "t": "삼성 준감위, 사업지원실 만나고도 감시 내용은 함구…“결과 공표 안 돼”",
      "d": "한겨레",
      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOSHE5NjhOV3c1cXMtN2xHMmpFQUtDYW1SVVN2X3dTMG1WODFnc05JLTA3eEF4R0t4QjNWVmIyUE0taGNwcWhEcG9VWVRfUVRaM0tvWjk3TElvUWxzLW9od294WGcyWXpWcUE?oc=5",
      "l": "neu",
@@ -580,17 +566,17 @@
     },
     {
      "k": "뉴스",
-     "t": "박학규 사장, 삼성 노사 문제 해법 찾나…이찬희 위원장과 첫 회동",
-     "d": "아시아투데이",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOUU00SEpnMkJ0ZnphZF92Q3Q5U3FJX3ZSN1BWZ0tQNG5tZTNRaDZWQ3g3MEgxcDNhNXBWY2hfbVZad19vQkxmQktwajRaY2xfYjJNdl9CUTktd0JtNmkxb0hEcTg0aU1iZmVBMkVB?oc=5",
+     "t": "삼성 준감위, 사업지원실과 첫 간담회...노조 문제와 주주환원 논의",
+     "d": "디일렉",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1peV9EZFE2N2ZJZVc5NFhTeVYxX2FnS3JIUERBeWFIajRYQzhLQkZSSmd2V1lSQmIzVzYxWXByajBXbWlIS0xGa3lwUS1mVFNEM1I0OUNUQjRyczBqM2c2blg1RnFuUQ?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "'이익 배분' 시험대 오른 삼성, 사업지원실-준감위 첫 회동",
-     "d": "한국일보",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GTlFMcld4cVVlUkJmem1uUl9VUUlxX0lJeHhsZUtHdDc0T2lHNnFzMkxYOWxyM2ZkQ0Q3WE5pcXlKVnVvZ1ZtX3JxY3pyd19NdUhLdE50MUhVMUVaNVBJQnNGX3BXaW4yX3RTYlA4S2hveknSAXNBVV95cUxNRk5RTHJXeHFVZVJCZnptblJfVVFJcV9JSXh4bGVLR3Q3NE9pRzZxczJMWDlscjNmZENEN1hOaXF5SlZ1b2dWbV9ycWN6cndfTXVIS3ROdDFIVTFFWjVQSUJzRl9wV2luMl90U2JQOEtob3pJ?oc=5",
+     "t": "5팀이 1경기 차 초접전…여자농구 춘추전국 시대",
+     "d": "연합뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZbmRuSDg3allUOS1VQmRRVFZtQ0taMzZTSzBUNDFQQ1otWkJlNzE4UjJHajl4UmpTTHltS1Z2c1dxaVRwb3prVEhsbjdCWWd4VERaVmlmYnBUMTVYT1RKM9IBYEFVX3lxTE9ZbmRuSDg3allUOS1VQmRRVFZtQ0taMzZTSzBUNDFQQ1otWkJlNzE4UjJHajl4UmpTTHltS1Z2c1dxaVRwb3prVEhsbjdCWWd4VERaVmlmYnBUMTVYT1RKMw?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
@@ -600,286 +586,6 @@
      "d": "아주경제",
      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzODdIX1p0WmxhWVFXOGx5OGNiV3dMS1JPX0JiQzA3YWxHeHc0akdLaF9oY245WjE4UWYtYXFOLXpGWUxUMlNHV3MyS1NUYmNaSDVjVzdpMWpWZ9IBWEFVX3lxTFBaNVotZUpEUDdzZzEwdm5RRjlQYnZkbWwyYVdpbXZKaWNYTzNaWXVPMFRDNW1XMVNyeXdrQXdLbTBVMm16a2VrV0FxaTJwaUltaWExclprcEo?oc=5",
      "l": "neg",
-     "dt": "12-15"
-    }
-   ]
-  },
-  "086280": {
-   "score": 0,
-   "issues": [],
-   "evidence": {
-    "items": 0,
-    "issues": 0
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "주주명부폐쇄기간또는기준일설정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800456",
-     "l": "neu",
-     "dt": "12-11"
-    },
-    {
-     "k": "뉴스",
-     "t": "주안부평 스마트그린산단사업단, 성과공유회 개최",
-     "d": "콜드체인뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iNEI0NS1pM3cxN2xHMlU3eDFrbjNjMEM2dWZWTnZRSXUxM0szZlJ1WjJnUHVnSTc3SnhfMlJBTGNnemZia296cVB2NVBEcEwycFFFaFdoUUNuQVNNSmdfVXBsVTdMQQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "현대글로비스 주가 1,500원 상승 후 장마감",
-     "d": "아시아뉴스통신",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4VjdFNG16X2hEX2xKSzlRVE44V2plYlJFeVI0NEFRZkpUTVBMblBHdGNiMUZ6aEZMdVM1Z21VQncwZV9wcGotS255NWxxUzFKQ1djRHpOeE1VUkJ2?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "[2026 해운 결산] 韓 해운사, 올해 매매된 초대형 유조선 45척 중 35척 쓸어담았다",
-     "d": "뉴스로드",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjVON3VlRWxoRWxoYmhsNkJiNmJMeE94T0wwRlAwRnYzcFVvRElBNlJoVThnQm5udHRuRFJCeWZMVThxNi1FTmpXMnFnalRDbmF4T2VmcnNqanN1NTNuTzdNV1F6OTcxUVd5UdIBb0FVX3lxTE5ucWxQYXNhWUlKaVlZQ25NelVvdThhNGMweXVYZ1ZUVXJSVll5bFNHcmtaMmlTRzhNaTBxQzZqZXZZbkxUQWllNmdZTEN3eGhVM2k2dWtjRk0zQU9MNk5FblRDOW1Ta2thbHU4MFUtWQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "현대글로비스 주가 하락 중",
-     "d": "아시아뉴스통신",
-     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WNHNhakRYdUVqYVFzVmNvS01DdmMxWVhjQWp0VE9SM0NfLTNrTFRuakhXU042X1c3bEhLYm83T01XLVFkZ19xNGsyakRtU1BLa0RPU29Za2dRLTZRZzRRTTd1NFpnMFhidzFrWDEyRU1vNXY2?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    }
-   ]
-  },
-  "139130": {
-   "score": -38,
-   "issues": [
-    "유상증자",
-    "배당"
-   ],
-   "evidence": {
-    "items": 2,
-    "issues": 2
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "기타경영사항(자율공시)              (배당기준일 안내)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800192",
-     "l": "neu",
-     "dt": "12-11"
-    },
-    {
-     "k": "공시",
-     "t": "유상증자결정(자회사의 주요경영사항)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800384",
-     "l": "neg",
-     "dt": "12-09"
-    },
-    {
-     "k": "공시",
-     "t": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800440",
-     "l": "pos",
-     "dt": "12-09"
-    },
-    {
-     "k": "뉴스",
-     "t": "iM금융, 종각역 부역명 낙찰…서울 도심에 'iM' 알린다",
-     "d": "FETV",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qNFViM3ZJSTRNUXB1My14Tzdhb2xUT0xWcGlzMXVYQVlLRHNtN1pJVzNPX3d3X0tPRy0zLS1DRHlMZElCRmZHeXh2SnBpa0RVTWliTGZPR1JxOFBBc196YTNUR05pWEQz?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "iM금융, 2억5000만원에 종각역 부역명 따냈다",
-     "d": "아주경제",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oQjE1b2NURGktQVRVdnRzekdYQVh0a053em12S2pYQ1lTTndoX1BFazktYVFmZmU0VzVGNy1NSWhYYWw4TWJaQ3FmcXdyZDc4NHdkN28tR1c5UdIBWEFVX3lxTE5kYU1TMzY2RTRScE9ISXJHaE0wdWtuWkc5ZE4tVVV0c0U5OWJORmZaNjh1YUQwdkV3WjdCYTN2SWZYd0FDbUtQdzdzbVdoTU1IVXpIdzJYLUo?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "iM사회공헌재단, 제15회 iM청소년자원봉사대상 시상식 개최",
-     "d": "대경일보",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qcFpoU3dTd1ZKWEFZUG1ETF9OSTZlQ1BwaHRSQXdpQWVhYVlVZTlXOHF3QzZRTmFaSHJHdWZzNGxJeEFKZ1l5cUZGVzNIMzBGcGRHS1N3eEZveVRFXzQzSDlKbW1nYXFN?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "“2억5000만원에 서울 한복판 간판 샀다”…iM금융, 종각역 이름 확보",
-     "d": "매일경제",
-     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRSDlYVTd5d3R5NXA5X3BXYUl6eEJnMmhFS05fODNyVFRxc2NKbDJDWnktem5jZ1BRaTU2bVlDUXdFYjBBSk8xbk51Z3ZTemRlMk42Yg?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    }
-   ]
-  },
-  "092870": {
-   "score": 0,
-   "issues": [],
-   "evidence": {
-    "items": 0,
-    "issues": 0
-   },
-   "news": [
-    {
-     "k": "뉴스",
-     "t": "[코스닥 기관] 매수 상위에 올릭스·리가켐바이오…로봇주도 선택",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5acTlSYUNiSlg5WVE5aWhnR0VzVDU2VThUUnoyY09GVC1oSTRMR2JZQXI4LWNDWlhVei1pSkZySVV5Z0drcXhxc01KREltS2k3UE9JMWNEblFZN1U0OHNDTTR5bDItYXI5Y0pfc2VJZnZabUHSAXdBVV95cUxObVNxb1J0bGRsMlZnUEJaamhOMkhQY3VEYnA0Zjc0aElndXlxVWdST3dWMTVuNjNGeUVrQkhrTk5JaEVEdTdMUUhMcVFzVV9qUFFNYldjMk9rMkMwbzhKY2REU3BDQUd6Ymc0LW5uRF8zTU1iSll2bw?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "고금리·AI 투자 신중론에 반도체 매도 우위… 원익홀딩스·케이씨텍은 무슨 호재 있나",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZkVmNVF2YUM3YTRRZHZiZDNCRl85UG04WXAxVTk5bzlRTWd4eHFvajNNWnhaZnFWRG1rUWJScEJ4VVZoZkdVY2g5eTRkUHNncDVhcDBlbVdXNGNGY2FWMC15VTc0dmtJb2VnSjBUQm1NQ1XSAXdBVV95cUxOUkdoX2FwLWhLYl9wUkhPbXFRd2Q3T21qb25aQjk5N1VpbUU5VkU2SUNVcFN1WHpraXJ3Yl9pN1BxZzV6dEhsa1FvNkJKZ05MWGZUMU9GNWJvZmRsdnRWWEN4eFVZLWRJU25vcUF1MENocnRkOXVWVQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "[테마시황] 엇갈린 AI 밸류체인...AI 챗봇↑ 반도체·전력반도체↓ By 인포스탁데일리",
-     "d": "Investing.com 한국어",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DNTNqSVJNamhZcnduWGNKd3kwU3poTldxem5vNnI2STJ5QjhrTG8taF9uRkVNbUJnOHN0MWYxYUpnd0FYOE4weWFYclJuVEtjUjdBeXM4dzJQMnJUOU1BUzJsQnJTRllIQmRUdGlNUFk?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "AI 데이터센터 확장에 기판 수요도 증가… 이수페타시스·대덕전자 주목을",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XX0JrdDFDWjdMeTlwMm5SUTZ2ZFRraEVuRWxXQXdKNmg2WWtfMWhiRURQOGhRQ3YzeWU0aldocjRJcElxSThKMUhROG9xaXJpclo5VzZ3Rnp4cmlteU4yWXJyb3F2MV9tZC15X0ltcmswOXPSAXdBVV95cUxNRlBKWFNJQVU0RXdEU0pJX3FwbXNoSEFoS0lta251Nl9POXF4TFNJR0h6NERjbWtZenQ2dm9fOS12U004TzFtOF9PRWtrcUhkZzRWWEZEY3dlaVR6SVNneG5lcG43SlJwNDN4b2ZPemlrWXUtWXNQcw?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    }
-   ]
-  },
-  "097950": {
-   "score": 0,
-   "issues": [],
-   "evidence": {
-    "items": 0,
-    "issues": 0
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "동일인등출자계열회사와의상품ㆍ용역거래",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000437",
-     "l": "neu",
-     "dt": "12-14"
-    },
-    {
-     "k": "공시",
-     "t": "특수관계인과의내부거래",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000408",
-     "l": "neu",
-     "dt": "12-14"
-    },
-    {
-     "k": "뉴스",
-     "t": "CJ제일제당, 美 '비비고 김' 캠페인 조회수 5천만 회 돌파… '바삭함' 앞세워 현지 공략",
-     "d": "투어코리아",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FNzV1YWQyMXNndnBXcE9ldFVHSFoxTGJoazk3LXBzODNEU0hYR21nSTNiMUR0dEhNV21wZ0kzeVNRVUtyc1NSeFg5UkJpR1FhQ1dJOS1xNUEzeDcydlNlRk0yelVqUm5xRnJiUGlB?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "CJ제일제당 ‘비비고 김’, 北美 매출 30% 껑충",
-     "d": "한국금융경제신문",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EMXowTVZXM1FjMnJqRHZYN0V0ZXZZRkZIM3NCSGZMX19weWhDT3hCdE9JUlZpTGgwXy04X3VLSGhLOGRoc0VZb2x0LUV1d2JSck0wdUszZkRkQkx6YVI1NGlJeXFPMWFXaGU5NtIBcEFVX3lxTFBIeHZTN3c5Y3ZTaXJ2WFowQmp4R0tDekJEVGhLUTVzMms1ZTgwZ1VYMXJNangwZThycFpYX0dPQmpiTk16a1FVcnI1Wmp1MVp3T2dhMHZoNlhjT1hVaEtRMnVTMzdpM1BnSGxBZkpiaXc?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "[똑똑한유통] CJ제일제당 美 비비고 김 5000만뷰, KT&G 부산히든트랙…상미당홀딩스·맥도날드·정관장·NOL·하나투어",
-     "d": "에너지경제신문",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xUFVSdjhQYXpGb29mUjBaZDlOa004SE9PbkM5Z3haQnFncDZ4MjhKMkgzU3pZSGhaLWdQb1VaVG16SEY4aXVFMUtmZkFYWmhkRnppNkFmUEZ1NFk?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "CJ제일제당, 미국서 '비비고 김' 디지털 캠페인 콘텐츠 조회수 5000만회 돌파",
-     "d": "이코노뉴스",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZDBSbEVSaDJqbTBkR3hfaTh6dEJ1cG4tcWlWZ2lOclptdHE3YUM4UGxXYm80NWlCdnhaRzNrNUhjcHgxekRlYkVOVC1TazdHWE9IekFfUDJOb0ZacExXd2hEQVZVNGI0dGQ3blVR?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    }
-   ]
-  },
-  "068270": {
-   "score": 75,
-   "issues": [
-    "수주",
-    "증설"
-   ],
-   "evidence": {
-    "items": 2,
-    "issues": 2
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "풍문또는보도에대한해명(미확정)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800501",
-     "l": "neu",
-     "dt": "12-14"
-    },
-    {
-     "k": "공시",
-     "t": "투자판단관련주요경영사항              (CTP6 SC(허쥬마 피하주사 제형) 유럽의약품청(EMA) 산하 약물사용자문위원회(CHMP) 판매 승인 권고 획득)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005",
-     "l": "neu",
-     "dt": "12-14"
-    },
-    {
-     "k": "뉴스",
-     "t": "셀트리온 '옴리클로' 유럽 매출 껑충",
-     "d": "인천일보",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOWnVyZjFnclRUVy12eEdwb0ttTTRTSXQ2Wk4tcGEwWlUyYmxIUEVaZ3QzN2V4ZnpuVFVldkFSb3poYkljM0NWRk5mR1hQYTczSlZQUEMtR1BmZ29zM1Y2Tkx4TWtXYXF1dk5QbU94UUU?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "[제약업계 소식] 대웅제약, 셀트리온, GC녹십자",
-     "d": "한국NGO신문",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hMmJxc2FvY2tYSE9XUHBvS1dRTWdEQUQ0TmphV1U5YjZ4QTMxNE9QbTFMcXdhTHVacXR4Z1RQaE5zcWZ2Y09PRjhKRGdqMlVfYS1IODlaSWtKNk00RGEzNDhpWkNBSFd3?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "인천 송도 바이오클러스터 생산시설 증설 주춤… 삼성바이오·셀트리온 “추진 계획 변함없어”",
-     "d": "중부일보",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kZTVabVBaUFJYU1d0bkhrVFVGZGlKOE1CREY4Ty1YWms1aDVINl9VdlRPOU15WHhabWF0TTRveWZvUEVnUzh6S0dsWkh3dEtQdHFFTmFFdWhacDdrdkFIS3FKNlhpaU5mb1RIU1p3?oc=5",
-     "l": "pos",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "셀트리온, SC 전환 기술로 CDMO 확장…자체 제품 넘어 외부 수주 나선다",
-     "d": "더트래커",
-     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nX3FUZWc1UlRoSU5RYjJMSVp6cWJVaEV5UHBLd0hHMVpKdjFfeWVUa1BSNDZlUm5ONzVOWWtqWnNRUDN6aVp3Wmg5Q0FYSDZsQlJid1VOVW0?oc=5",
-     "l": "pos",
      "dt": "12-15"
     }
    ]
@@ -928,7 +634,7 @@
     }
    ]
   },
-  "003490": {
+  "232140": {
    "score": 0,
    "issues": [],
    "evidence": {
@@ -938,138 +644,55 @@
    "news": [
     {
      "k": "공시",
-     "t": "기타경영사항(자율공시)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800686",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "공시",
-     "t": "특수관계인과의내부거래",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000437",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "공시",
-     "t": "특수관계인에대한증여",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000436",
-     "l": "neu",
-     "dt": "12-02"
-    },
-    {
-     "k": "뉴스",
-     "t": "'하늘길 연합' 대한항공이 키 쥔다… 델타와의 JV 영향력 확대 [통합 대한항공 飛上 (3)]",
-     "d": "파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91TE16LTF6NHMxR1NRT0hiTV9sc2EyVFc1ODRyMzFwYXM1SGZMSmtfOEptQ19tRmtCeWJNb0x5WFh0amN4T1ZjWTU2WW9mczNadi1TZFBLSWM3UQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "통합 대한항공 출범 맞춰 인천공항 T2 체크인카운터 재배치",
-     "d": "ER 이코노믹리뷰",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlN01ieTBYTEtXYmg0X04xSVNib3ZDQkVaVEtudFpwX3A5VDRkT3lxMU9YZWdyM3pYbjlhek1aOWY2REVRcUlrNDAzdUxDZFI3UlRzU2ZXOHFaRWNTc2JEN2ZEM2dZRXRJaG5WaQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "공정위, '청주-제주 좌석 유지의무' 어긴 진에어에 107억 이행강제금",
-     "d": "머니투데이",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWNFOVBWUW84Ql9jTjJWemVpUmw2TV81cll6Z09uN3VMNlNQSDRzUnJZZ3JwODFhUjRkR2FMaDYwZmJhOVJra0laSHBYVERLT2F4UG5WUUNvcnVMLUIwLXJKdUI1Zk5zVUMyMdIBckFVX3lxTFBHUzVHaUd1WmdPZVJRZ3IyMDVveThvQzhVdHNKaHN1SkFGSkF3VzdkMlB3MFlCQ0xPWUxhLUVPSUFwcHJ2QVJ3SjdRLXd5cTdtRU9Hc1pFZGFJdzgzN2pCYk14MDc3LVd1ZWI0UTVQR1M2QQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "대한항공·아시아나 6년 만에 통합…매출 23조 ‘메가 캐리어’ 출범",
-     "d": "이지경제",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vQkpWWnJJMWVOR2pZVnlXd3dlVGNFUWFlOUFfeFMwQnNlOFEyc1J2M20xQWFvRUFhY0RmaXJfRXVia0pnTHR5RW1ZelpicmVZYWZrTUN3bjhidmxsRTlNWUhUQWZlcGVqUlBfdU13?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    }
-   ]
-  },
-  "376300": {
-   "score": 25,
-   "issues": [
-    "실적 개선"
-   ],
-   "evidence": {
-    "items": 1,
-    "issues": 1
-   },
-   "news": [
-    {
-     "k": "공시",
      "t": "주주명부폐쇄기간또는기준일설정",
      "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900480",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "공시",
-     "t": "의결권대리행사권유참고서류",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000234",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "공시",
-     "t": "주주총회소집공고",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000231",
-     "l": "neu",
-     "dt": "12-01"
-    },
-    {
-     "k": "뉴스",
-     "t": "[헬로스톡] 12/15 주목할 종목 : 디어유·빅웨이브로보틱스·CJ CGV·삼성에스디에스",
-     "d": "헬로티",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uZVlBUWgxZ3FpVEF3WlN0Z2dPZVpwR3doWTJTdEFydHRPTlBVWkZmUjZjSDVyRUtnT3NNY0dVOVFaSW9nTklpaUlsQWZJbmtrWW1HVWpZSzlfUTRDbkhF?oc=5",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900383",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "실적 개선 디어유, 뉴욕 상설매장 ‘양날의 검’ 되나",
-     "d": "톱데일리",
-     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11Y0NCdGdzMER2emRFZFdNbnNGM3ZKNFdabFhkWElxcmVmYXBwd2c4a0hKdjg4LTRvQ08tVERWS0Q3RmMtT3lHWlRubmhtME42?oc=5",
-     "l": "pos",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "“잉여현금 94% 증발·순이익 3년째 추락…‘40% 영업이익률’ 디어유의 민낯”",
-     "d": "뉴스퀘스트",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MMGFlTG42MC1SMkhBamRaYWV5WW1MWlJRc2UxTUI3QVJKYWVLNEc5Z1JhZkpqMHFvenlqZWI1SDNpQzhxWnR2UzJHSG5XQW5mYWQ5eUd3ZGhVMXR0NVJQVE1qVFVnUzQtNS1EYVhqWQ?oc=5",
+     "t": "AI·HBM 훈풍 이제 여기로 분다… 케이씨텍 등 반도체 소재주 '불기둥'",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMRmVWaHNteS1yMzNnQnNrVlowQ2xNeEwtbFRhbzNWeVBlM0hlb05uMTJ3U2NaMGV3Umlzc3VQZkhfc0V5NUFUbHo3WHl5QXBNcUcwaWk5NEVKd2RDaTlMOWk0Zi01VmtKeWFScXVKR3JqTmfSAXdBVV95cUxQUEVlemJXQXQ5dmtPYVBEM0lldF9QNnFUYTlNS3ZYdFRINWdRQTlDbDBOeDRGN01ITW5ZZ3ZXTEZaZ2N3bHhSaTJyTEt0eXVGOHkyaU1uVFpUYUEzWS0wZkN0REJOM0d0dGNfZjk2V3RBMlBwWmpMZw?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "DS證 “디어유, 해외 IP・오프라인 사업 확대 지속 성장 전망...목표가 유지”",
-     "d": "한국증권신문",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2eWhxazFqUkxIM3RlVzdIMDZKS2d1eTU2TFBMeF83cXEzLWJmd0k4SzdjV08tcGM5bThSZC1wWV9FTGNkTU9vV3VEQkJLUkVVc2xIeThQRkFGMmgwNXhNb1g1SUxSZk5LM0ZN?oc=5",
+     "t": "고금리·AI 투자 신중론에 반도체 매도 우위… 원익홀딩스·케이씨텍은 무슨 호재 있나",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZkVmNVF2YUM3YTRRZHZiZDNCRl85UG04WXAxVTk5bzlRTWd4eHFvajNNWnhaZnFWRG1rUWJScEJ4VVZoZkdVY2g5eTRkUHNncDVhcDBlbVdXNGNGY2FWMC15VTc0dmtJb2VnSjBUQm1NQ1XSAXdBVV95cUxOUkdoX2FwLWhLYl9wUkhPbXFRd2Q3T21qb25aQjk5N1VpbUU5VkU2SUNVcFN1WHpraXJ3Yl9pN1BxZzV6dEhsa1FvNkJKZ05MWGZUMU9GNWJvZmRsdnRWWEN4eFVZLWRJU25vcUF1MENocnRkOXVWVQ?oc=5",
      "l": "neu",
      "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "[장중수급포착] 와이씨, 외국인/기관 동시 순매수… 주가 +0.90%",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aeEF2cHd0ZXNzRG1vZ2wzc0FFX1ZsVlRKTExhMGZBbjBpWk01MFFVWlpGVldXckRNWnRfNnkzamFSV1dDb2FBTGtiR2JJaFZ2S0JKdE1zR3hTdmNE?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "[마감영상] 12/15(화) 관심종목 11선 — 엔키화이트햇 박스권 돌파 22,000원 매수",
+     "d": "네이버 프리미엄콘텐츠",
+     "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd0g1TGVybWVZZTE3VlFLRUV3UzdBUnNDLUltLUVBNXV1UEdndTRrRVQ5cV9sRnlsV3lWV0Rhc29ielBkMG9XY3QyNFVKLXpmSG5XOWRrZGg1SWxRekxLbWV0Z0s2bUhIQ19PajNMeFA3Qy1QdC1xX3pRcUYzOFdHNVFRMVNvVEJYMF9UcnlBdEw?oc=5",
+     "l": "neu",
+     "dt": "12-14"
     }
    ]
   },
   "035720": {
-   "score": -50,
+   "score": -88,
    "issues": [
-    "제재"
+    "제재",
+    "소송"
    ],
    "evidence": {
-    "items": 1,
-    "issues": 1
+    "items": 2,
+    "issues": 2
    },
    "news": [
     {
@@ -1098,26 +721,26 @@
     },
     {
      "k": "뉴스",
-     "t": "\"아이유·에스파에 달렸다\"…카카오가 K팝 팬덤 노리는 이유",
-     "d": "한국경제",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4RC1SME5rUW1TVHZKZElnUVJmZTJoWW1HcVF6UDdBMENWY2dkUllwZXNOalN0Nmg3VzFkNWN6eXJLdEpIWDdUVGt1UDhHVmhRVjNOcDFua28zUQ?oc=5",
+     "t": "카카오페이증권·토스증권·NH저축은행 금융소비자보호 '미흡'",
+     "d": "코리아리포트",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MMWVFSldmaVJVUXJ0S3VMWW4wR19BRWRjY0Q0U0pJVHRRVW5vcFIyY1JKWXFka3lCZFQtTTFqcDlPZWo5MkdmVVZUVVRzSjdmblJUM3ZpUFI2bE9Cal92azBodFlwZ2UtcG91bVB6d2Y?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "메타 AI 비서 '뮤즈', 카카오페이로 결제한다",
-     "d": "이데일리",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX3d3ZVI2ZnNqZ256LXFEX1NpaVBfQ1EtbGF3Z2FGOXBBYkRyNDdSVmZjYlZMa2w5Zm1kUVpSYU00ZXFyZVlIVVFZSWdaSGhDcS1YM2pseGdTdUtJUXlmNjNZWk9zTUhja2FZbzVrSVVJWGpMVWRhZUU1UC0yRUNaSQ?oc=5",
+     "t": "카카오모빌리티, 엔비디아·뉴립스 자율주행 AI 대회서 우승",
+     "d": "서울경제TV",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxc1ZPQjV4bXZnNlMxWGRlY2tzNktnWm01eGpjWHdpQ0hBSklXLWFoMER6RHJxQnkwRHhyMjdCZXh5MDFhTHozSFdYYUZVaV9oYjJ0dHo3U1JMczdaYzVqa2xPVkw?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "플랫폼·커머스 등 역량 총결집… 지역 상생사업 키우는 카카오",
-     "d": "파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MWmY2T194Ty0tX1owWFQ3MTFyQUNMYkRuVFk1QWhzdmlMUzN1N0dqelRYS3B2OHpLUWY5RmNzSGs4WXp6anA4cEdPamtxQU9zTzVPNHk1OWhQUQ?oc=5",
-     "l": "neu",
+     "t": "SKT·카카오페이 과징금 소송 '열린 법정'서 공방…재판장 \"기록 수천 쪽, 중요한 부분 추려 다시 본다\"",
+     "d": "뉴스핌",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNWElFaHQtWlNJRUpUU0gwdDdfeEpaX0pQejVORW5OdjBYMlo4UDhDMDRjQ0dFM3BaTGVuS3VyVWJsS2tGRXpWSFNiTjRuNkkyX1BRZHhMNTd3NGVO?oc=5",
+     "l": "neg",
      "dt": "12-15"
     },
     {
@@ -1127,268 +750,6 @@
      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hTG42bjExaFQwbVZmdC1HNkpEbHA1TU5jaFY1WUdFdUM4aW0zWkNiNl9BejJ1UWJDbkRoYmk4MVB6Z05IUWlLMHJPd0VBazZ1?oc=5",
      "l": "neg",
      "dt": "12-15"
-    }
-   ]
-  },
-  "000240": {
-   "score": 0,
-   "issues": [],
-   "evidence": {
-    "items": 0,
-    "issues": 0
-   },
-   "news": [
-    {
-     "k": "뉴스",
-     "t": "한국타이어, 헝가리에서 ‘2026 타이어 기부 프로그램’ 활동",
-     "d": "모터그래프",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hN2xFVDlkUlZYQWFIX2ppZ3AyZkl4N1l5ZjVRYXdCZkd6U0ZXaWU5OGt4V1kzRFNiNHA1cWtRejY1LW41dE0wblRxeldvNHp6U21aZVdod1dURWJyZmdTRlR3VXNUVGR4cVA1cQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "한국앤컴퍼니, 美 전기차 제조사 슬레이트에 배터리 공급",
-     "d": "매일일보",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzdm5kUm9TeXpzZkpGQlFndkYxOVJkZXNFY0VqYnRxMWQzeHJ3WnNybmFDMUdvWHR5cmZwWmpRRHZ2OGVGUVhXcjVndkdneE16UkdRUVB5UEJoMDN5QXlMWWRSRm4?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "한국앤컴퍼니, 전기 픽업트럭까지 공급망 확대…美 슬레이트에 배터리 공급",
-     "d": "디지털데일리",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WZDJtaExqOWtWTlBpYjhiRXJ0RDFkX0dTSXB1X2FrTmIzZDBrMkxFdGFzei1LWndxLUJIek9aelJrQzRQczJNQkJHX1BhVVM4UVpjVmdLS3h3aW9zQkNIeGdpZVQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "한국앤컴퍼니, 美 슬레이트 오토에 12V 배터리 공급",
-     "d": "Chosunbiz",
-     "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zNXpXTnpURTRUM1IxemhyaEtsVWhZdHhnVGJBQWdsNmc5YUUyNkU2X0JhOWpHN1FGYXdCQndQZ3hva2NJc1V5VzVlejdwQmlSTmxocjZwN2NPM1RPTTFSdzRtdlFnRkRqdU00VFQtLTFNTTg2dVpzS2FpX1hBZ0XSAZMBQVVfeXFMUERxd2dUX0FpN3NsMldmVUxSTGJqWHRCZmZwaHozZUVpTFZfOVExUThZT21LR1ZKTkp3cVE1NlFnTEVoeWxtRlcxOENaaXRNZmozaENNQkJNeTYxZXg4YUxCcDl3Nm5vNjBhSm5TXzl3NS1oSEhpSXpiczJ6NlBIZncyWHc5Z0ppc0ZmTEZPRzFEMHdB?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    }
-   ]
-  },
-  "036460": {
-   "score": 75,
-   "issues": [
-    "수주"
-   ],
-   "evidence": {
-    "items": 4,
-    "issues": 1
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "영업(잠정)실적(공정공시)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800127",
-     "l": "neu",
-     "dt": "12-10"
-    },
-    {
-     "k": "공시",
-     "t": "[첨부정정]지속가능경영보고서등관련사항(자율공시)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800792",
-     "l": "neu",
-     "dt": "12-07"
-    },
-    {
-     "k": "공시",
-     "t": "[첨부정정]지속가능경영보고서등관련사항(자율공시)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800764",
-     "l": "neu",
-     "dt": "12-07"
-    },
-    {
-     "k": "뉴스",
-     "t": "제논, 한국가스공사 AI 고도화 사업 수주…23억원 규모",
-     "d": "로이슈",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wQXFidmxXQ1d4TXJkRTZOTGhXY29kdmlwOTlBTklQS1JqU0QxMDR6WHJQOHZ0dzBJakdnMkNsXzRFQ1VTWEtJTGVISTBIRnk0aUNhNTByTnFxWnYxSFFFbmVaNGdPNVcyUUdOaHo0MHI1VGthYUVlRkdn?oc=5",
-     "l": "pos",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "[ZD SW 투데이] 제논, 한국가스공사 23억원 규모 AI 고도화 사업 수주",
-     "d": "지디넷코리아",
-     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QMzhYYzJFX1Z3bkNBd2J6VHM1d2UyWjN4MVZEanI3bVdZa2ZNTTBuclJCalhDVVZOdmV5azhteFYtN05BTi1lbmphWlc5UWxORnBhbW9B?oc=5",
-     "l": "pos",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "제논, 한국가스공사 23억원 규모 AI 후속사업 수주",
-     "d": "디지털데일리",
-     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GdmZ3ZFl4dXZnTW40Y3c4UXhLVHBGZVpwQnhrN2pvRkNCY09OenRvaVRNTE1JQ1cyY1F3Vmg5X0pvQ0pUVkphNmxGLVJGQzgtUFFybHpVc3hyTXRwR2laNUJR?oc=5",
-     "l": "pos",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "제논, 한국가스공사 '에이전틱 AI' 고도화 사업 추가 수주",
-     "d": "AI타임스",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81QWFJVEViVkJucG9VczdkQWZZVlo1Q0wybVFubnRmQ2lOUzdkVlV0RHZBWHlYMGc3b29SY2VySkdGd1dkZWdmQkJ6LUhPbU1oVnZyV1A2TWFxV2dXc1ljY2FCOWxCV2sxQmc?oc=5",
-     "l": "pos",
-     "dt": "12-15"
-    }
-   ]
-  },
-  "034220": {
-   "score": 0,
-   "issues": [],
-   "evidence": {
-    "items": 0,
-    "issues": 0
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "주주명부폐쇄기간또는기준일설정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800438",
-     "l": "neu",
-     "dt": "12-11"
-    },
-    {
-     "k": "뉴스",
-     "t": "LGD, OLED 투자 방향 전환…돌파구 찾는 협력사들 : 네이버 블로그",
-     "d": "Naver Blog",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU19aQTRxYXhDQ1B0cEV4MHNiUVdsVTE4cnFmaEYwZ3BLZXJMZ3I3WUR4STdzeHJmOGdDblBnNzV2VFA5Sng1SVdJYzVNeVJwQjhnXy1iN1p6ajZ3WlNtZElxS3o3YThqc1V4N0NRSGFmZEJoZ3R0a0duckxZOWk2SUpCYm96TXBTUmNEdGVQYw?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "LG디스플레이, 세계 최초 휴머노이드 전용 ‘로봇 얼굴’ CES서 선보인다",
-     "d": "사회적경제뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE8tSDZFMWVqMU1FOVliMVZxaUhVandpd3FXQVNMU1A5REN3Y3dsWVRtczZfYmRmcVJMU2pmRTU2bw?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "LG디스플레이, '플립'으로 OLED 생산 혁신···차세대 패널 시장 정조준",
-     "d": "스마트비즈",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jR0ZoU0ItTWMwbFV5SEExcUNNNzFLSkp3TFJEaWNId055UmFMU01NWUFCT29yaVo0bWZ4dmJQSVZKd3ZaMlZMaXlZRVJabXlHdC02TWw4OWhkd1VNUk1Wc2lsUkk5NVZFTm9fRg?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "LG디스플레이, CES 2027서 8인치 로봇 얼굴 화면 공개",
-     "d": "토큰포스트",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41QmxnUXhfYURSUTJZVDBRV2p3ekJFaEN0YnBaTUc4TzdaLXB3dFFmcmVXWWpja3djOWFkVGlSdWJEZEE4R1NWazF0Y3VuUVI2ZWdn0gFYQVVfeXFMT2VZdGdHUC1YUWkxMlEwbnctN2t4X3ZTMTFVQmp0dkh5UzN5QklqSWFDc1lHTk1leXRnRkNrdUc0dXpwQ1BsVDlBVk5ILUpYQzhJVHZWZ0YzZg?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    }
-   ]
-  },
-  "030000": {
-   "score": 62,
-   "issues": [
-    "자사주"
-   ],
-   "evidence": {
-    "items": 2,
-    "issues": 1
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "주주명부폐쇄기간또는기준일설정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800124",
-     "l": "neu",
-     "dt": "12-11"
-    },
-    {
-     "k": "공시",
-     "t": "최대주주등소유주식변동신고서",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800695",
-     "l": "neu",
-     "dt": "12-04"
-    },
-    {
-     "k": "뉴스",
-     "t": "'BTS 월드' 382만명 찾았다…연말 투어 차트 1위·'#PutMyPhoneDown' 열풍",
-     "d": "글로벌이코노믹",
-     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFJvcnVWLVptNFVXYW1iQl9ObjJFcFBmM1BKRnI3YVRwVUs3NlVtNWJuZHI2LUxuS2FJdjhmSDBvQXNSQzR2eXJnRDR3Z1JVdUQtVkdwWm5yMERtcWhIRUM3QzZxUVVZNE9aUHhXOUJZTEhMWXh6NERRSTVObDFVbVJmOGJqNGVPZWVDeg?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "달라진 '12월 배당' 공식… 배당주 투자 연초가 낫다",
-     "d": "파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1Qk5TLVB5bXBWVGtwWnZrdElnbTJ2RTltQXhXX3A5alN4bC1BS3ZkcTRaN3JRMll6dUN1YklZeVFBOHRKY3NIZUd0SVFhWHUwU1duTjFDYl9iQQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "제일기획, 주식소각에 따른 변경상장 예정",
-     "d": "톱스타뉴스",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YTVNmUHFoZTJPTHZIUF9JRDFUUzFxLXg0b2lYRzZqbUJUdzRxZlJmLUVmRlg3TnctUkdXcjFCSUUweHZZeGYzY3VrSXp3Z1p4ZHN4dExCTkZOOHpwdW9CcXBCWkI0WkM3RU9zckktYUNYQQ?oc=5",
-     "l": "pos",
-     "dt": "12-14"
-    },
-    {
-     "k": "뉴스",
-     "t": "\"산타랠리 오기 전에 사자\"…상장사, 자사주 매입 고삐",
-     "d": "www.ebn.co.kr",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEcTlKdFdyUTYzY2E4ZkNCdWxBaXhUYzZQdVRyV1dYOUdEb3FJNGgwSXJ1emFpSlc3aEpEeGRtRzVfQU5aMFhvRFpGQ0pOcHRGSU10UHMzY2ZDek5TT0R5MUxfM2tjeEkt?oc=5",
-     "l": "pos",
-     "dt": "12-14"
-    }
-   ]
-  },
-  "215200": {
-   "score": 0,
-   "issues": [],
-   "evidence": {
-    "items": 0,
-    "issues": 0
-   },
-   "news": [
-    {
-     "k": "뉴스",
-     "t": "엘리하이, 신규 TV 광고 온에어 및 이벤트 진행",
-     "d": "마이데일리",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4ZDZycDZxR252cW5FM3ZQbllSTnlKWUhmSU5SZmh6SkNiSno5bkctZk1XREM0UE5HRGdQVU5HM3dmTzA4b0tqOXlRZnhBcDV2VDg3R3VuT0FWbzZCajBPeg?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "'수능 정시 합격선' 기관마다 점수 차이 엇갈려...반도체 학과는 최대 7점 차",
-     "d": "시사뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xS0paWHktUGU2VVZaNTg5b0tGblNWVlY1QUd4X1NLem9MLXBaaGJzSXJNZVJzTDY4YXlLTVA2bXA1YXJQUGt1dmFrcC1mZktobnhQM0ZSSDc2OVZHU2s5b240OA?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "2026년 11월 교육서비스 상장기업 브랜드평판 1위",
-     "d": "한국기업평판연구소 브랜드평판지수",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UakdGbWpDeVFrU0tpMW5rT3VnTWpDNlplWTlsSkQtUmNmMTNqd3hnbmlwb3QwRjRlazFjcjd3SUlqUTFkVmlGUFlBTUVDZG1jYW50cHhBZTNvUXRaaEZwVUxSNUlmdDVP?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "메가스터디교육 엘리하이, 학생 투표로 뽑힌 ‘하이쌤 오디션’ 수상 강사… 국어 홍순기·영어 김서영 영입",
-     "d": "www.dt.co.kr",
-     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qOXU1WmpPTERJTDI2UFMtQUNOUmlFak9KTlJaRTkxbE15OUVFbF9qblpNdnpicnUtakFfUzhVVE1KTjRrOHh0dUk3VW5Mdw?oc=5",
-     "l": "neu",
-     "dt": "12-14"
     }
    ]
   },
@@ -1461,71 +822,638 @@
     }
    ]
   },
-  "020560": {
-   "score": -97,
+  "171090": {
+   "score": 44,
    "issues": [
-    "유상증자",
-    "자금조달"
+    "실적 개선",
+    "목표가 하향"
    ],
    "evidence": {
-    "items": 3,
+    "items": 4,
+    "issues": 2
+   },
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "IBK투자증권 \"선익시스템, 내년 역대 최대 실적 전망\"…목표가 12만4000원",
+     "d": "https://www.ppss.kr/",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtTjQ4LS1mVDZOZnVuTUZhVV94LVVQSU1qaWV5TUphaHFFdlk5anBSbUlKTmVxN1NaS2NDMTAwQlFlQmJUcER0Y3pINkV0b2NSRXFqQVpESkJ6aE5lNFllTEpJUng?oc=5",
+     "l": "pos",
+     "dt": "12-14"
+    },
+    {
+     "k": "뉴스",
+     "t": "IBK증권, 선익시스템 목표가↓…\"내년은 역대 최대 실적 기대\"",
+     "d": "연합뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pZ0tMWEJYV0NVM0pGR2xneklRTExEc3ZwOGVCX0VrZWw2M1BVcXRYUUtXVzZfLWZGM0lTNGRJeGkyclRvLUVnVFR3QW9OVDY5UFd3R2JQUjE5U0XSAWBBVV95cUxQeS11SWhPb2dnTUlqTzM2enRVSVVnMUN0bWJGdFdTT1ZkZVVlRVdrLUdWZ0JPekVSZFNTWS1yTks3Ymd5eUQ5dmpEeUd4R0l2cXJMTGdfQlp1VVE0bHA1aEU?oc=5",
+     "l": "pos",
+     "dt": "12-14"
+    },
+    {
+     "k": "뉴스",
+     "t": "IBK투자證 선익시스템, 고객사 투자 위축 가능성…목표가 하향",
+     "d": "아주경제",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yTTN5R0wtbHdENFlUNkU2LWg1ZEVDR09IbzdiRzlWTE9yYWZRbHZldGZBM3d3S1lXQU5NdUJDVGFHeHNwWjF1Mlp6a3ZNV3pnNS1OaVNNWWZLQdIBWEFVX3lxTFBDcWNEbzBCYTZYa0lOd3NzRzhYZ0FmaXFNMVpub08zdEpxRTZrblRnLUFCbHpwSWlhRVRxMk5wdjJxS2VDUGdFdU45aXB5eHlMOVFpTm1qRGI?oc=5",
+     "l": "neg",
+     "dt": "12-14"
+    },
+    {
+     "k": "뉴스",
+     "t": "IBK투자증권, 선익시스템 목표가 하향…2027년 사상 최대 실적 전망",
+     "d": "Dosya Haber",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UckRfakEzMURoWG5hX2s1TllEelhCaXJQZVZPOEJyeGJDTV9HNFkwbUpZMEVzN2ZmQWhHZWF4a3JsdlBtQnpLMFVsZDN1NEhxMVFwQWg0WG8xZ3h0ZXRpaDRBcEhnREpPQ2k2ZA?oc=5",
+     "l": "pos",
+     "dt": "12-13"
+    }
+   ]
+  },
+  "011780": {
+   "score": -50,
+   "issues": [
+    "부도"
+   ],
+   "evidence": {
+    "items": 1,
+    "issues": 1
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "최대주주등소유주식변동신고서",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800694",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "공시",
+     "t": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208800618",
+     "l": "neu",
+     "dt": "12-08"
+    },
+    {
+     "k": "공시",
+     "t": "중대재해발생(종속회사의주요경영사항)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800162",
+     "l": "neu",
+     "dt": "12-03"
+    },
+    {
+     "k": "뉴스",
+     "t": "금호석유화학, 19년째 장애인 지원…지역사회 나눔 지속",
+     "d": "아주경제",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13T2JidEN5VkpHS200ODBWcmp4WGhzVTFyT3pQSEhfOTlSdEJLUFl3WVNVeGNVT3lsaWpMR2h0Z1BMUGplcWVVOXUzby11MUw3aUY2V3JHczh6Z9IBWEFVX3lxTE05Q2NzWFV5WjlUUVFacmg3eUlQVnQzdzB0ak81STZtYmhyX1c1QVltOTNhYk1VWGl1X19ZN3hraTVDZ2lkaEFYMXg4ZVdHUUNRMTRqamdLaDM?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "AI가 챙겨주는 투자루틴, 머니터링",
+     "d": "머니터링",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUdrWjVjWVVGTjU5Z0RBZnJKd0J2RXNrTktwdUlfWjh4WWVIbXhBNnZLNGFscnJqZnBMbTBQQ0VZRmNXT3hqZ2VEQ2JWSnRjaC1xNFBQQndNOGEwV0d1dU1WWHJhZE5OQmdYbFU5aHIxSGM4d0JkVlpUMzVjVlBmNGl3?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "금호석유화학 사실상지배주주 박주형 부사장, 소유 주식 수량 500주 증가",
+     "d": "디지털투데이",
+     "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XQTNQVUFfbmV6Z01rMmk5RWtXTTBHRnBDZXExd2tCU1l4TE9sWS1PR1dtWmRZd0dPUGRRT2dmMl9PUHd0QkxoUm9Rbm92S1Rvek5YazdXTWJiZFV4TktHMTU4MGgyNVpGOGZHTlhfMXFtWk1tYXNpZGg0OA?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "금호석유화학, 19년째 장애인 보장구 사업…30년째 기부도",
+     "d": "노컷뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jVWEwb0M1bGJJTm1BWVBhQUh4UE9Tb3BaLXBDeUt6Vkh2YVB4Qng5UndGdkdpc3RuS19xZk1OejNZRjcwaVlTXzEzbDEwd3lYRHc?oc=5",
+     "l": "neg",
+     "dt": "12-14"
+    }
+   ]
+  },
+  "034220": {
+   "score": 0,
+   "issues": [],
+   "evidence": {
+    "items": 0,
+    "issues": 0
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "주주명부폐쇄기간또는기준일설정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800438",
+     "l": "neu",
+     "dt": "12-11"
+    },
+    {
+     "k": "뉴스",
+     "t": "LGD, OLED 투자 방향 전환…돌파구 찾는 협력사들 : 네이버 블로그",
+     "d": "Naver Blog",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU19aQTRxYXhDQ1B0cEV4MHNiUVdsVTE4cnFmaEYwZ3BLZXJMZ3I3WUR4STdzeHJmOGdDblBnNzV2VFA5Sng1SVdJYzVNeVJwQjhnXy1iN1p6ajZ3WlNtZElxS3o3YThqc1V4N0NRSGFmZEJoZ3R0a0duckxZOWk2SUpCYm96TXBTUmNEdGVQYw?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "LG디스플레이, 세계 최초 휴머노이드 전용 ‘로봇 얼굴’ CES서 선보인다",
+     "d": "사회적경제뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE8tSDZFMWVqMU1FOVliMVZxaUhVandpd3FXQVNMU1A5REN3Y3dsWVRtczZfYmRmcVJMU2pmRTU2bw?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "LG디스플레이, '플립'으로 OLED 생산 혁신···차세대 패널 시장 정조준",
+     "d": "스마트비즈",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jR0ZoU0ItTWMwbFV5SEExcUNNNzFLSkp3TFJEaWNId055UmFMU01NWUFCT29yaVo0bWZ4dmJQSVZKd3ZaMlZMaXlZRVJabXlHdC02TWw4OWhkd1VNUk1Wc2lsUkk5NVZFTm9fRg?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "LG디스플레이, CES 2027서 8인치 로봇 얼굴 화면 공개",
+     "d": "토큰포스트",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41QmxnUXhfYURSUTJZVDBRV2p3ekJFaEN0YnBaTUc4TzdaLXB3dFFmcmVXWWpja3djOWFkVGlSdWJEZEE4R1NWazF0Y3VuUVI2ZWdn0gFYQVVfeXFMT2VZdGdHUC1YUWkxMlEwbnctN2t4X3ZTMTFVQmp0dkh5UzN5QklqSWFDc1lHTk1leXRnRkNrdUc0dXpwQ1BsVDlBVk5ILUpYQzhJVHZWZ0YzZg?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    }
+   ]
+  },
+  "097950": {
+   "score": 0,
+   "issues": [],
+   "evidence": {
+    "items": 0,
+    "issues": 0
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "동일인등출자계열회사와의상품ㆍ용역거래",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000437",
+     "l": "neu",
+     "dt": "12-14"
+    },
+    {
+     "k": "공시",
+     "t": "특수관계인과의내부거래",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000408",
+     "l": "neu",
+     "dt": "12-14"
+    },
+    {
+     "k": "뉴스",
+     "t": "CJ제일제당, 美 '비비고 김' 캠페인 조회수 5천만 회 돌파… '바삭함' 앞세워 현지 공략",
+     "d": "투어코리아",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FNzV1YWQyMXNndnBXcE9ldFVHSFoxTGJoazk3LXBzODNEU0hYR21nSTNiMUR0dEhNV21wZ0kzeVNRVUtyc1NSeFg5UkJpR1FhQ1dJOS1xNUEzeDcydlNlRk0yelVqUm5xRnJiUGlB?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "CJ제일제당 ‘비비고 김’, 北美 매출 30% 껑충",
+     "d": "한국금융경제신문",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EMXowTVZXM1FjMnJqRHZYN0V0ZXZZRkZIM3NCSGZMX19weWhDT3hCdE9JUlZpTGgwXy04X3VLSGhLOGRoc0VZb2x0LUV1d2JSck0wdUszZkRkQkx6YVI1NGlJeXFPMWFXaGU5NtIBcEFVX3lxTFBIeHZTN3c5Y3ZTaXJ2WFowQmp4R0tDekJEVGhLUTVzMms1ZTgwZ1VYMXJNangwZThycFpYX0dPQmpiTk16a1FVcnI1Wmp1MVp3T2dhMHZoNlhjT1hVaEtRMnVTMzdpM1BnSGxBZkpiaXc?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "CJ제일제당, K푸드 열풍 속 주가 '우하향'…'미국 경험·재무 전문가' 배치 승부수 통할까?",
+     "d": "잡포스트",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4aHp4aEkydW5MdkVKSU1ZbmJNelNDZjZLZzJOMXhuTnhsOUh0SmxRZ1dzbDdBbnM0ckxNMW1EV0NhZFVHSXAxdzNsZHYtVlI0R0ktRjVVMmRVMVRWU3NWWFF5V203VjlJOFQ3Rlln0gFyQVVfeXFMUFNRcXNFSi14THBQb2lTV29uUW1kaWdvajdKWUdTa0xGaGxrZjk0U1NqdWhkR1NtZ0FQcjZleWh6UkJSYzFIdk9lVjlNdExGVVhxc0p0S1BtY0NCRm9RT1BISDJCRmZicWdSQ202SW5UQjRn?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "[똑똑한유통] CJ제일제당 美 비비고 김 5000만뷰, KT&G 부산히든트랙…상미당홀딩스·맥도날드·정관장·NOL·하나투어",
+     "d": "에너지경제신문",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xUFVSdjhQYXpGb29mUjBaZDlOa004SE9PbkM5Z3haQnFncDZ4MjhKMkgzU3pZSGhaLWdQb1VaVG16SEY4aXVFMUtmZkFYWmhkRnppNkFmUEZ1NFk?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    }
+   ]
+  },
+  "138930": {
+   "score": -25,
+   "issues": [
+    "급락"
+   ],
+   "evidence": {
+    "items": 1,
+    "issues": 1
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "주주명부폐쇄기간또는기준일설정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800868",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "공시",
+     "t": "기타안내사항(안내공시)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800661",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "BNK금융 '부산·경남은행 통합' 검토에 지역사회 반발 확산",
+     "d": "메디컬투데이",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KNU0yVU03SF9OR1J4eFNnT1FkWExtNFUwWVo0R3dYTHktdGdfdGZFUUtoOHV5ME9pOHlJRVBkNTg3ZXl6ZmpidWpJNVZidm9GSF85MGhfdGVIX0tfUGM3Z3pwNkhhanZOY2U3Qw?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "자대위부터 BNK證까지…'메리츠맨' 잇단 중용",
+     "d": "서울경제TV",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sdEs5TVZTTlI2eDMyWFVNOTMxVXJyS0xLM2Jvb3d4ZVpTZTl3SHl3YUNNNkxyeDBkQnM1NnZqcGVMZzZWUld0aEp4WWpFYlZfQ1RRM1NpWmd6TmF0NG5MNGhxbjk?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "경남도의회, 경남·부산은행 합병 검토 중단 촉구···“창원 본점·독립경영 보장”",
+     "d": "경남탑뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pMFJHYnUzaTlHMVNyaGZWVlY1NVNUeFRiM0tZWExnamIzOUVBRThEWTRvMW5Na3FWRUVoUHQ2LVc3Y3gtT3Y2MUVTQVVoQnpyTHpqTkxOa3NLZVRtRVlCVmpGZjliRE5sRmfSAW5BVV95cUxNNjU2czFqYUtGdXhHbkd3d3BlQmNhbHhiUGwwWEMydGVQRkY0YUdWTkl1YTJUODIydmpwUXpBZkswRmlxTEpfcHRUOHBOa2JsV2s4YXlsd3Jra0g1ampsYTRqZmd3U3MyOGI4TnExQQ?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "하나증권 “은행주 6% 급락은 과민반응…카카오뱅크·BNK금융 최선호주”",
+     "d": "팝콘뉴스",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tV0x5YTRabVZzcVh6YXJtM1RlUm05MzhFUzBxUWJ3anJTM2NfRjRlcVZqTnVLZjQwOXl5OUJaZUFLbEJIVld2VkNjU0lHTmdVbTRhX3BNbU5yRXhQVDFGc2FGRFU1NDJJa1ZTTXpCNzBKZ9IBckFVX3lxTE4tV0x5YTRabVZzcVh6YXJtM1RlUm05MzhFUzBxUWJ3anJTM2NfRjRlcVZqTnVLZjQwOXl5OUJaZUFLbEJIVld2VkNjU0lHTmdVbTRhX3BNbU5yRXhQVDFGc2FGRFU1NDJJa1ZTTXpCNzBKZw?oc=5",
+     "l": "neg",
+     "dt": "12-14"
+    }
+   ]
+  },
+  "068270": {
+   "score": 75,
+   "issues": [
+    "수주",
+    "증설"
+   ],
+   "evidence": {
+    "items": 2,
     "issues": 2
    },
    "news": [
     {
      "k": "공시",
-     "t": "[기재정정]주요사항보고서(전환사채권발행결정)",
+     "t": "풍문또는보도에대한해명(미확정)",
      "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000394",
-     "l": "neg",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800501",
+     "l": "neu",
+     "dt": "12-14"
+    },
+    {
+     "k": "공시",
+     "t": "투자판단관련주요경영사항              (CTP6 SC(허쥬마 피하주사 제형) 유럽의약품청(EMA) 산하 약물사용자문위원회(CHMP) 판매 승인 권고 획득)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005",
+     "l": "neu",
+     "dt": "12-14"
+    },
+    {
+     "k": "뉴스",
+     "t": "셀트리온 옴리클로, 유럽 시장 점유율 30%…3분기 누적 매출 3205억원",
+     "d": "로이슈",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45LUhpUFJUdFpjSTZPRlJZdEVhTEtEd3hjaU9qVEpMSTJSbmZSTFZaNFJVM1Q2MG1Fb2dZUkZTcl9PNktMUXNsQm9NMXlucUw1QVQ2cGFtWXdldkV6SkI5YW5mb0lWRDlOcHF1N19ZSGJHN2REbFBDWkJn?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "[K-빅바이오 동행]⑤ 삼성·셀트리온, 국산기술에 후속 사업화 기회",
+     "d": "블로터",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pdTduUGhwS25leXViVkxLNDBkUmhsWjZiTmdHUWE2d0JyZnVVVmlESFJYUlZoVlFseEhaZ21lQ0o4TGVsdDU1VkREVW9yV2FwcktnbUFZQVpaWjIxZ0xvb3dXS0ZaOEpa0gFsQVVfeXFMUGtNZ09CaDZJb1R3UHc2ZGtreWFNZVFEVVY2elpEaHFIMU0zVFRUTEdGSWFWb0U2eWtZRVZRTFk5MDREa1Q4V2V3Nk80MW5IYWZxQ2k3N0ttVG9tRDJTcHA0MUYwcEpKTFp2Sm1X?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "인천 송도 바이오클러스터 생산시설 증설 주춤… 삼성바이오·셀트리온 “추진 계획 변함없어”",
+     "d": "중부일보",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMDNkSnotV2x1Y0VVSTYxUlpEWkJZMkhaY1l3RTVMSUtrVHhsb1RYbm1DWGtaZUgtRk94WGtQQ1JENzJoeGwwNjZNbDlSYmVCWWV4U3FoaWp1ZDgwNmxROVRwX1BOM3Y3NktNTDZmcw?oc=5",
+     "l": "pos",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "셀트리온, SC 전환 기술로 CDMO 확장…자체 제품 넘어 외부 수주 나선다",
+     "d": "더트래커",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nX3FUZWc1UlRoSU5RYjJMSVp6cWJVaEV5UHBLd0hHMVpKdjFfeWVUa1BSNDZlUm5ONzVOWWtqWnNRUDN6aVp3Wmg5Q0FYSDZsQlJid1VOVW0?oc=5",
+     "l": "pos",
+     "dt": "12-15"
+    }
+   ]
+  },
+  "259960": {
+   "score": 0,
+   "issues": [],
+   "evidence": {
+    "items": 0,
+    "issues": 0
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "특수관계인에대한출자",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000173",
+     "l": "neu",
      "dt": "12-02"
     },
     {
      "k": "공시",
-     "t": "[기재정정]주요사항보고서(전환사채권발행결정)",
+     "t": "유형자산취득결정",
      "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000387",
-     "l": "neg",
-     "dt": "12-02"
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800559",
+     "l": "neu",
+     "dt": "12-01"
     },
     {
      "k": "공시",
-     "t": "[첨부정정]주요사항보고서(회사합병결정)",
+     "t": "타법인주식및출자증권취득결정",
      "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000406",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800529",
      "l": "neu",
-     "dt": "12-02"
+     "dt": "12-01"
     },
     {
      "k": "뉴스",
-     "t": "공정위, '청주-제주 좌석 유지의무' 어긴 진에어에 107억 이행강제금",
-     "d": "머니투데이",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5teWNFOVBWUW84Ql9jTjJWemVpUmw2TV81cll6Z09uN3VMNlNQSDRzUnJZZ3JwODFhUjRkR2FMaDYwZmJhOVJra0laSHBYVERLT2F4UG5WUUNvcnVMLUIwLXJKdUI1Zk5zVUMyMdIBckFVX3lxTFBHUzVHaUd1WmdPZVJRZ3IyMDVveThvQzhVdHNKaHN1SkFGSkF3VzdkMlB3MFlCQ0xPWUxhLUVPSUFwcHJ2QVJ3SjdRLXd5cTdtRU9Hc1pFZGFJdzgzN2pCYk14MDc3LVd1ZWI0UTVQR1M2QQ?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "대한항공에 흡수합병 임박.. 대한민국 풀 서비스 캐리어 아시아나항공, 역사 속으로 사라진다",
-     "d": "ACROFAN",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RWmxfRERiYVVoV0F3MUNHbVJGZVR3bm1wZ0FoalBMbVZhbk5sOHdkQnB0MG9wNkFrV01IdWtkRjNnTEdLcUQ4a3AwdnhCeVhrQV9veUVPWmZET0U?oc=5",
+     "t": "게임 개발비 1000억원 시대…게임사 운명 '자본력·장수 IP'가 가르나",
+     "d": "폴리뉴스 Polinews",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqdFNaVDhvWnBINV9oOTlmdVgtaTZzU0pfdnlXNWxxUjJZN0xGa3lQTUc1QkpWZTNFVkhxLVY5RWg2ZmVZQU94ZDBCTnJkZG52NFR6cGJ3NU9jWmpOQU82LTZFWmJMV0w0WFk2OVpB?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "공정위, 진에어에 이행강제금 107억원…청주~제주 좌석 유지 의무 위반",
-     "d": "뉴시스",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XVUJ3OFFEcnJsbVczeXkyYUY2TC1FNjJxMURYYWpaRzM5OUJzblljQVE4MG01dlRWVDVOcnE0Q1pQQ2Q2RG9KMDV0NVVNNm5wemhHM1hxb2Y1OUVudGNHQdIBeEFVX3lxTFA4N1pGYTZDZkJRdXlYOHhOekxVMGlrQjFIYnhZMjJxbkd1ancxTVE2YnNCRzA1OXFiTzE0VmlNUnd4elZITk9yUmo1Wi1LVlNEYTJPSjdkbkU5NTBKSzVoOVhiS1R3V0JqTF84SENYd1RJRVRtVGhhQQ?oc=5",
+     "t": "기부부터 재능봉사…크래프톤, 임직원 참여형 사회공헌 확대",
+     "d": "파이낸셜뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMTNxbTlQSlVpY2lnVVpXTFZ1ZG1WZm5QRlV3bnJPNmszd3MyNmM4aGlUUExRWWpDVjBuWXhfZEVOa3psUkZ6ZjFsTnRzN3lNRGVXYnlLVFJsUQ?oc=5",
      "l": "neu",
      "dt": "12-15"
     },
     {
      "k": "뉴스",
-     "t": "유상증자 두고 창업주와 갈등... 경찰, ‘아시아나 화물 인수’ 에어제타 경영진 수사",
-     "d": "조선일보",
-     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdTh6czBXQVVhaGZiU2cwSzZLNlpZYlYzbFQtSHJnOVBvRTRnc3RRc2I4ajhKWFZfOEhiQTltYjlIMktXOUhhdk1MR2UtcklBMTBfbFRMekVFU1MtdllUeGhFS2NVeFJOWXlFR3R5YjR6c29RenVmQWt3dHBkLWFhMjJ6U0ZQQQ?oc=5",
+     "t": "알토스벤처스, 30주년 다큐 공개…토스·배민·크래프톤·로블록스 창업자 출연",
+     "d": "블로터",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NclM2NkFlQ01OR3lzVjFsTk9zUHFXTElySWFWclVwYmxhZ0c5bkJoeUdnbWNrVjVmY00wSHUwalFjdUFJQzNFdHZQcjNRWWdnNXZlU01EVlE3cmMwZGctU2pFbko1NE1k0gFsQVVfeXFMTjJ0cTA2YnVkZU96aHNQaVk3VzU1Ui10OWNXX2Y5SkFTQUREU0tJTnR4MnJMZmpOWHFGQ3FhemtYOFZZMFpJVzFuRVVBcTY1a1FUSkV0c2ttX1NKdWNaRWQtWGh6VnZ4OGdQZUpF?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "크래프톤 주가 3,000원 하락 후 장마감",
+     "d": "아시아뉴스통신",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10VkowX1pNOWZiYzJDRmlLX1VOLWxUb0JjZWRFTnYwNlN0R21EaXN6NlVuaVN3QUhmb2RVODVkV3VfUy1PbmVQMEdOeDZxQktxaTZ0bHV4RGV6dFBG?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    }
+   ]
+  },
+  "021240": {
+   "score": 0,
+   "issues": [],
+   "evidence": {
+    "items": 0,
+    "issues": 0
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "타인에대한채무보증결정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800985",
+     "l": "neu",
+     "dt": "12-10"
+    },
+    {
+     "k": "공시",
+     "t": "타인에대한채무보증결정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800971",
+     "l": "neu",
+     "dt": "12-10"
+    },
+    {
+     "k": "공시",
+     "t": "타인에대한채무보증결정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800955",
+     "l": "neu",
+     "dt": "12-10"
+    },
+    {
+     "k": "뉴스",
+     "t": "코웨이, 이름·전화번호부터 카드정보까지… 7만 8000명 개인정보 유출?",
+     "d": "금강일보",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfbmdydGQybDFNOUZrbmhUbkRKUkZsOXV6QTh2bmpKWUg0T0xUem9pbDBaZEhaQ2JfXzJ3RjJmcHRHRXhGT0ZCWW5rM3JiT2RxeXlpZUlfTmFSTWJXd3Vrd2k4X2R2bkh4bWc?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "코웨이, 서비스매니저 노조와 임단협 체결… 5년 연속 무분규 타결",
+     "d": "비즈트리뷴",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZTjltT092NVRCeW40em1PWDNGcGlKYkJ3V3djVENacDR2WGRNVEs1cURGd0h5OERDR3E0WHhkZWMxMC1fbUZGWkRLYXdKT2s3a2VzTnNPUmMxTGFQQmtERHAwa1VBekFCLVJtVDA5Y1U?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "코웨이, 5년 연속 무분규 임단협 체결",
+     "d": "파이낸셜뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BdWZnTThFb1N4OFR5RnI5dHRXMFdIUGo5UFNYQzJRZWY0dTJOU2NUQnNjamtwdTdFR0RmVnU1NERSRFRqVktWUjh4Tm5qaWV4YjFNZ0dLLWVEUQ?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "코웨이, 서비스매니저 노조와 임단협 체결",
+     "d": "한국금융경제신문",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0bmJGRm9lMkRjMGdzVWQzNXRnLUVaNURZcGY0TFJBa1p6UFlsWm1KUVJOQlI5M3FNVTlCdGpfQUhBeUlCNUZKUVVfSDhucVNoaEhFWUs3WF81TUZZN25RZ0tUM0ZpamxrNzlfTtIBcEFVX3lxTE83M3R5WWxNbVducFB3SDk0UFFaQm9ad3ZpM2I3V2dPXzVYNTZzWl95Mmh0bWtZTDBiUDQ4d0NrYkJ6dEJ3dzQ0MXNwRW1reFcyWkpjNDZ5Mk1PQjd0eWFjLWN4X1dPczBmbFRjWmRuNTI?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    }
+   ]
+  },
+  "215200": {
+   "score": 0,
+   "issues": [],
+   "evidence": {
+    "items": 0,
+    "issues": 0
+   },
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "엘리하이, 신규 TV 광고 온에어 및 이벤트 진행",
+     "d": "마이데일리",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4ZDZycDZxR252cW5FM3ZQbllSTnlKWUhmSU5SZmh6SkNiSno5bkctZk1XREM0UE5HRGdQVU5HM3dmTzA4b0tqOXlRZnhBcDV2VDg3R3VuT0FWbzZCajBPeg?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "'수능 정시 합격선' 기관마다 점수 차이 엇갈려...반도체 학과는 최대 7점 차",
+     "d": "시사뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xS0paWHktUGU2VVZaNTg5b0tGblNWVlY1QUd4X1NLem9MLXBaaGJzSXJNZVJzTDY4YXlLTVA2bXA1YXJQUGt1dmFrcC1mZktobnhQM0ZSSDc2OVZHU2s5b240OA?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "2026년 11월 교육서비스 상장기업 브랜드평판 1위",
+     "d": "한국기업평판연구소 브랜드평판지수",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UakdGbWpDeVFrU0tpMW5rT3VnTWpDNlplWTlsSkQtUmNmMTNqd3hnbmlwb3QwRjRlazFjcjd3SUlqUTFkVmlGUFlBTUVDZG1jYW50cHhBZTNvUXRaaEZwVUxSNUlmdDVP?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "메가스터디교육 엘리하이, 학생 투표로 뽑힌 ‘하이쌤 오디션’ 수상 강사… 국어 홍순기·영어 김서영 영입",
+     "d": "www.dt.co.kr",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qOXU1WmpPTERJTDI2UFMtQUNOUmlFak9KTlJaRTkxbE15OUVFbF9qblpNdnpicnUtakFfUzhVVE1KTjRrOHh0dUk3VW5Mdw?oc=5",
+     "l": "neu",
+     "dt": "12-14"
+    }
+   ]
+  },
+  "016360": {
+   "score": -31,
+   "issues": [
+    "제재"
+   ],
+   "evidence": {
+    "items": 2,
+    "issues": 1
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "증권발행실적보고서",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000221",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "공시",
+     "t": "증권발행실적보고서",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000471",
+     "l": "neu",
+     "dt": "12-14"
+    },
+    {
+     "k": "공시",
+     "t": "투자설명서(일괄신고)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000316",
+     "l": "neu",
+     "dt": "12-11"
+    },
+    {
+     "k": "뉴스",
+     "t": "삼성증권, 신규 고객에 투자지원금 2만원",
+     "d": "한국금융경제신문",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iTXpFbE5pZGNMNm1hMFNEektlaS1sa0dES2JQLWFsdExNWkx6d2s3YzJXdldSUmdDVUV3UTJJZmhzcWYxX3c1aXU1QU02U25LREtiUko3UlN4OXB4MXlWeVhjY1lHU2FLcy1WbtIBcEFVX3lxTE9IQU9oT29mRHBNSGstQVdoSlNERGhlVGQ5NHRTbHI1cmJQQUxwTXlzQjRpOGNZY2t1bjRCbmRwdGFtdmo0MG5lUm9KYWxHZ3hvSXg5WEwzMzAteERkLXdGMm5fdEp3OHI5MXNuNlJ0X2Y?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "[증권 NOW] 삼성증권·키움증권·대신증권·LS증권",
+     "d": "위키리크스한국",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LMldjOVh2SjdiNUh2Y0VUc1BDdkpBbHlRQjNfWWVTYXFWbHBrTTRVbTY2YURTYWU1YUdVaklOaXZQeFRJMklqbERzbzVub0stODlfTmIwWXVVUFNIR1RKbnZ2MmJVazNHNU9KNkZUWEU?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "'삼성증권도 한전도 뚫렸는데'…쿠팡 제재 형평성 논란 다시 고개",
+     "d": "테크M",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53LVRPSHZSb2VyNG41SnNjU1pDUV9KcGc1clBRa0VfRU1pOU9IWldrTjdVUF9VQnhJeHYyd0pCbTRQZUNsTmlnNzBTcFVQX0lNTXlST3QxQmFtVEtYN1gxOUNObFFQUdIBakFVX3lxTE9fU2ZyQ2k2TE1IbGZfdVBpVFZHTUJ0cjNXYkQ4ZkpPY0tCeGltTkNnU1NmMmZnc1B0MUlLV3BVTzF2U0tsem84Mm0tNFRYbFhzd1JROHJDWU96SU92ZnBHc0lvWXFKMnRoV3c?oc=5",
      "l": "neg",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "한투·삼성 등 6곳, 1.6조 제재 한 달 만…'퇴직연금 수익률 담합 의혹' 공정위 칼끝",
+     "d": "잡포스트",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zWm5ZSnJFbzhxYUFHbktXczlBbnlEUEgxTHBEZWdLQmlGS2JfaXNJakMxUkVFY1M5dUdJVlhRUHZNbW9uM3lwRjhLQnREd1RTSTAzQzMxc0p4YWk2ZTN1LWFtVW1rbnYtYUpCa05HYzNkd9IBckFVX3lxTE1zWm5ZSnJFbzhxYUFHbktXczlBbnlEUEgxTHBEZWdLQmlGS2JfaXNJakMxUkVFY1M5dUdJVlhRUHZNbW9uM3lwRjhLQnREd1RTSTAzQzMxc0p4YWk2ZTN1LWFtVW1rbnYtYUpCa05HYzNkdw?oc=5",
+     "l": "neg",
+     "dt": "12-14"
+    }
+   ]
+  },
+  "012750": {
+   "score": -38,
+   "issues": [
+    "소송"
+   ],
+   "evidence": {
+    "items": 1,
+    "issues": 1
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "소송등의제기ㆍ신청(경영권분쟁소송)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801349",
+     "l": "neg",
+     "dt": "12-11"
+    },
+    {
+     "k": "뉴스",
+     "t": "반토막 난 ‘삼전닉스’ 지금 살까?…전문가가 주목한 ‘바닥’은",
+     "d": "이데일리",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ3JSNHduRHBSaVJZWVVMUXJMeTNGWGIxa2FmM1dQelBURjF5T2tFLThzZU1FbWNiVVBsNXlhTDdzLURXQlAyTEZoT28yZnZEMXZrbWluN1Q2WkwzcC1EcTZmMHFaaFR2VldEUFpudVRqT3lfWXdrUkZWa1JWSGJKSg?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "지금은 사지 마세요…삼성전자·SK하이닉스, 내년 상반기 전망 나왔다",
+     "d": "위키트리",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQ1NoNzFsa2VlZ1lEdkRPTEJDNktJeVRkaS1IM2VGN0otdE1wNmdtekJ6c2tweW16c2M3cTN5UXcySzNSNW9ybktRbUhiTUU0ZE5iWHhB?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "에스원, 4500억원 규모 자사주 취득 결정에 강세",
+     "d": "TradingView",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RYXViRkYwWlpHQnBmbGQ5UnpyMlh4bTZtVXhmdktkNS1Vblg2UV95a29ENUM0SEJLLV9qaWhFYzhrTnNVa3ZqdWNxUDExN2gyRUZvS0VSUU9GXy1fSEdVclZKMGE5Nl9I?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "단기 급등 피로감에 CCTV·생체인식 조정…매수 타이밍 노릴 변수는?",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiZkYzNVlDU2FmZE8ybTZOWVlyT2NSSUZxQ0FZLXlwa2d0T2RwY3RUaTlKWGJXd3ZNUjRtSUJBdWxqNHpOaDZBNklnLWNHUWdJOFRyUG5yVTBiWWdEZC1HaG5ibGd0U3k0UzRpNFZhQ3F1WDDSAXdBVV95cUxOSFprTlE2NUdzQ2FtVlE2RGlCMzJGdXJELU9zUm0yVWpvV08tTDhEODJpcVRWSkFoV0tTdGREaWlfVmJDTVVxLVNoY2JwcENCVURJR2I2Zm5GUDVpRDNnZUdsWm9mdllrbFN1RC11LVZsb0tnRWtmVQ?oc=5",
+     "l": "neu",
      "dt": "12-15"
     }
    ]
@@ -1564,70 +1492,113 @@
     }
    ]
   },
-  "029780": {
-   "score": -25,
+  "020560": {
+   "score": -97,
    "issues": [
-    "제재"
+    "유상증자",
+    "자금조달"
    ],
    "evidence": {
-    "items": 1,
-    "issues": 1
+    "items": 3,
+    "issues": 2
    },
    "news": [
     {
      "k": "공시",
-     "t": "증권발행실적보고서",
+     "t": "[기재정정]주요사항보고서(전환사채권발행결정)",
      "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000719",
-     "l": "neu",
-     "dt": "12-10"
-    },
-    {
-     "k": "공시",
-     "t": "투자설명서(일괄신고)",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000387",
-     "l": "neu",
-     "dt": "12-09"
-    },
-    {
-     "k": "공시",
-     "t": "일괄신고추가서류",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000367",
-     "l": "neu",
-     "dt": "12-09"
-    },
-    {
-     "k": "뉴스",
-     "t": "농협·SC銀, 미래에셋·KB證 등 금융소비자 보호 '미흡' 등급",
-     "d": "파이낸셜뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jTlVfb2V5SUR1d2Fjdy14R1dVLVh3b0VwRGNwd0ZyRHhwaXFKN19vS2pxOEJGWnZJU01ySmRNZjRfVUhRTUNxeWxwX19LV2FCdjAxOEtZNEVodw?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "금감원 \"소비자보호 미흡 9곳\"…ELS 불완전판매로 6곳 강등",
-     "d": "중앙이코노미뉴스",
-     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yNnQtRk1veTQtd3ZnNmNybWM1dS1FWXdwSnBOamVGRTFVV0pGUUI1ajJPMlVhR3RlUDFEM1IxbEVKMDg2Q1dMQnNhUkZ4eF84eERhOXhJbE5QeFJQZ1JocVZ0NndPTzVjanZFMWFkZXNmdw?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "카카오페이·토스증권 소비자보호 첫 성적표 ‘미흡’…DB생명·삼성카드 등 4곳 ‘양호’",
-     "d": "SR타임스",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04dUxDSXJ0ZFdUcjlDN2FVRjVMbFByN2QwZ1NQaFBkWGFDSlN3NV9zcy0tZGhVSnNBRkREVE5IaXVfMTE2NkxXRVZOb1paMW9ucXdRZ2RoUUtuek1rcW5zWEhqdTB1QjJu0gFrQVVfeXFMTlN1ZFZlLWRYakJfdU1TQzlPa1ZvQklfNkZ1RkZuejl3NVp4T1JmT3hKQ0lFMEo5Mm1leDZ4MGxBa3cxV1BqTmQybVIxTzItMWkxLVFjdUJPRmhvYlFaTnA5dDFqU24wXzJRcmM?oc=5",
-     "l": "neu",
-     "dt": "12-15"
-    },
-    {
-     "k": "뉴스",
-     "t": "ELS 제재 여파에 은행·증권 등 9개사 소비자보호 등급 '미흡'",
-     "d": "뉴시스",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sLUx6cnlFaXFQVEpxazQ2ZEk2eFRBZG9rUkh5eC1FYXhHOGhaWHExY3JNd1RrZXNWUldMQ0lUWWNFc2lBdkpoZXRQY2tIdXhqWm5OaGFNbjlzUWR0ZEVSMNIBeEFVX3lxTE1vZWJXNkdKdVhocTM1S2JDU0R0UHpMSHZXd2EycnBIeEU3blN2SUh4SGR5Mzc5T2JqS0l1X3daYXFKUlhuTDBIZXhBWm14RzJWV240NXZabDFoeWFYYVlkNUI2WjZkX0hEeXpjWlZuWkI0a25fWHVPcA?oc=5",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000394",
      "l": "neg",
+     "dt": "12-02"
+    },
+    {
+     "k": "공시",
+     "t": "[기재정정]주요사항보고서(전환사채권발행결정)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000387",
+     "l": "neg",
+     "dt": "12-02"
+    },
+    {
+     "k": "공시",
+     "t": "[첨부정정]주요사항보고서(회사합병결정)",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000406",
+     "l": "neu",
+     "dt": "12-02"
+    },
+    {
+     "k": "뉴스",
+     "t": "아시아나 16일 독자 운항 종료…17일 통합 대한항공 출범",
+     "d": "재경일보",
+     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvVVpheF80UTFrRGN2NmVrTzlvY0pnaXZGanM5QVpZbjZsM1ZEVU9MdkJtM2J1X2Z0eDlTZXRfWHN1ZVdDZk5YM2Q3OA?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "[만물상] 아시아나 색동 날개, 수고했습니다",
+     "d": "조선일보",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOanZmSGFCQ2J0aGZrZFc3ek1VeG1oX0ZhbDNBSEJmMHB3MUNPRFkxdDEzMGJvM2tBX0RUbWNyM1Z3eWpuZjZYdWkwbUJoMXRjb1hKcWFVNlh0Zno1TzhQWE5hb2RNLUVEQ1ZGTkFuZk9XaGpObV9SeThHazR3cm1ZRXE3VWxNbjg?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "38년 날개 접는 아시아나 항공",
+     "d": "국제신문",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGc0YmhYYno0amRMLXpHbjI4R2V3QVpNSGszakQ0WC1qVFVka0ZVSURoRGQ3UjEyaHFGZnE5YVlYZGJKSHhYaERyNU53WFpVZGVBbkRHT1NtOV8tVEdyS1Fhakg1OFRzZndEY0NPRUs0cXRGZ3pPbk8xcldIcXk3UUwxSE1NYlpjMVJTWUx3?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "유상증자 두고 창업주와 갈등... 경찰, ‘아시아나 화물 인수’ 에어제타 경영진 수사",
+     "d": "조선일보",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdTh6czBXQVVhaGZiU2cwSzZLNlpZYlYzbFQtSHJnOVBvRTRnc3RRc2I4ajhKWFZfOEhiQTltYjlIMktXOUhhdk1MR2UtcklBMTBfbFRMekVFU1MtdllUeGhFS2NVeFJOWXlFR3R5YjR6c29RenVmQWt3dHBkLWFhMjJ6U0ZQQQ?oc=5",
+     "l": "neg",
+     "dt": "12-15"
+    }
+   ]
+  },
+  "059090": {
+   "score": 0,
+   "issues": [],
+   "evidence": {
+    "items": 0,
+    "issues": 0
+   },
+   "news": [
+    {
+     "k": "뉴스",
+     "t": "우지원, 둘째 딸 한예종 합격…'미코 진' 첫째 딸 이어 '경사'",
+     "d": "머니투데이",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04VnZfS05kNUlCczZ3bVhMOEp5NWxndzVkU19wQVhqVU9zUTZ4VUJZX3JhZDJJMU5FcjVZMEhiNkpQUGJIUzBmZlBHNzNwdUxRMW04RFBtRGtjVzFocFRvZVJQaDB1bHV4RG9vNDZNamRocWPSAXhBVV95cUxQWTlFV2g1ZGNwMWNhanpEUXdiekxnNDhSWGJrOG11SmJrVVdic0ZhNW9obFE3WGd2WU9tOVVNeTdzTmZhYjNacGtWUTBGNUxDamZkWHo0X0pScFJJaXpwNV9FcUlUZHFSa1VCbS1oVWw4VGJ2WEVqWm8?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "\"자식농사 대박\" 우지원, 첫째 딸 미코 眞 이어 둘째 딸 한예종 합격",
+     "d": "티브이데일리",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZazRabHJBM1N1SC1fSGN0Qk9Qc2dlREVoTGRLZDJGS3M0eFZmaTJ2Qkw0eUg3OUJMU3QyQ1Rlb2xuamJ1Nlpuc0N2UUJLMTVsUm1RODhOazZYSXB3UGMyR21lZFBZUF9JZ0Rj?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "우지원 두딸 대박 경사..서윤 미코眞→나윤 한예종 합격 \"눈물겹다\"[스타이슈]",
+     "d": "스타뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0V0t4TDZqVzByYkMyOG83UGxsYkdPZkV1Y1NFR012clJSMXhxY3ltY2FzWnNYN0tOVkhtblB2Zkc5b3VNdFFQdjZYSGhENGlfQ0lSOE12VWROOUVRal9ad09oYU9uaU5Xa0w0aHhiYkRYSjA?oc=5",
+     "l": "neu",
+     "dt": "12-15"
+    },
+    {
+     "k": "뉴스",
+     "t": "미코 주가 하락 중",
+     "d": "아시아뉴스통신",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uVVZJVWdkdVZQeFZ5cElVUTdwdGRVRjNNN0hZOTlReEh6M0htTENqVl9CbXdjU2Ezc2hoSFl4OWY2WXFIWkhXU01qLU1GcHg1LVZaajB2bEZHR0d3Zk5vNmhxYWtaR1pucHZYVVpOWTlNTDY5?oc=5",
+     "l": "neu",
      "dt": "12-15"
     }
    ]
