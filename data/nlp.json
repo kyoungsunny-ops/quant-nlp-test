@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-19 02:40",
+  "generated_at": "2026-12-19 04:39",
   "analysis_date": "2026-12-18",
   "method": "키워드 규칙 v2 (이슈별 대표 점수 + 반복 근거 1건당 25% 가산·최대 1.5배, 공시 1.5배, 점수 = 합 x 25, 범위 -100~100)",
   "rules_version": 2,
@@ -331,14 +331,15 @@
    ]
   },
   "226950": {
-   "score": -88,
+   "score": -100,
    "issues": [
     "유상증자",
+    "급락",
     "증설"
    ],
    "evidence": {
-    "items": 4,
-    "issues": 2
+    "items": 5,
+    "issues": 3
    },
    "news": [
     {
@@ -375,17 +376,17 @@
     },
     {
      "k": "뉴스",
-     "t": "[주간 코스닥 기관] 바이오·반도체 샀다…레인보우로보틱스는 폭풍 매도",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wN0E3SV94ajFLQkQ1VlNPY1FPNHk5ZUFCd0JVV0k2TEFGTXpZa1VqeFM3VWd5NDEyanJxXzZ6YWtoRTV5NTRTdjRmYUZCMFpfb28yRXNfd2RJSkVrSW5IQ0hUQmdONlBiZHdvMlZPU2ZtQWvSAXdBVV95cUxOVnltVl9ncFRUNGxnUWdSemVROVlMMnVoVzFsbzZMNzU1MlZzM05QTEo5ejZsU2dWa0dTSTlQOUkzMGd5cG1NR1pncVpZYUNRS1VsN1dfLWEtWU9HVmZUTW5mMWttZUZDdXZoVExibzFOa1dVX0ctUQ?oc=5",
-     "l": "neu",
-     "dt": "12-18"
-    },
-    {
-     "k": "뉴스",
      "t": "올릭스, 405억원 규모 전환우선주 제3자배정 유상증자 결정",
      "d": "베타뉴스",
      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zT21YR25GM2s1cDY3WjNNYUJhbzZhaEZWTkNTNmZBei1vSnBYMFJ0SXB6el9odHRGOEg5MzY2djhLVGRjV2tFaVpWc1otc1RnRFRoWW01anFMR2VkUnFZNXhVNm0?oc=5",
+     "l": "neg",
+     "dt": "12-16"
+    },
+    {
+     "k": "뉴스",
+     "t": "[주식] 코스닥 하락에 바이오株 약세...케어젠 10% 급락",
+     "d": "히트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kTlpLcXE5MlF1X2VaYl9iVTREUk5OOVZhbTlqSlUyVjctS0h1cXRXOXYtUXBSdkJUVTRKWk5peUpua1lXQzZxWmFxaE9qM0J4dVcycXlfMWtjcmNRamR4N3VfeGc2NDFiOVN3?oc=5",
      "l": "neg",
      "dt": "12-16"
     },
@@ -629,7 +630,7 @@
      "k": "뉴스",
      "t": "현대모비스, 램프 사업 분할 강행에 6% 급등…1.6조 자사주 소각 기대[코주부]",
      "d": "서울경제",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YZVRmRDZzaVlCWC1HeUUtNm9sNkhQb1g5WGNxdlU4ZHJiUXk0bTBmeVRmUGFlSDlBSVNFaVRiUDBORWpWazdwakJxTzloeW4tOFHSAVNBVV95cUxPRTZVdzItSjEzMDdwU0FnY2RZcUFsN3AtZ2RDLXNsVnpuVWQ4NDBaNTNIMzh0ZWJ2VlJpMmVyZFN0U1NYVjJ0aHFxSWd0dGVIOUZQVQ?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FNlV3Mi1KMTMwN3BTQWdjZFlxQWw3cC1nZEMtc2xWem5VZDg0MFo1M0gzOHRlYnZWUmkyZXJkU3RTU1hWMnRocXFJZ3R0ZUg5RlBV0gFTQVVfeXFMT0U2VXcyLUoxMzA3cFNBZ2NkWXFBbDdwLWdkQy1zbFZ6blVkODQwWjUzSDM4dGVidlZSaTJlcmRTdFNTWFYydGhxcUlndHRlSDlGUFU?oc=5",
      "l": "pos",
      "dt": "12-18"
     },
@@ -682,6 +683,66 @@
      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54OXlTakI1MTJZUFpiWVQ5YnJ1ZmctOUxmSnBmdHhkdFc3S2FJWk1mVnBXd05TQU00eXJlSHF5czZDY1pBWU9iSHhoejBCR1BjWWthNlFFVnU2LWFaVk5TbFhVM25sZUx5ZVg3eDBrenIzOGc?oc=5",
      "l": "neu",
      "dt": "12-18"
+    }
+   ]
+  },
+  "281740": {
+   "score": -50,
+   "issues": [
+    "거래정지"
+   ],
+   "evidence": {
+    "items": 1,
+    "issues": 1
+   },
+   "news": [
+    {
+     "k": "공시",
+     "t": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901446",
+     "l": "neu",
+     "dt": "12-16"
+    },
+    {
+     "k": "공시",
+     "t": "주주명부폐쇄기간또는기준일설정",
+     "d": "",
+     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901433",
+     "l": "neu",
+     "dt": "12-16"
+    },
+    {
+     "k": "뉴스",
+     "t": "[주간 코스닥 외국인] 심텍·주성엔지니어링 담은 외국인…로보티즈는 왜 팔았나",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51Q3RZcGcwNDBMeEVFdFdJRnRmdnhyVEhzanVRRzJLT0poc25zZkN5eUNCNjBoT2EyYWI5LWR1THpyS3pmREVyTHVIcjF5cjNETDJMaHZqYVRZakZnMFdXV3VUamFITlRvdkVhVEhERU9pTHfSAXdBVV95cUxNam9fUVdKdjBXVXMwbmNoUDZJSTlYdnQwOVV4ZXRvaTg5SnduR2lnVGNhTmdMQjVaTDZocE1qSEswSzhNZ215TDNLSFc4SVRqOVJ5cWo3TVRydFlvTzVLenBGTEJNMnNFMkdJeXlCSFF2WnJHUS1paw?oc=5",
+     "l": "neu",
+     "dt": "12-18"
+    },
+    {
+     "k": "뉴스",
+     "t": "식각·증착 밸류체인 연쇄 점화... 고부가 기판·재료주 추격 매수 가능할까",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xQkc1eHh1MGFZRmxlcDVRdGZFRzRNNm1admNlMDV4ZU5rTkNuak1jaFZNQjhPOS1Xc2hsLWZIVVRxUjdDMjZEX2tjTWpnNGJ4ak1jYU8tZy1ldEN5WVUyMC1vQlJZMHNIR2t1UWUzNm9lRkXSAXdBVV95cUxNRXRySkM3U1RhWHhQZ2pTR3JwS1dnVnUyT3hBdHExMjI3M0VMOXQ2LXRrQUlNQ0lqeTluSHFITWhGUlNPODZ6YjRZWDNpeXh3NnJocHdJV1pJVWRqTGMwMmxsVVZ0Q2FLSTQ0RTVib1U5VTZEYWpFUQ?oc=5",
+     "l": "neu",
+     "dt": "12-18"
+    },
+    {
+     "k": "뉴스",
+     "t": "[서울데이터랩] 코스닥, 장 초반 1% 안팎 반등…반도체·로봇주 강세에 739.97",
+     "d": "www.twig24.com",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5eDJlNjJIb2tNZ3VaTU4wOTF5bzZZZ1FYSHRaMTctV0JoLWNjWEJmOHM2SklSaXExWGxWNWMzMjBmdzVJUHcxcmc4aXc2V1ZiTU9JSE9oMUV5QXo1aVZYb0c3Yw?oc=5",
+     "l": "neu",
+     "dt": "12-17"
+    },
+    {
+     "k": "뉴스",
+     "t": "[공시] 애니메디솔루션·썸에이지 '거래정지', 에이전트AI '거래정지 예고' 등...52건",
+     "d": "뉴스티앤티",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xaGRKVDhXOUYyUFpVS2MtcnRFdzBOaUExb1F1Ym9EYlZRZzhTanF0SXVCNk1DWmM2b3dQYXlyN3hqZE9NRWFyQXVPejBlWF9JcXVZd09MSEo0TU14WXNiaG9KRVNCRzFrZUE?oc=5",
+     "l": "neg",
+     "dt": "12-16"
     }
    ]
   },
@@ -748,66 +809,6 @@
      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fMkdQa3Z3RThrbXdnTFZzV2lQdzJlZ1NtZUJDOXpJWFZHOVhGYTZqbURxS1F2UV9jZFJvejhuZlVrQkRCU2ZuTHc1cTlIbUs2Z1E?oc=5",
      "l": "neu",
      "dt": "12-18"
-    }
-   ]
-  },
-  "281740": {
-   "score": -50,
-   "issues": [
-    "거래정지"
-   ],
-   "evidence": {
-    "items": 1,
-    "issues": 1
-   },
-   "news": [
-    {
-     "k": "공시",
-     "t": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901446",
-     "l": "neu",
-     "dt": "12-16"
-    },
-    {
-     "k": "공시",
-     "t": "주주명부폐쇄기간또는기준일설정",
-     "d": "",
-     "u": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901433",
-     "l": "neu",
-     "dt": "12-16"
-    },
-    {
-     "k": "뉴스",
-     "t": "[주간 코스닥 외국인] 심텍·주성엔지니어링 담은 외국인…로보티즈는 왜 팔았나",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51Q3RZcGcwNDBMeEVFdFdJRnRmdnhyVEhzanVRRzJLT0poc25zZkN5eUNCNjBoT2EyYWI5LWR1THpyS3pmREVyTHVIcjF5cjNETDJMaHZqYVRZakZnMFdXV3VUamFITlRvdkVhVEhERU9pTHfSAXdBVV95cUxNam9fUVdKdjBXVXMwbmNoUDZJSTlYdnQwOVV4ZXRvaTg5SnduR2lnVGNhTmdMQjVaTDZocE1qSEswSzhNZ215TDNLSFc4SVRqOVJ5cWo3TVRydFlvTzVLenBGTEJNMnNFMkdJeXlCSFF2WnJHUS1paw?oc=5",
-     "l": "neu",
-     "dt": "12-18"
-    },
-    {
-     "k": "뉴스",
-     "t": "식각·증착 밸류체인 연쇄 점화... 고부가 기판·재료주 추격 매수 가능할까",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xQkc1eHh1MGFZRmxlcDVRdGZFRzRNNm1admNlMDV4ZU5rTkNuak1jaFZNQjhPOS1Xc2hsLWZIVVRxUjdDMjZEX2tjTWpnNGJ4ak1jYU8tZy1ldEN5WVUyMC1vQlJZMHNIR2t1UWUzNm9lRkXSAXdBVV95cUxNRXRySkM3U1RhWHhQZ2pTR3JwS1dnVnUyT3hBdHExMjI3M0VMOXQ2LXRrQUlNQ0lqeTluSHFITWhGUlNPODZ6YjRZWDNpeXh3NnJocHdJV1pJVWRqTGMwMmxsVVZ0Q2FLSTQ0RTVib1U5VTZEYWpFUQ?oc=5",
-     "l": "neu",
-     "dt": "12-18"
-    },
-    {
-     "k": "뉴스",
-     "t": "[서울데이터랩] 코스닥, 장 초반 1% 안팎 반등…반도체·로봇주 강세에 739.97",
-     "d": "www.twig24.com",
-     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5eDJlNjJIb2tNZ3VaTU4wOTF5bzZZZ1FYSHRaMTctV0JoLWNjWEJmOHM2SklSaXExWGxWNWMzMjBmdzVJUHcxcmc4aXc2V1ZiTU9JSE9oMUV5QXo1aVZYb0c3Yw?oc=5",
-     "l": "neu",
-     "dt": "12-17"
-    },
-    {
-     "k": "뉴스",
-     "t": "[공시] 애니메디솔루션·썸에이지 '거래정지', 에이전트AI '거래정지 예고' 등...52건",
-     "d": "뉴스티앤티",
-     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xaGRKVDhXOUYyUFpVS2MtcnRFdzBOaUExb1F1Ym9EYlZRZzhTanF0SXVCNk1DWmM2b3dQYXlyN3hqZE9NRWFyQXVPejBlWF9JcXVZd09MSEo0TU14WXNiaG9KRVNCRzFrZUE?oc=5",
-     "l": "neg",
-     "dt": "12-16"
     }
    ]
   },
@@ -1041,17 +1042,17 @@
     },
     {
      "k": "뉴스",
-     "t": "RF머트리얼즈·피에스케이홀딩스·에스티 주가 4~5%대 상승…반도체 관련주 강세",
-     "d": "CBC뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56NUgyUTdBRmFsamhTMXVhTDRoOTNUckJYdkxMN1JZTlBWcnVoaEZjZTVFVDdOc0VYeC1sdG1YRDU5VVlaTGVaOTFSZmo2bjhFY241dllxR0pWNGYyZGFqUTJEYVh5TXZD?oc=5",
+     "t": "\"잠수함·함정 주문서 쌓인다\"...한화오션·HD한국조선해양 연말 매수 열기",
+     "d": "핀포인트뉴스",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zazFJQVJJOTh6VXJ0VXhoXzBYZXh1V1NEdnl0MDZjSDM3Xy1uMUtEaEFZZEVSUS1yaFR6aWpDbzdkNElZME82LTNvMm1xU3dKd2k0blUteFdwN094R2szd295ZUhpRndBWWZORWQ2dW5zQUk?oc=5",
      "l": "neu",
      "dt": "12-18"
     },
     {
      "k": "뉴스",
-     "t": "마이크론 쇼크에도 코스피 5200선…광통신·조선↑",
-     "d": "경제타임스",
-     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VVDRYeDZCeFJOTC1yQTR5UlY2bW1OdF9MS3AxVVkwSHdvX1BZbTdBeHRDWm95aVVrMWkxUExuTk1FbHNKRnhqRDJGLVdHdVpUeDBJ?oc=5",
+     "t": "RF머트리얼즈·피에스케이홀딩스·에스티 주가 4~5%대 상승…반도체 관련주 강세",
+     "d": "CBC뉴스",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56NUgyUTdBRmFsamhTMXVhTDRoOTNUckJYdkxMN1JZTlBWcnVoaEZjZTVFVDdOc0VYeC1sdG1YRDU5VVlaTGVaOTFSZmo2bjhFY241dllxR0pWNGYyZGFqUTJEYVh5TXZD?oc=5",
      "l": "neu",
      "dt": "12-18"
     }
