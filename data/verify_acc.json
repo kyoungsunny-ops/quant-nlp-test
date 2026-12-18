@@ -2,11 +2,11 @@
  "meta": {
   "strategy": "accumulation",
   "title": "조용한 매집",
-  "generated_at": "2026-12-16 23:24",
-  "n_signals": 9,
+  "generated_at": "2026-12-19 02:45",
+  "n_signals": 10,
   "n_records": 270,
   "first_date": "2026-12-04",
-  "last_date": "2026-12-16",
+  "last_date": "2026-12-18",
   "horizons": [
    5,
    10,
@@ -27,20 +27,18 @@
   "nlp_excluded": 0,
   "records_shown": 270,
   "data_quality": {
-   "requested": 236,
-   "received": 236,
+   "requested": 247,
+   "received": 247,
    "missing": [],
-   "stale_count": 1,
-   "stale": [
-    "020560.KS"
-   ],
-   "reference_date": "2026-12-16",
+   "stale_count": 0,
+   "stale": [],
+   "reference_date": "2026-12-17",
    "today_close_ok": true,
    "latest_missing": [],
-   "total": 270,
+   "total": 300,
    "evaluated": 270,
    "skipped_no_price": 0,
-   "skipped_no_date": 0
+   "skipped_no_date": 30
   }
  },
  "summary": {
@@ -49,14 +47,21 @@
    "records": 270,
    "stats": {
     "5": {
-     "n": 120,
-     "avg": -1.32,
-     "median": -1.59,
-     "win": 35.8,
-     "avg_excess": 1.3,
-     "beat": 56.7
+     "n": 150,
+     "avg": -1.7,
+     "median": -2.05,
+     "win": 32.7,
+     "avg_excess": 0.1,
+     "beat": 48.7
     },
-    "10": null,
+    "10": {
+     "n": 1,
+     "avg": -1.6,
+     "median": -1.6,
+     "win": 0.0,
+     "avg_excess": null,
+     "beat": null
+    },
     "20": null,
     "40": null
    },
@@ -72,12 +77,12 @@
       "records": 90,
       "stats": {
        "5": {
-        "n": 40,
-        "avg": -2.8,
-        "median": -3.34,
-        "win": 30.0,
-        "avg_excess": 0.68,
-        "beat": 47.5
+        "n": 50,
+        "avg": -3.73,
+        "median": -4.25,
+        "win": 28.0,
+        "avg_excess": -1.17,
+        "beat": 40.0
        },
        "10": null,
        "20": null,
@@ -90,12 +95,12 @@
       "records": 90,
       "stats": {
        "5": {
-        "n": 40,
-        "avg": -1.51,
-        "median": -1.59,
-        "win": 32.5,
-        "avg_excess": 0.79,
-        "beat": 62.5
+        "n": 50,
+        "avg": -1.14,
+        "median": -1.96,
+        "win": 30.0,
+        "avg_excess": 0.37,
+        "beat": 54.0
        },
        "10": null,
        "20": null,
@@ -108,14 +113,21 @@
       "records": 90,
       "stats": {
        "5": {
-        "n": 40,
-        "avg": 0.34,
-        "median": -0.67,
-        "win": 45.0,
-        "avg_excess": 2.44,
-        "beat": 60.0
+        "n": 50,
+        "avg": -0.25,
+        "median": -0.85,
+        "win": 40.0,
+        "avg_excess": 1.1,
+        "beat": 52.0
        },
-       "10": null,
+       "10": {
+        "n": 1,
+        "avg": -1.6,
+        "median": -1.6,
+        "win": 0.0,
+        "avg_excess": null,
+        "beat": null
+       },
        "20": null,
        "40": null
       },
@@ -132,14 +144,21 @@
       "records": 203,
       "stats": {
        "5": {
-        "n": 89,
-        "avg": -2.88,
-        "median": -2.96,
-        "win": 25.8,
-        "avg_excess": 1.16,
-        "beat": 58.4
+        "n": 111,
+        "avg": -3.14,
+        "median": -2.97,
+        "win": 24.3,
+        "avg_excess": 0.04,
+        "beat": 49.5
        },
-       "10": null,
+       "10": {
+        "n": 1,
+        "avg": -1.6,
+        "median": -1.6,
+        "win": 0.0,
+        "avg_excess": null,
+        "beat": null
+       },
        "20": null,
        "40": null
       },
@@ -150,12 +169,12 @@
       "records": 67,
       "stats": {
        "5": {
-        "n": 31,
-        "avg": 3.13,
-        "median": 2.96,
-        "win": 64.5,
-        "avg_excess": 1.73,
-        "beat": 51.6
+        "n": 39,
+        "avg": 2.38,
+        "median": 2.15,
+        "win": 56.4,
+        "avg_excess": 0.27,
+        "beat": 46.2
        },
        "10": null,
        "20": null,
@@ -174,12 +193,12 @@
       "records": 43,
       "stats": {
        "5": {
-        "n": 20,
-        "avg": 1.58,
-        "median": 0.13,
-        "win": 50.0,
-        "avg_excess": 3.26,
-        "beat": 60.0
+        "n": 24,
+        "avg": 0.71,
+        "median": -0.78,
+        "win": 45.8,
+        "avg_excess": 2.06,
+        "beat": 50.0
        },
        "10": null,
        "20": null,
@@ -192,14 +211,21 @@
       "records": 189,
       "stats": {
        "5": {
-        "n": 86,
-        "avg": -2.02,
-        "median": -2.25,
-        "win": 32.6,
-        "avg_excess": 0.63,
-        "beat": 55.8
+        "n": 106,
+        "avg": -2.06,
+        "median": -2.3,
+        "win": 30.2,
+        "avg_excess": -0.26,
+        "beat": 49.1
        },
-       "10": null,
+       "10": {
+        "n": 1,
+        "avg": -1.6,
+        "median": -1.6,
+        "win": 0.0,
+        "avg_excess": null,
+        "beat": null
+       },
        "20": null,
        "40": null
       },
@@ -210,12 +236,12 @@
       "records": 38,
       "stats": {
        "5": {
-        "n": 14,
-        "avg": -1.17,
-        "median": -1.02,
-        "win": 35.7,
-        "avg_excess": 2.64,
-        "beat": 57.1
+        "n": 20,
+        "avg": -2.7,
+        "median": -1.46,
+        "win": 30.0,
+        "avg_excess": -0.34,
+        "beat": 45.0
        },
        "10": null,
        "20": null,
@@ -301,13 +327,13 @@
    "slot": "2100",
    "n": 30,
    "ret": {
-    "5": null,
+    "5": -3.23,
     "10": null,
     "20": null,
     "40": null
    },
    "excess": {
-    "5": null,
+    "5": -4.71,
     "10": null,
     "20": null,
     "40": null
@@ -370,7 +396,7 @@
    "n": 30,
    "ret": {
     "5": 0.63,
-    "10": null,
+    "10": -1.6,
     "20": null,
     "40": null
    },
@@ -400,7 +426,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 40200.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -423,7 +449,7 @@
    "nlp_ver": 2,
    "nlp_group": "엇갈림",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 122700.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -446,7 +472,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 28800.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -469,7 +495,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 188800.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -492,7 +518,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 22850.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -515,7 +541,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 42650.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -538,7 +564,7 @@
    "nlp_ver": 2,
    "nlp_group": "일치",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 1401000.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -561,7 +587,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 63200.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -584,7 +610,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 89100.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -607,7 +633,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 21150.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -630,7 +656,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 178900.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -653,7 +679,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 47100.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -676,7 +702,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 216000.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -699,7 +725,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 75100.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -722,7 +748,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 258500.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -745,7 +771,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 160000.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -768,7 +794,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 7350.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -791,7 +817,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 290000.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -814,7 +840,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 139000.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -837,7 +863,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 213000.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -860,7 +886,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 98100.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -883,7 +909,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 46500.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -906,7 +932,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 6930.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -929,7 +955,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 63500.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -952,7 +978,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 46250.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -975,7 +1001,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 29050.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -998,7 +1024,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 96700.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -1021,7 +1047,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 30500.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -1044,7 +1070,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 12830.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -1067,7 +1093,7 @@
    "nlp_ver": 2,
    "nlp_group": "중립",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 174000.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -1734,7 +1760,7 @@
    "nlp_ver": 2,
    "nlp_group": "엇갈림",
    "entry_rule": "next_open",
-   "entry": null,
+   "entry": 8550.0,
    "ret": {},
    "excess": {},
    "outcome": "na",
@@ -3161,8 +3187,12 @@
    "nlp_group": "엇갈림",
    "entry_rule": "next_open",
    "entry": 16200.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -8.34
+   },
+   "excess": {
+    "5": -8.61
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3184,8 +3214,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 5170.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -8.18
+   },
+   "excess": {
+    "5": -8.45
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3207,8 +3241,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 187000.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": 1.94
+   },
+   "excess": {
+    "5": 1.67
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3230,8 +3268,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 19270.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -8.76
+   },
+   "excess": {
+    "5": -9.03
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3253,8 +3295,12 @@
    "nlp_group": "엇갈림",
    "entry_rule": "next_open",
    "entry": 13280.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -18.62
+   },
+   "excess": {
+    "5": -23.45
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3276,8 +3322,12 @@
    "nlp_group": "일치",
    "entry_rule": "next_open",
    "entry": 215500.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": 0.21
+   },
+   "excess": {
+    "5": -0.06
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3299,8 +3349,12 @@
    "nlp_group": "엇갈림",
    "entry_rule": "next_open",
    "entry": 13530.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -4.91
+   },
+   "excess": {
+    "5": -5.18
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3322,8 +3376,12 @@
    "nlp_group": "엇갈림",
    "entry_rule": "next_open",
    "entry": 32200.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -5.53
+   },
+   "excess": {
+    "5": -5.8
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3345,8 +3403,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 12460.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -11.97
+   },
+   "excess": {
+    "5": -16.8
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3368,8 +3430,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 64100.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -10.08
+   },
+   "excess": {
+    "5": -10.35
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3391,8 +3457,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 32250.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -10.79
+   },
+   "excess": {
+    "5": -11.06
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3414,8 +3484,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 77400.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -3.22
+   },
+   "excess": {
+    "5": -8.05
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3437,8 +3511,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 54900.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": 29.44
+   },
+   "excess": {
+    "5": 24.61
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3460,8 +3538,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 31000.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -4.6
+   },
+   "excess": {
+    "5": -4.88
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3483,8 +3565,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 169500.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -2.2
+   },
+   "excess": {
+    "5": -2.47
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3506,8 +3592,12 @@
    "nlp_group": "일치",
    "entry_rule": "next_open",
    "entry": 106600.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -5.03
+   },
+   "excess": {
+    "5": -5.3
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3529,8 +3619,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 56500.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": 10.55
+   },
+   "excess": {
+    "5": 10.28
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3552,8 +3646,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 219000.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -2.76
+   },
+   "excess": {
+    "5": -3.03
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3575,8 +3673,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 46250.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -0.36
+   },
+   "excess": {
+    "5": -5.19
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3598,8 +3700,12 @@
    "nlp_group": "일치",
    "entry_rule": "next_open",
    "entry": 31300.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -7.76
+   },
+   "excess": {
+    "5": -8.03
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3621,8 +3727,12 @@
    "nlp_group": "일치",
    "entry_rule": "next_open",
    "entry": 97000.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -2.11
+   },
+   "excess": {
+    "5": -2.38
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3644,8 +3754,12 @@
    "nlp_group": "엇갈림",
    "entry_rule": "next_open",
    "entry": 201000.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -1.49
+   },
+   "excess": {
+    "5": -1.76
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3667,8 +3781,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 9680.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -1.18
+   },
+   "excess": {
+    "5": -1.45
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3690,8 +3808,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 20200.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -0.0
+   },
+   "excess": {
+    "5": -4.83
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3713,8 +3835,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 90100.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -9.24
+   },
+   "excess": {
+    "5": -9.51
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3736,8 +3862,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 122700.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -13.13
+   },
+   "excess": {
+    "5": -13.4
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3759,8 +3889,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 25300.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": 5.28
+   },
+   "excess": {
+    "5": 0.46
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3782,8 +3916,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 41300.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -5.09
+   },
+   "excess": {
+    "5": -9.92
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3805,8 +3943,12 @@
    "nlp_group": "엇갈림",
    "entry_rule": "next_open",
    "entry": 6890.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": 1.2
+   },
+   "excess": {
+    "5": 0.93
+   },
    "outcome": "na",
    "mae": null
   },
@@ -3828,8 +3970,12 @@
    "nlp_group": "중립",
    "entry_rule": "next_open",
    "entry": 374500.0,
-   "ret": {},
-   "excess": {},
+   "ret": {
+    "5": -0.12
+   },
+   "excess": {
+    "5": -0.39
+   },
    "outcome": "na",
    "mae": null
   },
@@ -7065,7 +7211,8 @@
    "entry_rule": "next_open",
    "entry": 9630.0,
    "ret": {
-    "5": -0.56
+    "5": -0.56,
+    "10": -1.6
    },
    "excess": {
     "5": 4.63
