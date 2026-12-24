@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-25 03:41",
+  "generated_at": "2026-12-25 05:34",
   "analysis_date": "2026-12-24",
   "method": "키워드 규칙 v2 (이슈별 대표 점수 + 반복 근거 1건당 25% 가산·최대 1.5배, 공시 1.5배, 점수 = 합 x 25, 범위 -100~100)",
   "rules_version": 2,
@@ -97,6 +97,14 @@
     },
     {
      "k": "뉴스",
+     "t": "넷마블, ‘세븐나이츠 리버스’ 신규 영웅 태오 추가…크리스마스 업데이트",
+     "d": "뉴스아이이에스",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KTEdNSThvRHVpN05KaGcwbXJ3SjNuN0Fad3g5dFc3TEh1aXhxbFFiMUpnaEZ2MzllNFc5dUxlOFRVb240TmZBbS1rbnJubWZoaFFxSEN3SXVhclZDWi10RGVSb2RMV3gtLWlFcEFn0gFyQVVfeXFMTjRaMUFVRjJaaTNNYjhyd25JZ21xcHdjRDQyVEVsX1U2OTVRX3l0RjFsM0ZGMHExT2xjRFhaZFhnVC1PSTRkM0ZnVTlDdUtNdUFsQmo0Z3Y1bWo4VXcxaUJla0liRW5XUU9HeWh4eWVmT0ln?oc=5",
+     "l": "neu",
+     "dt": "12-25"
+    },
+    {
+     "k": "뉴스",
      "t": "넷마블 '일곱 개의 대죄: Origin', 대규모 업데이트 앞두고 브랜드 사이트 오픈",
      "d": "시민일보",
      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TUG5fNDVndk1Jcnl4dkhUYjZ3b1VJNWRhWXQ5MWJCNHVjZmt0ZkNIcEl0M0ZyekZsNmNYMmotbTJuZkxvSzZabTNUT1R4d3c4OEEwd0Q3SWo4bzJuT0JwMXlZTmlfQUJrLWgydNIBbEFVX3lxTE9TUG5fNDVndk1Jcnl4dkhUYjZ3b1VJNWRhWXQ5MWJCNHVjZmt0ZkNIcEl0M0ZyekZsNmNYMmotbTJuZkxvSzZabTNUT1R4d3c4OEEwd0Q3SWo4bzJuT0JwMXlZTmlfQUJrLWgydA?oc=5",
@@ -116,14 +124,6 @@
      "t": "[TOP이슈] 세븐나이츠 리버스, 집게손 마녀사냥 피해 사망 의혹→“단정하기 어려워” 부인",
      "d": "톱스타뉴스",
      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZSWd4YWpHLTU5MlZuc1dabHNFZEtRVFBCX3FVTFlYb29uaHN5R2l2cl9sdUtjaUR2RnpNc013WXFPQVd3YzBEQlFHbVhVWEh4V2lLV1hnRzVCUU1IcEtJa1VBUS1xZXZDMFc0X3Zkd1NGdw?oc=5",
-     "l": "neu",
-     "dt": "12-24"
-    },
-    {
-     "k": "뉴스",
-     "t": "넷마블·크래프톤 등, 2027년 다수 신작 출시 예고",
-     "d": "데일리바이트",
-     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUkE4blV5MmoySmZFbzZDZXlidHY4cVB2bjJiOGdZQ2N3ZzJyZlV6enRWZnV2QVlQbC1NaktSS2NOSUNyTkJDSjItRC1JR3JPdUtQVlYzZjNDdVNvM2pBSEdNRjBzV2tmekI5bS1hbFhfVVFTSHN0MGEyUl93ZkU4UkN5aTUzT2pkb1dEQ0UxNmY2T1cyalE?oc=5",
      "l": "neu",
      "dt": "12-24"
     }
@@ -255,6 +255,14 @@
     },
     {
      "k": "뉴스",
+     "t": "기아, CJ대한통운, 현대건설 등과 로봇 배송 서비스 실증 사업 진행",
+     "d": "다나와 자동차",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NdXBjWm9ieG1vSTBxa0tlckdxenFTOFpJNjlkREhsaVZzd1BFQzlJaWsxMTBvZVZ1aDlYUFJ5U2pEeUh1Nkw3bWNlMWs1NEpKMHRKQXRCelk5dEdCWGZXenA4VVdtTkFtZ2lrQ3FUcw?oc=5",
+     "l": "neu",
+     "dt": "12-25"
+    },
+    {
+     "k": "뉴스",
      "t": "새 주인 중앙일보, 前 기재차관 발행인 세웠다",
      "d": "전남일보|진일보",
      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GRTRqUi1kTENMdTA0MTJEalRkaXBGZGUzdG01Wnk2Rndia2szQTJlbDJtZjVWMUdZMUc1LXRZVkRuZDFzb18tSGhjVnlmWkFTM0hYWXhMZzVyQzJIUHhBb2JIclZtaDZTYWpTWnJkYw?oc=5",
@@ -274,14 +282,6 @@
      "t": "SSG닷컴, 24~30일 쓱7클럽 위크…CJ제일제당 상품 적립 2배",
      "d": "로이슈",
      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxSXpOVlp6Ynp1WFJ5MU1PVzZpWEUxd1EyUTNiWklJejF2eFJ6YTJrTnpyWVF3OHBFdnM3RGt1T2NNVUMtd3p2RHY4cEZ4MER1TWhTZ1ZKTnk3NEtpVkp3MjdCc1ZTTHZhM3dCX0RJZklsdU9aOEVRSVFn?oc=5",
-     "l": "neu",
-     "dt": "12-24"
-    },
-    {
-     "k": "뉴스",
-     "t": "홍석현·홍정도 일가 중앙일보 27년 경영 마침표, 이석준·허흥범 각자대표 체제 출범",
-     "d": "매일신문",
-     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05V2R1MHlpcmtWUXMzTmpXVmFwNGdzQjZzRmdEY1pRdlpyaUtNNjhpS0U5S0Q5YllSYmVtSzFXdVdFOXZ4d3QyRjFMNzJOMU4yaUxTMFZlSVRFZFljM0sxWlhR?oc=5",
      "l": "neu",
      "dt": "12-24"
     }
@@ -316,8 +316,8 @@
     {
      "k": "뉴스",
      "t": "이니스프리로 소송당하고도…아모레퍼시픽 美법인 또 '새벽 문자' 피소",
-     "d": "연합인포맥스",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BdTZvMTNscUROd21HRFFqSEhoQ0UwM2xNeFVaQmJzLUVERUFMdmpfVWIwM25RWGx5UnNHb0dTTGlaTnljblBLYUlqRUVKZ0lCclRVekdndmlkODFnaWVBTjhvdjlWUTEwaVBJVUs0Q1A?oc=5",
+     "d": "KB Think",
+     "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2Um9HZXgzOFNfbC1SQ1VPNzM3RkZuSWxqLWdTaUtfSTB0RTZqNlh2S0xpZ2thU0lUV1IwMUtSS0VpS1BObmp3ekh6MlB4b25VeEQwU2lPN2U0WXpMeE5mN3c3MDFZMElrOFh6di1KWEJ4UQ?oc=5",
      "l": "neg",
      "dt": "12-24"
     },
@@ -365,6 +365,14 @@
     },
     {
      "k": "뉴스",
+     "t": "＇가만히 있을걸＇…1년에 8번 주식 갈아치운 개미들, 수익률 보니",
+     "d": "한국경제TV",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hUGZyWGYtS3hiY2lEb21ROXd6TlFGNzhTV2ZFel9KX1J6ZUpzVEt3V1VQUEFyS2NaUHloY19XcFhUUzNuR2NTcDJzRDNRYVRiSGZMT3VnUFJKb0wzTGl1Y1Z6U25NT2pEdHNodkduU3RKRE0?oc=5",
+     "l": "neu",
+     "dt": "12-24"
+    },
+    {
+     "k": "뉴스",
      "t": "코스닥 '하락'...알테오젠·에코프로 '뚝', 지니언스는 '껑충'",
      "d": "초이스경제",
      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ocU9GNjJubnhUYWgzY2hyc3RjeWRMVzBKX3U5M3ZDd19IWUs2VGNfVGdiVDhnRlRGM3M2Q3pTck9GVDlDTzFwRFlPLUpiVl9HNjY1TlhTNTZhcng5cEljdjFVaWtJbDdtckQ1M2lSVjXSAXNBVV95cUxOV3dXbzRxQkJOekFZeE5mUkNKQWNSSng0MDR3akpZc09PQUR6WDRndjVPQy00SkdfY0lYbDJ4MWJScExiNFNkWFpSb2pNUU1vU3NsSHRMdHI0elI3bkU5ZTJ2NEVNRE1jaHhNcDdNdElNTVRz?oc=5",
@@ -384,14 +392,6 @@
      "t": "대한광통신 1만3490원…분기 영업흑자에도 장중 3.64% 하락",
      "d": "잡포스트",
      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hdkJVb0lyelpDVDFfZlh2dzg0S1dfaFQ5VWpSejlEMzdzVjJoM0lzSm54aEdOVVBYRUl2QUpzZnV2U3hkb1VkcnRVNHNPRlFYNkxWaEczOHhMSF9HaEExdENhYWhVNlNwUDNMWEd30gFyQVVfeXFMTkdLdHprbFUxMDgxLUlMZC1KT1NBTUVHeFo0czVBYnJ3R29qcWd2d29NWmdYOEJqSHBzM05zd1dIRl81WDdWWk1weUlGMThPcXhfUVlfR2tZUDVjUW1iN0FPZ2V6eHNNMHNRRDVGN08zNkpR?oc=5",
-     "l": "neu",
-     "dt": "12-24"
-    },
-    {
-     "k": "뉴스",
-     "t": "[특징주] 대한광통신, 장중 2.86% 내림세 1만3600원 기록",
-     "d": "재경일보",
-     "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCUGRXc3pRN0NscEdUeE9ENTdlVVRnR255Mjh5Z2tSLWNyaXFKalNCclVNVXBJN1I0SE9HVklRTHp4ZjFrZ1lCUzRobw?oc=5",
      "l": "neu",
      "dt": "12-24"
     }
@@ -560,11 +560,13 @@
    ]
   },
   "088980": {
-   "score": 0,
-   "issues": [],
+   "score": -25,
+   "issues": [
+    "소송"
+   ],
    "evidence": {
-    "items": 0,
-    "issues": 0
+    "items": 1,
+    "issues": 1
    },
    "news": [
     {
@@ -573,6 +575,14 @@
      "d": "핀포인트뉴스",
      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zTEJiRk82UURhYnZLSjRONlMtM2hqcTJFUUhaTXN0YnhmN2VPcDBSc21XUGlEbXBzeWUzY3lIN3BBNUxSdlFfSjRDRmJMd3k2bHZSSDNKdEptb1lGTFpmYk9CZElKbWM2UmR1YVVSVG5meG_SAXdBVV95cUxOWmFpcmIzVmljTUJKeEY5N3BMTFFnWHF6OFp4TWM3VF9XbDVEcmRXTVZnWlVYcUwxNDBjcDhPTU1IdWU2U1JFNGlVR0N5dFVWekFPZnM4NFNWVHdNT1B1VXcwT0l3QkJzUnBSSVV1WTJtOGJqcW1QUQ?oc=5",
      "l": "neu",
+     "dt": "12-24"
+    },
+    {
+     "k": "뉴스",
+     "t": "개통 1년 앞둔 청라하늘대교... 손실보상 소송·고가 시설료 논란도 여전",
+     "d": "인천in 시민의 손으로 만드는 인터넷신문",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mVFV2WFR4SlhvOWc0Um4yZmQza2hMWTFXdFNEZ1Z4RU94RGJtbmR0dGNXeWJHaHgxSmxhZTV0elUxVFVDeDBpTzRSNzQ4MmVYVkZIN3ZtZzhMQzJrZXFsRmNramlUZzA?oc=5",
+     "l": "neg",
      "dt": "12-24"
     },
     {
@@ -590,14 +600,6 @@
      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlNCVGJMRDdaVmpPS0lvazRsV2p4eExaM2h4a2VpYW9hc1F2a3RKb2t2TEttblhkc3ZNM1FKZHlncVpNSHFLVVJxYjJzRGRoMng4RGRZQkhTelY0UFJETDVqclh1aWdETDE4YUlsLUx6VzZ4Ti1zWldDMWdGb3VGSFQxNA?oc=5",
      "l": "neu",
      "dt": "12-24"
-    },
-    {
-     "k": "뉴스",
-     "t": "[거래소 외국인] 삼성SDI·포스코퓨처엠부터 현대차·기아까지 희비",
-     "d": "핀포인트뉴스",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00UWtWMXN5QjM3REpyQVliMWtpOXo0STFmUWJrdzJnTFdrbVE5QTloOU5IU3QtdnJSd3podkNSV3VVWVJGdjhrbmE4aWE3a1pORzJBc0p6cE05dVl1VHZWNkRQZW5kVG43bDJwQzM0M1QwRE3SAXdBVV95cUxPTktHeWhDQjI2V05SQ3ZnSVIyOU9kcmFtelFOVURHVnlzMzVpMG1YQXpVNEc1cWV4RS1CSXVGSDdTY045YkxGZEM1VzQ0ODRDQXRrelFYOGgwVXFBcVdQR3NNWUFhQzczcm1HQVRnQ2hRRUVMWHlSNA?oc=5",
-     "l": "neu",
-     "dt": "12-23"
     }
    ]
   },
@@ -687,33 +689,32 @@
     },
     {
      "k": "뉴스",
-     "t": "“삼전은 똑같이 샀는데”…수익률 높은 개미들, 뭘 더 담았나",
-     "d": "이데일리",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEM5VFE4YXVuYklTelpKZW03R0x0RWQzRFFQbGRBbDk0cXVteHRtYmVuNE1fOFBDTERKdGMtSzFLa2xvQm9NeG12RW1zWVp3dmlLaTdsNE0teDFtZUZ0ZzhfWmhkano0bm1ER01hYVN5Qll3eU1nc2J2b2FoVVluTg?oc=5",
+     "t": "'삼전' 똑같이 담았는데 뭐가 문제?…'사팔사팔' 개미들 수익률 참패",
+     "d": "전자신문",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50bldXa1RraVc5VVluUjB1Nk9rdHpqLTVjcUx2OTdBTXRDaVNSakFoelc2ZnVUMzZCeXd4dkFjbzRaeVF4aFZTRkViMmRqZw?oc=5",
      "l": "neu",
      "dt": "12-24"
     },
     {
      "k": "뉴스",
-     "t": "'사팔사팔' 하지 말라더니, 맞네…매매 잦을수록 수익률 안좋았다",
-     "d": "매일경제 마켓",
-     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6UHZGTlNsRHhoTlhsRjFkZjhralNxdFJ4TEtLT2RQNlRfUUhFbGo5TzdOWDJ6eFA5Z3hCeUZNMGpuR19yNU5WZm1IVlpBZ2JEWmc?oc=5",
+     "t": "“삼전은 똑같이 샀는데”…수익률 높은 개미들, 뭘 더 담았나",
+     "d": "이데일리",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEM5VFE4YXVuYklTelpKZW03R0x0RWQzRFFQbGRBbDk0cXVteHRtYmVuNE1fOFBDTERKdGMtSzFLa2xvQm9NeG12RW1zWVp3dmlLaTdsNE0teDFtZUZ0ZzhfWmhkano0bm1ER01hYVN5Qll3eU1nc2J2b2FoVVluTg?oc=5",
      "l": "neu",
-     "dt": "12-23"
+     "dt": "12-24"
     }
    ]
   },
   "024850": {
-   "score": 25,
+   "score": -25,
    "issues": [
-    "수주",
     "급락",
     "자금조달",
     "목표가 상향"
    ],
    "evidence": {
-    "items": 4,
-    "issues": 4
+    "items": 3,
+    "issues": 3
    },
    "news": [
     {
@@ -742,10 +743,10 @@
     },
     {
      "k": "뉴스",
-     "t": "한전기술, 대형 원전 수주 지연에 목표가↓-KB證",
+     "t": "HLB제약, 우주팜 도매 영업 양수…의약품 유통망 확대",
      "d": "PRESS9",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13NWtQZG1tRUR1R0F2MlMzLWRZRnJqWW92QXZudE05ZHc5Vml6SXU5RzNvWGc1SEU4OTR6Q29rekZkb0dnSERrYVBXNG5kbU1lS3FoRWtrS0t2QWR2Q29CMm1sU2VQdw?oc=5",
-     "l": "pos",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rcFJSQnpfdmZEUGFjWXhENUhJTFR1U1I0OXB6a0Z4UGtWSGxhdDAzbnBFZjdhZVIxbDNlTC02MU9vRVh0SVRPWXFtZUdSdmRvRzM4X1RGU2lQYXNjanRFdk9NM09tUQ?oc=5",
+     "l": "neu",
      "dt": "12-24"
     },
     {
@@ -768,7 +769,7 @@
      "k": "뉴스",
      "t": "HLB이노베이션, 재발 환자 신호에 목표가 상향..SynKIR-110 평가는 중피종 중심",
      "d": "CBC뉴스",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zb1JfR3FRMHR6cC1VcjBNTVZRQVdoWFZNcVN3WkVaNkptTndERVlZc2tMVFFJamhXSWVGa2FvWkR0Y2l4TUhXUGlkNDJZSFBBaHZyQThwZVM1X3JNYUdjR3JfNXpPUkE2?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81MURsS0R6dWhoTWJBbnljVGJ6Y2FyQU0yUE1FVGt1dDc1bFRPYWJFSEhCSjhETW9scHhxU0JXY2NiSzBBZmNFZ3RaTlY0Q1phdWZ2aGtCODdqdU1raVkzY1FqM01Xd0k?oc=5",
      "l": "pos",
      "dt": "12-22"
     }
@@ -1122,17 +1123,17 @@
     },
     {
      "k": "뉴스",
-     "t": "넥스트레이드, 내년 1분기 거래종목 630개로 확대…카카오 등 90개 편입",
-     "d": "이투데이",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDUkdVNnBiRE93cWQxMWcyYXdCX1ZNSVNnMVZyYWxLMjNoVXRvR0IzbGJvMEJ3ZE16Z2xlUzNBMFExWVJOdXlWTlRTOUJhZk0tU2JFXzNwTkRBeXRpNHhxU3FuM1FZZ2p4NF9CQTFR?oc=5",
-     "l": "neu",
-     "dt": "12-24"
-    },
-    {
-     "k": "뉴스",
      "t": "코스닥 '하락'...심텍·삼현·엑스게이트 '뚝', 메지온은 '급등'",
      "d": "초이스경제",
      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoN0MwSTE5bHh4N3h4V1IyQ3hGNGNzNGNETUh2dEppNzFTN09HdE1McXNBRng3Q3h5LW5FRHV3WG5VbThsS1hnZ1FJZDBsSkt5ekU1SklGVFlCUFU4dW5TbmlfYXFjQ3hzNzREYTNKQdIBc0FVX3lxTE03QVVsR013U3NSN3F0c1FPc3pZdWQ4TnRnemZ6S2N4Rk5GTDBUYVZsbEQ2d05UcDNyWHJPX0JMTzRxTHV6T2pNVHYtdllGMWMwNjhjMzRPRUZ5bFNrY3R1VmVpVmtxZkNhcVlyM0RrbWlKN00?oc=5",
+     "l": "neu",
+     "dt": "12-23"
+    },
+    {
+     "k": "뉴스",
+     "t": "원익홀딩스 2만9250원, 원익로보틱스 3500억원 조달 계약",
+     "d": "잡포스트",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zOW5VQW5udThQMmFhVlN6NGVKeVV6Vlg1TDd5RzZQOE9mS0Y2emJnME9nLU5FbTA2eDNxcmN2VWhQeXB0Rk12YzFtTlRTMUwtRzlTTHpHSmZ0VlB0bVQ5UkYwR0RnUXJzNFZNRmNn0gFyQVVfeXFMT1N5NlhRdl9GejZFQ0lGV0wzMndaNHdrOEVGYjJlTW9IaXFmQlFJZmRqNFd6ZEtwbTNaZUtQSnYwTlRoZ0xtWDlyU1J4YzJCWHd2dkIyYlZhdkxOcTQzUGxDckRJSEFZMm1LTjltczNWZTNR?oc=5",
      "l": "neu",
      "dt": "12-23"
     },
@@ -1465,7 +1466,7 @@
      "k": "뉴스",
      "t": "휴젤 웰라쥬, 올리브영과 ‘해리포터 콜라보 에디션’ 출시",
      "d": "메드월드뉴스",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NWVNNd1doNDNGVHJtVDAyWkwycVRRNEFTOEVNWDRkZUFxX2VLSnZfRjBqQTVpZkJnX3N4QUdoWkg2eHZDZ3FsSEhSVS1YYlVTOWt4bmJXRW0tVXlzbEdCVnROV0NZaFJyckNYag?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xNUlOQ0Rmb1lGeUtZdXY5WTFkUkNYT1FwQXNxUkdKYmx6WmFoVXRMVzZ1N0Q0d0twbkpZWWpqZ3V4cXJJYVlRZDE2UndwWk55Yk91aTlEZ0QweHNsbGxaWjdKaU1DSGc?oc=5",
      "l": "neu",
      "dt": "12-24"
     },
